@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAKKO — Ton argent revient | Pass VIP Lancement Lomé (500 places)</title>
+  <meta name="description" content="Réserve l'une des 500 places VIP Membre Fondateur Bakko à Lomé : +500 FCFA offerts dès ton 1er scan, cashback convertible en forfaits internet et appel (dès 200 F) ou Mixx by Yas / Flooz." />
+  <meta name="theme-color" content="#00D26A" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bakko: {
+              green: '#00D26A',
+              greenDark: '#00B359',
+              greenSoft: '#E6FBF0',
+              dark: '#0F172A',
+              slate: '#1E293B',
+              gold: '#FACC15',
+              goldDark: '#CA8A04',
+              surface: '#F8FAFC'
+            }
+          },
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          },
+          boxShadow: {
+            'emerald-glow': '0 14px 34px -10px rgba(0, 210, 106, 0.45)',
+            'card-soft': '0 20px 50px -15px rgba(15, 23, 42, 0.08)',
+            'vip-card': '0 24px 60px -15px rgba(15, 23, 42, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .vip-pattern {
+      background-image:
+        radial-gradient(circle at 85% 15%, rgba(0, 210, 106, 0.32) 0%, transparent 45%),
+        radial-gradient(circle at 12% 88%, rgba(250, 204, 21, 0.22) 0%, transparent 45%),
+        linear-gradient(135deg, #0F172A 0%, #111C35 55%, #0B2B1E 100%);
+    }
+
+    @keyframes slideUpFade {
+      0% { opacity: 0; transform: translateY(14px) scale(0.97); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .toast-enter {
+      animation: slideUpFade 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(540deg); opacity: 0; }
+    }
+    .confetti-piece {
+      position: fixed;
+      top: -12px;
+      z-index: 90;
+      pointer-events: none;
+      animation: confettiFall linear forwards;
+    }
+
+    .faq-content {
+      transition: max-height 0.28s ease, opacity 0.28s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+    .faq-item.open .faq-content {
+      max-height: 420px;
+      opacity: 1;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-bakko-green selection:text-bakko-dark">
+
+  <!-- ===================================================================== -->
+  <!-- HEADER UNIQUE & ÉPURÉ                                                 -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Logo BAKKO -->
+      <a href="#hero" class="flex items-center gap-2.5 group focus:outline-none" aria-label="Accueil Bakko">
+        <svg class="w-10 h-10 shrink-0 transition-transform duration-200 group-hover:scale-105" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Bakko">
+          <rect x="4" y="4" width="112" height="112" rx="30" fill="#00D26A"/>
+          <path d="M90 27L96 20" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+          <path d="M97 39L105 36" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+          <path d="M95 51L103 54" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="58" cy="43" r="10" fill="#FACC15"/>
+          <path d="M40 78V36C40 25 48 18 59 18C71 18 80 26 80 38C80 47 74 54 65 56C77 58 86 67 86 80C86 95 73 104 57 104C45 104 35 98 30 89" stroke="#0F172A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M40 78V36C40 25 48 18 59 18C71 18 80 26 80 38C80 47 74 54 65 56C77 58 86 67 86 80C86 95 73 104 57 104C45 104 35 98 30 89" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M23 79L29 94L45 88" stroke="#0F172A" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M23 79L29 94L45 88" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <div class="inline-flex items-baseline">
+            <span class="font-display font-black text-2xl tracking-tight text-bakko-dark">bakko</span>
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-bakko-green ml-0.5 mb-1"></span>
+          </div>
+          <span class="text-[11px] font-semibold text-slate-500 tracking-wide">TON ARGENT REVIENT</span>
+        </div>
+      </a>
+
+      <!-- Navigation Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600" aria-label="Navigation principale">
+        <a href="#comment-ca-marche" class="hover:text-bakko-dark transition-colors">Comment ça marche</a>
+        <a href="#avantages" class="hover:text-bakko-dark transition-colors">Avantages VIP</a>
+        <a href="#faq" class="hover:text-bakko-dark transition-colors">FAQ</a>
+        <button type="button" onclick="openModal('merchant-modal')" class="hover:text-bakko-greenDark transition-colors cursor-pointer">
+          Commerçants
+        </button>
+      </nav>
+
+      <!-- Compteur live + Menu mobile -->
+      <div class="flex items-center gap-2.5">
+        <div class="inline-flex items-center gap-2 bg-bakko-surface border border-slate-200 px-3 py-1.5 rounded-full text-xs font-bold text-bakko-dark">
+          <span class="relative flex h-2 w-2 shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-bakko-green opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-bakko-green"></span>
+          </span>
+          <span><span id="nav-claimed">224</span> / <span id="nav-total">500</span> places</span>
+        </div>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          onclick="toggleMobileMenu()"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          class="lg:hidden w-10 h-10 rounded-xl border border-slate-200 flex items-center justify-center text-bakko-dark hover:bg-slate-50 cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-2">
+      <a href="#comment-ca-marche" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-bakko-surface">Comment ça marche</a>
+      <a href="#avantages" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-bakko-surface">Avantages VIP</a>
+      <a href="#faq" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-bakko-surface">Questions fréquentes</a>
+      <button type="button" onclick="closeMobileMenu(); openModal('merchant-modal')" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-bakko-greenDark bg-bakko-greenSoft">
+        Espace Commerçants
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- ÉTAPE 1 : HOOK PLEINE LARGEUR CLAIR & IMMÉDIATEMENT COMPRÉHENSIBLE    -->
+    <!-- ===================================================================== -->
+    <section id="hero" class="relative overflow-hidden bg-gradient-to-b from-bakko-greenSoft/65 via-white to-white pt-12 pb-14 sm:pt-20 sm:pb-20">
+      <div class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-bakko-green/15 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-40 -left-24 w-72 h-72 rounded-full bg-bakko-gold/15 blur-3xl"></div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center relative z-10">
+        <h1 class="font-display font-black text-4xl sm:text-6xl lg:text-[66px] text-bakko-dark leading-[1.04] tracking-tight">
+          Tu fais tes achats à Lomé.
+          <span class="block mt-1.5">
+            Bakko te rend une partie de
+            <span class="relative inline-block">
+              <span class="relative z-10 text-bakko-greenDark">ton argent.</span>
+              <span class="absolute left-0 bottom-1 w-full h-3.5 sm:h-5 bg-bakko-gold/70 -z-0 rounded-md"></span>
+            </span>
+          </span>
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-2xl text-slate-600 font-medium max-w-3xl mx-auto leading-relaxed">
+          Au resto, chez le barbier ou en boutique : tu paies comme d'habitude, tu scannes le code <strong class="text-bakko-dark font-bold">Bakko</strong> à la caisse, et <strong class="text-bakko-dark font-bold">de l'argent revient directement sur ton téléphone</strong>.
+        </p>
+
+        <!-- 3 cartes de conversion claires et spacieuses -->
+        <div class="mt-9 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto text-left">
+          <div class="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-xs flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-xl bg-bakko-greenSoft text-bakko-greenDark flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M5 13a10 10 0 0 1 14 0"/>
+                <path d="M8.5 16.5a5 5 0 0 1 7 0"/>
+                <path d="M2 8.82a15 15 0 0 1 20 0"/>
+                <line x1="12" y1="20" x2="12.01" y2="20"/>
+              </svg>
+            </span>
+            <div>
+              <p class="font-display font-bold text-bakko-dark text-base leading-tight">Forfait internet</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-0.5">Disponible dès 200 FCFA</p>
+            </div>
+          </div>
+
+          <div class="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-xs flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-xl bg-bakko-greenSoft text-bakko-greenDark flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                <path d="M14.05 2a9 9 0 0 1 8 7.94"/>
+                <path d="M14.05 6A5 5 0 0 1 18 10"/>
+              </svg>
+            </span>
+            <div>
+              <p class="font-display font-bold text-bakko-dark text-base leading-tight">Forfait appel</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-0.5">Disponible dès 200 FCFA</p>
+            </div>
+          </div>
+
+          <div class="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-xs flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-xl bg-bakko-dark text-bakko-gold flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/>
+                <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>
+              </svg>
+            </span>
+            <div>
+              <p class="font-display font-bold text-bakko-dark text-base leading-tight">Mixx by Yas &amp; Flooz</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-0.5">Retrait direct dès 2 000 FCFA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Boutons d'action principaux -->
+        <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <a
+            href="#pass-vip-section"
+            class="w-full sm:w-auto min-h-[56px] px-7 py-3.5 bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base sm:text-lg rounded-2xl shadow-emerald-glow transition-all inline-flex items-center justify-center gap-2"
+          >
+            <span>Réserver ma place gratuite (+500 F offerts)</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+          <a
+            href="#comment-ca-marche"
+            class="w-full sm:w-auto min-h-[56px] px-6 py-3.5 bg-white hover:bg-slate-50 border border-slate-200 text-bakko-dark font-display font-bold text-base rounded-2xl transition-all inline-flex items-center justify-center"
+          >
+            Comment ça marche ?
+          </a>
+        </div>
+
+        <!-- Réassurance rapide en une ligne -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-slate-500">
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-bakko-greenDark shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            100 % gratuit
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-bakko-greenDark shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Marche même en espèces
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-bakko-greenDark shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span>Déjà <strong id="hook-claimed" class="text-bakko-dark font-bold">224</strong> / <strong id="hook-total" class="text-bakko-dark font-bold">500</strong> places prises</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ÉTAPE 2 : COMPTEUR EN DIRECT & INSCRIPTION EXPRESS (500 PLACES)       -->
+    <!-- ===================================================================== -->
+    <section id="pass-vip-section" class="py-14 sm:py-18 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <!-- COLONNE GAUCHE : JAUGE EN DIRECT + AVANTAGES CLÉS -->
+          <div class="lg:col-span-5 space-y-6">
+            <!-- Jauge temps réel 500 places (224 de base) -->
+            <div class="bg-white border border-slate-200/90 rounded-3xl p-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-bakko-greenSoft text-bakko-greenDark">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                      <circle cx="9" cy="7" r="4"/>
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Vague Membres Fondateurs</p>
+                    <p class="text-sm sm:text-base font-display font-bold text-bakko-dark">500 Pass VIP disponibles</p>
+                  </div>
+                </div>
+                <span id="live-sync-pill" class="inline-flex items-center gap-1.5 text-xs font-bold text-bakko-greenDark bg-bakko-greenSoft px-2.5 py-1 rounded-full">
+                  <span class="w-1.5 h-1.5 rounded-full bg-bakko-green"></span>
+                  <span id="hero-percent">44.8</span>% rempli
+                </span>
+              </div>
+
+              <div class="w-full h-3.5 bg-slate-100 rounded-full overflow-hidden p-0.5">
+                <div id="hero-progress-bar" class="h-full rounded-full bg-gradient-to-r from-bakko-green to-emerald-400 transition-all duration-700" style="width: 44.8%;"></div>
+              </div>
+
+              <div class="mt-3 flex items-center justify-between text-xs sm:text-sm font-medium">
+                <span class="text-slate-600">
+                  <strong id="hero-claimed" class="text-bakko-dark font-extrabold">224</strong> / <span id="hero-total">500</span> places prises
+                </span>
+                <span class="text-bakko-greenDark font-bold">
+                  <span id="hero-remaining">276</span> places restantes
+                </span>
+              </div>
+            </div>
+
+            <!-- 3 points clés synthétiques avec vraies icônes SVG -->
+            <ul class="space-y-3 pt-1">
+              <li class="flex items-center gap-3 text-sm sm:text-base font-semibold text-slate-700">
+                <span class="w-9 h-9 rounded-xl bg-bakko-greenSoft text-bakko-greenDark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <rect x="3" y="8" width="18" height="4" rx="1"/>
+                    <path d="M12 8v13"/>
+                    <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+                    <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+                  </svg>
+                </span>
+                <span><strong class="text-bakko-dark">+500 FCFA offerts</strong> dès ton premier scan partenaire</span>
+              </li>
+              <li class="flex items-center gap-3 text-sm sm:text-base font-semibold text-slate-700">
+                <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <path d="m22 8-6 4 6 4V8Z"/>
+                    <rect width="14" height="12" x="2" y="6" rx="2" ry="2"/>
+                  </svg>
+                </span>
+                <span><strong class="text-bakko-dark">Pass VIP prioritaire</strong> pour nos défis cash de rue à Lomé</span>
+              </li>
+              <li class="flex items-center gap-3 text-sm sm:text-base font-semibold text-slate-700">
+                <span class="w-9 h-9 rounded-xl bg-slate-900 text-bakko-gold flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                    <path d="M4 22h16"/>
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+                  </svg>
+                </span>
+                <span><strong class="text-bakko-dark">Concours Top Parrain</strong> : 50 000 FCFA à partager avant la sortie</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- COLONNE DROITE : FORMULAIRE EXPRESS OU PASS VIP POST-INSCRIPTION -->
+          <div class="lg:col-span-7 w-full">
+
+            <!-- VUE 1 : FORMULAIRE D'INSCRIPTION EXPRESS -->
+            <div id="signup-card" class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-8 shadow-card-soft">
+              <div class="flex items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-100">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-bakko-greenDark bg-bakko-greenSoft px-2.5 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                    Inscription en 15 secondes
+                  </span>
+                  <h2 class="font-display font-black text-2xl sm:text-[26px] text-bakko-dark mt-2 leading-tight">
+                    Réserve ton Pass VIP Gratuit
+                  </h2>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="text-[11px] font-bold text-slate-400 uppercase">Bonus</div>
+                  <div class="font-display font-black text-lg sm:text-xl text-bakko-dark bg-bakko-gold px-3 py-1 rounded-xl">
+                    +500 F
+                  </div>
+                </div>
+              </div>
+
+              <!-- Notification code parrain détecté -->
+              <div id="ref-detected-banner" class="hidden mb-4 bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-2xl px-3.5 py-2.5 text-xs sm:text-sm font-semibold flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-bakko-greenDark shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <rect x="3" y="8" width="18" height="4" rx="1"/>
+                  <path d="M12 8v13"/>
+                  <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+                  <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+                </svg>
+                <span>Code d'invitation détecté : <strong id="ref-detected-code" class="font-mono"></strong>. Inscription prioritaire.</span>
+              </div>
+
+              <!-- Message d'erreur inline -->
+              <div id="form-error-box" class="hidden mb-4 bg-rose-50 border border-rose-200 text-rose-700 rounded-2xl px-4 py-3 text-sm font-semibold flex items-center gap-2.5" role="alert">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="12" y1="8" x2="12" y2="12"/>
+                  <line x1="12" y1="16" x2="12.01" y2="16"/>
+                </svg>
+                <span id="form-error-text"></span>
+              </div>
+
+              <form id="waitlist-form" class="space-y-4" novalidate>
+                <div>
+                  <label for="firstName" class="block text-sm font-bold text-bakko-dark mb-1.5">
+                    Ton prénom <span class="text-rose-500">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    required
+                    maxlength="30"
+                    autocomplete="given-name"
+                    placeholder="Ex : Koffi, Akossiwa, Mawuli..."
+                    class="w-full min-h-[50px] px-4 py-3 rounded-2xl border-2 border-slate-200 bg-bakko-surface focus:bg-white focus:border-bakko-green focus:ring-4 focus:ring-bakko-green/15 outline-none text-bakko-dark font-semibold placeholder:text-slate-400 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="whatsapp" class="block text-sm font-bold text-bakko-dark mb-1.5">
+                    Ton numéro WhatsApp <span class="text-rose-500">*</span>
+                  </label>
+                  <div class="flex items-stretch rounded-2xl border-2 border-slate-200 bg-bakko-surface focus-within:bg-white focus-within:border-bakko-green focus-within:ring-4 focus-within:ring-bakko-green/15 transition-all overflow-hidden">
+                    <div class="flex items-center gap-2 px-3.5 bg-slate-100 border-r border-slate-200 shrink-0 select-none">
+                      <svg class="w-5 h-3.5 rounded-[2px]" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <rect width="24" height="16" fill="#006A4E"/>
+                        <rect y="3.2" width="24" height="3.2" fill="#FFCE00"/>
+                        <rect y="9.6" width="24" height="3.2" fill="#FFCE00"/>
+                        <rect width="9.6" height="9.6" fill="#D21034"/>
+                        <polygon points="4.8,1.8 5.6,4.2 8.1,4.2 6.1,5.7 6.8,8.1 4.8,6.6 2.8,8.1 3.5,5.7 1.5,4.2 4.0,4.2" fill="#FFFFFF"/>
+                      </svg>
+                      <span class="font-bold text-sm text-bakko-dark">+228</span>
+                    </div>
+                    <input
+                      type="tel"
+                      id="whatsapp"
+                      name="whatsapp"
+                      required
+                      inputmode="numeric"
+                      maxlength="11"
+                      placeholder="90 12 34 56"
+                      class="w-full min-h-[50px] px-3.5 py-3 bg-transparent outline-none text-bakko-dark font-bold tracking-wider placeholder:text-slate-400 placeholder:tracking-normal placeholder:font-medium"
+                    />
+                  </div>
+                  <p class="mt-1 text-[11px] text-slate-500 font-medium">
+                    Uniquement pour t'envoyer le lien d'accès au lancement. Zéro spam.
+                  </p>
+                </div>
+
+                <div>
+                  <label for="neighborhood" class="block text-sm font-bold text-bakko-dark mb-1.5">
+                    Ton quartier à Lomé <span class="text-rose-500">*</span>
+                  </label>
+                  <div class="relative">
+                    <select
+                      id="neighborhood"
+                      name="neighborhood"
+                      required
+                      class="w-full min-h-[50px] px-4 py-3 pr-10 rounded-2xl border-2 border-slate-200 bg-bakko-surface focus:bg-white focus:border-bakko-green focus:ring-4 focus:ring-bakko-green/15 outline-none text-bakko-dark font-semibold appearance-none cursor-pointer transition-all"
+                    >
+                      <option value="" disabled selected>Choisis ton quartier prioritaire...</option>
+                      <option value="Campus UL">Campus UL (Université de Lomé)</option>
+                      <option value="Tokoin">Tokoin (Ramco, Hôpital, Gbadago)</option>
+                      <option value="Hédzranawoé">Hédzranawoé</option>
+                      <option value="Agoè Assiyéyé / Cacavéli">Agoè Assiyéyé / Cacavéli</option>
+                      <option value="Adidogomé">Adidogomé</option>
+                      <option value="Bè / Dékon">Bè / Dékon</option>
+                      <option value="Baguida / Avépozo">Baguida / Avépozo</option>
+                      <option value="Nyékonakpoè / Kodjoviakopé">Nyékonakpoè / Kodjoviakopé</option>
+                      <option value="Autre quartier de Lomé">Autre quartier de Lomé</option>
+                    </select>
+                    <svg class="w-5 h-5 text-slate-500 pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Code parrainage mis en évidence -->
+                <div class="rounded-2xl border-2 border-emerald-200 bg-gradient-to-br from-bakko-greenSoft/70 to-amber-50/50 p-4 space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <label for="referralInput" class="inline-flex items-center gap-2 text-sm font-extrabold text-bakko-dark">
+                      <span class="w-6 h-6 rounded-lg bg-bakko-green text-bakko-dark flex items-center justify-center shrink-0">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                          <rect x="3" y="8" width="18" height="4" rx="1"/>
+                          <path d="M12 8v13"/>
+                          <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+                          <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+                        </svg>
+                      </span>
+                      Code parrain
+                    </label>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-bakko-greenDark bg-white px-2.5 py-0.5 rounded-full border border-emerald-200">
+                      Optionnel
+                    </span>
+                  </div>
+                  <p class="text-xs text-slate-600 font-medium leading-snug">
+                    Un ami t'a invité ? Entre son code pour l'aider à grimper dans le Concours Top Parrain (50 000 F).
+                  </p>
+                  <input
+                    type="text"
+                    id="referralInput"
+                    name="referralInput"
+                    maxlength="20"
+                    placeholder="Ex : BAK-KOD108"
+                    class="w-full min-h-[48px] px-4 py-2.5 rounded-xl border-2 border-emerald-200 bg-white focus:border-bakko-green focus:ring-4 focus:ring-bakko-green/15 outline-none text-bakko-dark font-mono font-extrabold tracking-wider uppercase placeholder:font-sans placeholder:normal-case placeholder:tracking-normal placeholder:font-medium placeholder:text-slate-400 transition-all"
+                  />
+                </div>
+
+                <!-- Case à cocher consentement légal obligatoire -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5">
+                  <label for="legalConsent" class="flex items-start gap-3 cursor-pointer select-none">
+                    <input
+                      type="checkbox"
+                      id="legalConsent"
+                      name="legalConsent"
+                      required
+                      class="mt-0.5 w-5 h-5 rounded-md border-2 border-slate-300 text-bakko-green focus:ring-bakko-green accent-[#00D26A] shrink-0 cursor-pointer"
+                    />
+                    <span class="text-xs text-slate-600 leading-relaxed font-medium">
+                      J'accepte la
+                      <button type="button" onclick="openModal('privacy-modal')" class="text-bakko-dark font-bold underline decoration-bakko-green decoration-2 underline-offset-2 hover:text-bakko-greenDark cursor-pointer">Politique de Confidentialité (Loi n°2019-014 Togo)</button>
+                      et les
+                      <button type="button" onclick="openModal('terms-modal')" class="text-bakko-dark font-bold underline decoration-bakko-green decoration-2 underline-offset-2 hover:text-bakko-greenDark cursor-pointer">Conditions d'Utilisation</button>,
+                      et j'autorise Bakko à m'envoyer le lien de l'application sur WhatsApp au lancement.
+                    </span>
+                  </label>
+                </div>
+
+                <!-- CTA Principal -->
+                <button
+                  type="submit"
+                  id="submit-vip-btn"
+                  class="w-full min-h-[56px] bg-bakko-green hover:bg-bakko-greenDark active:scale-[0.99] text-bakko-dark font-display font-black text-lg rounded-2xl shadow-emerald-glow transition-all flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <span id="submit-vip-label">Réserver mon Pass VIP Gratuit</span>
+                  <svg id="submit-vip-arrow" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </button>
+
+                <div class="pt-1 flex flex-wrap items-center justify-center gap-x-5 gap-y-1.5 text-[11px] font-semibold text-slate-500">
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    100 % gratuit et sans engagement
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                    Conforme Loi 2019-014 (Togo)
+                  </span>
+                </div>
+              </form>
+            </div>
+
+            <!-- VUE 2 : PASS VIP MEMBRE FONDATEUR (POST-INSCRIPTION) -->
+            <div id="vip-dashboard" class="hidden space-y-5">
+              <div class="bg-emerald-50 border-2 border-bakko-green rounded-2xl p-4 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-bakko-green text-bakko-dark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="font-display font-black text-lg text-bakko-dark leading-tight">
+                    Félicitations <span id="vip-welcome-name"></span> ! Ta place VIP est bloquée.
+                  </h2>
+                  <p class="text-xs sm:text-sm text-emerald-900 font-medium mt-0.5">
+                    Télécharge ton Pass ci-dessous et garde-le dans ta galerie pour nos tournages à Lomé.
+                  </p>
+                </div>
+              </div>
+
+              <!-- CARTE PASS VIP MEMBRE FONDATEUR -->
+              <div class="vip-pattern rounded-3xl p-5 sm:p-7 text-white shadow-vip-card border border-white/15 relative overflow-hidden">
+                <!-- Bandeau supérieur -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/15">
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-bakko-green flex items-center justify-center shadow-sm">
+                      <span class="font-display font-black text-bakko-dark text-xl">B</span>
+                    </div>
+                    <div>
+                      <div class="font-display font-black text-lg tracking-tight leading-none">bakko</div>
+                      <div class="text-[10px] font-bold tracking-widest uppercase text-bakko-green mt-0.5">Membre Fondateur • Lomé</div>
+                    </div>
+                  </div>
+                  <span class="inline-block bg-bakko-gold text-bakko-dark font-display font-black text-xs px-3 py-1 rounded-full shadow-sm">
+                    +500 FCFA VERROUILLÉS
+                  </span>
+                </div>
+
+                <!-- Corps principal 12 colonnes : infos membre + vrai QR Code -->
+                <div class="py-6 grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+                  <div class="sm:col-span-7 space-y-4 min-w-0">
+                    <div class="inline-flex items-center gap-1.5 bg-bakko-green/15 border border-bakko-green/40 text-bakko-green text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                      <span class="w-1.5 h-1.5 rounded-full bg-bakko-green"></span>
+                      Pass VIP Actif
+                    </div>
+
+                    <div>
+                      <div class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Numéro de Membre</div>
+                      <div id="vip-member-number" class="font-display font-black text-4xl sm:text-5xl text-bakko-green tracking-tight leading-none mt-1">
+                        #0225
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Titulaire &amp; Quartier</div>
+                      <div class="font-display font-bold text-xl sm:text-2xl text-white truncate mt-0.5">
+                        <span id="vip-card-name">Membre</span>
+                      </div>
+                      <div class="text-xs sm:text-sm font-semibold text-emerald-300 flex items-center gap-1.5 mt-1">
+                        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                          <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span id="vip-card-neighborhood">Campus UL</span> • Lomé
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sm:col-span-5 flex flex-col items-center">
+                    <div class="bg-white p-3 rounded-2xl shadow-lg ring-4 ring-white/10 inline-flex flex-col items-center">
+                      <svg id="vip-qr-svg" class="w-32 h-32 sm:w-36 sm:h-36" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="QR Code Pass VIP"></svg>
+                      <span class="mt-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-500">Scanne pour inviter</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Barre de code parrainage copiable en un clic -->
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-3 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <div class="text-[10px] uppercase tracking-widest text-slate-300 font-bold">Ton code de parrainage</div>
+                    <strong id="vip-card-refcode" class="font-mono text-bakko-gold font-black text-base sm:text-lg tracking-wider">BAK-MEM225</strong>
+                  </div>
+                  <button
+                    type="button"
+                    id="copy-code-btn"
+                    onclick="copyReferralCode()"
+                    class="bg-white text-bakko-dark hover:bg-bakko-green hover:text-bakko-dark text-xs font-extrabold px-3.5 py-2.5 rounded-xl transition-all inline-flex items-center gap-1.5 shadow-xs cursor-pointer"
+                  >
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                    </svg>
+                    <span id="copy-code-label">Copier le code</span>
+                  </button>
+                </div>
+
+                <!-- Pied de carte -->
+                <div class="pt-4 mt-4 border-t border-white/15 flex items-center justify-between gap-2 text-[11px] font-bold text-slate-300">
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-4 h-2.5 rounded-[2px]" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <rect width="24" height="16" fill="#006A4E"/>
+                      <rect y="3.2" width="24" height="3.2" fill="#FFCE00"/>
+                      <rect y="9.6" width="24" height="3.2" fill="#FFCE00"/>
+                      <rect width="9.6" height="9.6" fill="#D21034"/>
+                      <polygon points="4.8,1.8 5.6,4.2 8.1,4.2 6.1,5.7 6.8,8.1 4.8,6.6 2.8,8.1 3.5,5.7 1.5,4.2 4.0,4.2" fill="#FFFFFF"/>
+                    </svg>
+                    Lomé, Togo • Lancement 2026
+                  </span>
+                  <span class="text-slate-400">500 Premiers Fondateurs</span>
+                </div>
+              </div>
+
+              <!-- Boutons d'action -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button
+                  type="button"
+                  id="download-pass-btn"
+                  onclick="downloadVipPassPng()"
+                  class="min-h-[52px] bg-bakko-dark hover:bg-slate-800 text-white font-display font-bold text-sm sm:text-base px-4 py-3 rounded-2xl shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <svg class="w-5 h-5 text-bakko-gold" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  <span>Télécharger mon Pass (PNG)</span>
+                </button>
+
+                <a
+                  href="https://chat.whatsapp.com/GRS2qQhDmsI5iGzyfvJRCW?s=cl&amp;p=i&amp;iam=2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onclick="showActionToast('Ouverture du Groupe WhatsApp officiel Bakko.')"
+                  class="min-h-[52px] bg-[#25D366] hover:bg-[#1ebe5d] text-bakko-dark font-display font-black text-sm sm:text-base px-4 py-3 rounded-2xl shadow-emerald-glow transition-all flex items-center justify-center gap-2"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12.031 2C6.508 2 2.016 6.492 2.016 12.015c0 1.766.461 3.49 1.337 5.012L2 22l5.106-1.339a9.97 9.97 0 004.925 1.298h.004c5.522 0 10.015-4.492 10.015-10.015C22.05 6.422 17.554 2 12.031 2zm5.826 14.23c-.246.693-1.43 1.326-1.976 1.409-.506.077-1.15.109-1.855-.116-.427-.136-.974-.316-1.674-.618-2.946-1.273-4.87-4.242-5.018-4.438-.147-.196-1.198-1.594-1.198-3.041 0-1.447.758-2.159 1.028-2.454.27-.295.59-.369.786-.369.196 0 .393.002.565.01.181.009.424-.069.663.507.246.59.835 2.037.909 2.184.073.148.122.32.024.516-.098.197-.147.32-.295.492-.147.172-.31.384-.442.516-.147.147-.301.307-.129.602.172.295.764 1.26 1.64 2.042 1.127 1.005 2.078 1.317 2.373 1.464.295.148.467.123.639-.074.172-.197.737-.86.933-1.155.197-.295.393-.246.663-.147.27.098 1.72.811 2.015.959.295.147.491.221.565.344.074.123.074.713-.172 1.406z"/>
+                  </svg>
+                  <span>Rejoindre le Groupe WhatsApp</span>
+                </a>
+              </div>
+
+              <!-- MODULE PARRAINAGE + CLASSEMENT TOP 3 -->
+              <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm space-y-4">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                      <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                      <path d="M4 22h16"/>
+                      <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+                    </svg>
+                    Concours Top Parrain
+                  </span>
+                  <h3 class="font-display font-black text-lg text-bakko-dark mt-2">
+                    Gagne jusqu'à 25 000 FCFA cash avant la sortie
+                  </h3>
+                  <p class="text-xs text-slate-600 mt-0.5">
+                    Partage ton lien unique sur WhatsApp pour grimper dans le Top 3 de Lomé.
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-2xl p-1.5 pl-3">
+                  <input
+                    type="text"
+                    id="personal-ref-link"
+                    readonly
+                    class="w-full bg-transparent text-xs sm:text-sm font-mono font-bold text-bakko-dark outline-none truncate"
+                  />
+                  <button
+                    type="button"
+                    id="copy-ref-btn"
+                    onclick="copyReferralLink()"
+                    class="shrink-0 bg-bakko-dark hover:bg-slate-800 text-white text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all inline-flex items-center gap-1.5 cursor-pointer"
+                  >
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                    </svg>
+                    <span id="copy-ref-label">Copier</span>
+                  </button>
+                </div>
+
+                <a
+                  id="whatsapp-share-btn"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full min-h-[48px] bg-bakko-greenSoft hover:bg-emerald-100 border border-emerald-200 text-bakko-dark font-display font-bold text-sm sm:text-base rounded-2xl flex items-center justify-center gap-2 transition-all"
+                >
+                  <svg class="w-4 h-4 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <circle cx="18" cy="5" r="3"/>
+                    <circle cx="6" cy="12" r="3"/>
+                    <circle cx="18" cy="19" r="3"/>
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                  </svg>
+                  <span>Inviter mes amis sur WhatsApp</span>
+                </a>
+
+                <div class="pt-3 border-t border-slate-100">
+                  <div class="flex items-center justify-between text-xs font-bold text-slate-500 mb-2.5">
+                    <span>Top 3 Parrains en direct</span>
+                    <span>Cash à gagner</span>
+                  </div>
+                  <div id="top-referrers-list" class="space-y-2 text-xs sm:text-sm"></div>
+                </div>
+              </div>
+
+              <div class="text-center">
+                <button
+                  type="button"
+                  onclick="resetRegistrationDemo()"
+                  class="text-xs font-semibold text-slate-400 hover:text-bakko-dark underline underline-offset-4 transition-colors cursor-pointer"
+                >
+                  Inscrire une autre personne
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION COMMENT ÇA MARCHE (3 ÉTAPES CLAIRES)                          -->
+    <!-- ===================================================================== -->
+    <section id="comment-ca-marche" class="py-16 sm:py-20 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-bakko-greenDark bg-bakko-greenSoft px-3 py-1 rounded-full">
+            Simple. Rapide. Instantané.
+          </span>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-bakko-dark mt-3">
+            Comment Bakko te fait gagner du cash tous les jours ?
+          </h2>
+          <p class="text-slate-600 mt-2.5 text-sm sm:text-base font-medium">
+            Zéro carte bancaire requise. Ça fonctionne même quand tu paies en espèces.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-bakko-surface border border-slate-200/70 rounded-3xl p-7 hover:border-bakko-green/50 transition-all">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-bakko-dark text-bakko-gold flex items-center justify-center shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                  <path d="M3 6h18"/>
+                  <path d="M16 10a4 4 0 0 1-8 0"/>
+                </svg>
+              </div>
+              <span class="font-display font-black text-2xl text-slate-300">01</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-bakko-dark mb-2">
+              Achète comme d'habitude
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed font-medium">
+              Prends ton shawarma, ta coupe chez le barbier ou tes baskets chez un commerçant partenaire. Paie en <strong class="text-bakko-dark">cash, Mixx by Yas ou Flooz</strong>.
+            </p>
+          </div>
+
+          <div class="bg-bakko-surface border border-slate-200/70 rounded-3xl p-7 hover:border-bakko-green/50 transition-all">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-bakko-green text-bakko-dark flex items-center justify-center shadow-emerald-glow">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <rect width="5" height="5" x="3" y="3" rx="1"/>
+                  <rect width="5" height="5" x="16" y="3" rx="1"/>
+                  <rect width="5" height="5" x="3" y="16" rx="1"/>
+                  <path d="M21 16h-3a2 2 0 0 0-2 2v3"/>
+                  <path d="M21 21v.01"/>
+                  <path d="M12 7v3a2 2 0 0 1-2 2H7"/>
+                  <path d="M3 12h.01"/>
+                  <path d="M12 3h.01"/>
+                  <path d="M12 16v.01"/>
+                  <path d="M16 12h1"/>
+                  <path d="M21 12v.01"/>
+                  <path d="M12 21v-1"/>
+                </svg>
+              </div>
+              <span class="font-display font-black text-2xl text-slate-300">02</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-bakko-dark mb-2">
+              Scanne le QR au comptoir
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed font-medium">
+              Scanne le chevalet vert Bakko posé à la caisse (ou tape son code à 4 chiffres), entre le montant payé et le vendeur valide en <strong class="text-bakko-dark">2 secondes</strong>.
+            </p>
+          </div>
+
+          <div class="bg-bakko-surface border border-slate-200/70 rounded-3xl p-7 hover:border-bakko-green/50 transition-all">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-bakko-gold text-bakko-dark flex items-center justify-center shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/>
+                  <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>
+                </svg>
+              </div>
+              <span class="font-display font-black text-2xl text-slate-300">03</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-bakko-dark mb-2">
+              Encaisse tes gains
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed font-medium">
+              Convertis ton cashback en <strong class="text-bakko-dark">forfait internet ou forfait appel dès 200 F</strong> ou retire sur <strong class="text-bakko-dark">Mixx by Yas / Flooz dès 2 000 F</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION AVANTAGES MEMBRE FONDATEUR (500 PLACES)                       -->
+    <!-- ===================================================================== -->
+    <section id="avantages" class="py-16 sm:py-20 bg-bakko-surface border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-bakko-greenDark bg-bakko-greenSoft px-3 py-1 rounded-full">
+            500 Premiers Membres Fondateurs
+          </span>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-bakko-dark mt-3">
+            Ce que tu débloques avec ton Pass VIP
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white border border-slate-200/80 rounded-3xl p-7 shadow-xs">
+            <div class="w-12 h-12 rounded-2xl bg-bakko-greenSoft text-bakko-greenDark flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <rect x="3" y="8" width="18" height="4" rx="1"/>
+                <path d="M12 8v13"/>
+                <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+                <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-bakko-dark mb-2">
+              +500 FCFA offerts au lancement
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed font-medium">
+              Verrouillés sur ton compte Membre Fondateur et débloqués dès ton premier achat validé chez un partenaire à Lomé.
+            </p>
+          </div>
+
+          <div class="bg-white border border-slate-200/80 rounded-3xl p-7 shadow-xs">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="m22 8-6 4 6 4V8Z"/>
+                <rect width="14" height="12" x="2" y="6" rx="2" ry="2"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-bakko-dark mb-2">
+              Pass VIP pour nos vidéos de rue
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed font-medium">
+              Montre ton Pass sur ton téléphone si l'équipe Bakko te croise en ville et gagne jusqu'à <strong class="text-bakko-dark">10 000 FCFA cash</strong> devant la caméra.
+            </p>
+          </div>
+
+          <div class="bg-white border border-slate-200/80 rounded-3xl p-7 shadow-xs">
+            <div class="w-12 h-12 rounded-2xl bg-slate-900 text-bakko-gold flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                <path d="M4 22h16"/>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-bakko-dark mb-2">
+              Concours Top Parrain (50 000 F)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed font-medium">
+              Invite tes amis sur WhatsApp : <strong class="text-bakko-dark">25 000 F</strong> (1er), <strong class="text-bakko-dark">15 000 F</strong> (2e) et <strong class="text-bakko-dark">10 000 F</strong> (3e) remis en direct avant la sortie.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- BANDEAU COMMERÇANTS PARTENAIRES                                       -->
+    <!-- ===================================================================== -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto bg-bakko-dark rounded-3xl p-6 sm:p-10 text-white relative overflow-hidden shadow-vip-card">
+        <div class="pointer-events-none absolute -right-16 -bottom-16 w-64 h-64 rounded-full bg-bakko-green/25 blur-3xl"></div>
+        <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-1.5 bg-bakko-green/20 text-bakko-green text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/>
+                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+                <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/>
+                <path d="M2 7h20"/>
+                <path d="M22 7v3a2 2 0 0 1-2 2v0a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12v0a2 2 0 0 1-2-2V7"/>
+              </svg>
+              Espace Commerçants &amp; Gérants
+            </span>
+            <h2 class="font-display font-black text-2xl sm:text-3xl mt-3 leading-tight">
+              Vous avez un fast-food, barbershop, maquis moderne ou boutique à Lomé ?
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base mt-2 font-medium leading-relaxed">
+              Rejoignez les <strong class="text-white">25 premiers partenaires pilotes</strong> : <strong class="text-bakko-gold">5 000 FCFA de budget fidélité offerts</strong> et mise en avant dans nos vidéos TikTok à Lomé. Zéro abonnement fixe.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="openModal('merchant-modal')"
+            class="shrink-0 w-full lg:w-auto min-h-[54px] bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base px-6 py-3.5 rounded-2xl shadow-emerald-glow transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Devenir Commerce Partenaire</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FAQ ANTI-OBJECTIONS                                                   -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="py-16 sm:py-20 bg-bakko-surface border-t border-slate-100">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-bakko-greenDark bg-bakko-greenSoft px-3 py-1 rounded-full">
+            Questions fréquentes
+          </span>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-bakko-dark mt-2">
+            On répond cash à tes questions
+          </h2>
+        </div>
+
+        <div class="space-y-3" id="faq-accordion">
+          <div class="faq-item open bg-white border border-slate-200/80 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-bakko-dark text-base sm:text-lg cursor-pointer">
+              <span>Est-ce vraiment gratuit ?</span>
+              <svg class="faq-chevron w-5 h-5 text-bakko-greenDark shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content px-5">
+              <p class="pb-4 text-sm text-slate-600 leading-relaxed font-medium">
+                <strong class="text-bakko-dark">Oui, 100 % gratuit pour les clients.</strong> Tu ne paies jamais d'abonnement ni de frais d'inscription. Tu n'as jamais besoin d'envoyer de l'argent sur Bakko pour gagner : tu continues simplement tes achats habituels chez nos commerçants partenaires.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white border border-slate-200/80 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-bakko-dark text-base sm:text-lg cursor-pointer">
+              <span>D'où vient l'argent du cashback ?</span>
+              <svg class="faq-chevron w-5 h-5 text-bakko-greenDark shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content px-5">
+              <p class="pb-4 text-sm text-slate-600 leading-relaxed font-medium">
+                C'est un modèle commercial transparent : <strong class="text-bakko-dark">les commerçants paient une petite commission publicitaire</strong> à Bakko pour attirer et fidéliser des clients dans leur boutique, et Bakko te reverse une grande partie de cette commission en cashback. Aucun dépôt d'argent n'est jamais demandé.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white border border-slate-200/80 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-bakko-dark text-base sm:text-lg cursor-pointer">
+              <span>Comment je retire mon argent au lancement ?</span>
+              <svg class="faq-chevron w-5 h-5 text-bakko-greenDark shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content px-5">
+              <p class="pb-4 text-sm text-slate-600 leading-relaxed font-medium">
+                Dès <strong class="text-bakko-dark">200 FCFA</strong> cumulés, convertis tes gains en <strong class="text-bakko-dark">forfait internet ou forfait appel (Yas / Moov)</strong> en un clic ; et dès <strong class="text-bakko-dark">2 000 FCFA</strong>, demande un transfert vers ton compte <strong class="text-bakko-dark">Mixx by Yas</strong> ou <strong class="text-bakko-dark">Flooz</strong> via nos partenaires de paiement agréés.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white border border-slate-200/80 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-bakko-dark text-base sm:text-lg cursor-pointer">
+              <span>Pourquoi demandez-vous mon numéro WhatsApp ?</span>
+              <svg class="faq-chevron w-5 h-5 text-bakko-greenDark shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content px-5">
+              <p class="pb-4 text-sm text-slate-600 leading-relaxed font-medium">
+                Uniquement pour t'envoyer ton accès prioritaire (réservé aux <strong class="text-bakko-dark">500 places VIP</strong>) le jour du lancement et rattacher ton bonus de +500 FCFA à ton compte. Conformément à la <strong class="text-bakko-dark">Loi togolaise n°2019-014</strong>, nous ne revendons jamais ton numéro et tu peux te désinscrire à tout moment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-bakko-dark text-slate-300 pt-12 pb-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-800">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-bakko-green flex items-center justify-center font-display font-black text-bakko-dark text-xl">
+              B
+            </div>
+            <span class="font-display font-black text-2xl text-white tracking-tight">bakko</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            La plateforme de fidélité commerciale et de cashback local conçue pour la jeunesse et les commerçants de Lomé, Togo.
+          </p>
+          <p class="text-[11px] text-slate-500 leading-relaxed">
+            Bakko est un programme de fidélité et de récompenses marketing. Bakko n'est ni une banque, ni un établissement de microfinance, ni un émetteur de monnaie électronique au sens de la réglementation UEMOA/BCEAO.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5">
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider">Cadre Légal &amp; Protection</h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <button type="button" onclick="openModal('privacy-modal')" class="hover:text-bakko-green transition-colors text-left cursor-pointer">
+                Politique de Confidentialité (Loi n°2019-014 Togo)
+              </button>
+            </li>
+            <li>
+              <button type="button" onclick="openModal('terms-modal')" class="hover:text-bakko-green transition-colors text-left cursor-pointer">
+                Conditions Générales &amp; Règlement (UEMOA)
+              </button>
+            </li>
+            <li>
+              <button type="button" onclick="openModal('legal-modal')" class="hover:text-bakko-green transition-colors text-left cursor-pointer">
+                Mentions Légales &amp; Contact Support
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5">
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider">Nous contacter</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-bakko-green shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Lomé, République Togolaise</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-bakko-green shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span>contact@bakko.tg</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-bakko-green shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+              <span>privacy@bakko.tg</span>
+            </li>
+            <li>
+              <button type="button" onclick="openModal('merchant-modal')" class="text-bakko-green hover:underline font-semibold cursor-pointer">
+                Devenir commerce partenaire
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>© 2026 BAKKO Togo. Tous droits réservés.</p>
+        <p class="flex items-center gap-2">
+          <span>Conforme Loi n°2019-014 (IPDCP Togo)</span>
+          <span>•</span>
+          <span class="inline-flex items-center gap-1.5">
+            Conçu à Lomé
+            <svg class="w-4 h-3 rounded-[2px]" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="24" height="16" fill="#006A4E"/>
+              <rect y="3.2" width="24" height="3.2" fill="#FFCE00"/>
+              <rect y="9.6" width="24" height="3.2" fill="#FFCE00"/>
+              <rect width="9.6" height="9.6" fill="#D21034"/>
+              <polygon points="4.8,1.8 5.6,4.2 8.1,4.2 6.1,5.7 6.8,8.1 4.8,6.6 2.8,8.1 3.5,5.7 1.5,4.2 4.0,4.2" fill="#FFFFFF"/>
+            </svg>
+          </span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback utilisateur -->
+  <div id="action-toast" class="hidden fixed top-20 right-4 left-4 sm:left-auto sm:max-w-sm z-50 bg-bakko-dark text-white border border-bakko-green/40 shadow-2xl rounded-2xl px-4 py-3 text-sm font-semibold flex items-center gap-2.5 toast-enter">
+    <span class="w-6 h-6 rounded-full bg-bakko-green text-bakko-dark flex items-center justify-center shrink-0">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <polyline points="20 6 9 17 4 12"/>
+      </svg>
+    </span>
+    <span id="action-toast-msg"></span>
+  </div>
+
+  <!-- MODALE 1 : POLITIQUE DE CONFIDENTIALITÉ -->
+  <div id="privacy-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3 bg-bakko-surface">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-bakko-greenDark">Conformité Loi n°2019-014 (Togo)</span>
+          <h3 id="privacy-title" class="font-display font-black text-xl text-bakko-dark">Politique de Confidentialité</h3>
+        </div>
+        <button type="button" onclick="closeModal('privacy-modal')" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-200 text-bakko-dark flex items-center justify-center cursor-pointer" aria-label="Fermer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
+        <p class="text-xs font-semibold text-slate-400">Dernière mise à jour : Novembre 2026 • République Togolaise</p>
+        <p>
+          La présente Politique de Confidentialité explique de manière transparente comment <strong class="text-bakko-dark">BAKKO</strong> collecte, utilise et protège vos données personnelles lors de votre inscription à la liste d'attente pré-lancement, conformément à la <strong class="text-bakko-dark">Loi n°2019-014 du 29 octobre 2019 relative à la protection des données à caractère personnel en République Togolaise</strong>.
+        </p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">1. Responsable du traitement</h4>
+        <p>Le traitement des données est assuré par l'équipe éditrice du projet <strong class="text-bakko-dark">BAKKO</strong>, basée à Lomé, République Togolaise. Contact dédié : <strong class="text-bakko-dark">privacy@bakko.tg</strong>.</p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">2. Données collectées</h4>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Prénom :</strong> pour personnaliser votre Pass VIP Membre Fondateur.</li>
+          <li><strong>Numéro WhatsApp (+228) :</strong> pour vous transmettre le lien d'accès au lancement et rattacher votre bonus.</li>
+          <li><strong>Quartier à Lomé :</strong> pour prioriser les zones de déploiement de nos commerçants partenaires.</li>
+          <li><strong>Code parrain (facultatif) :</strong> pour comptabiliser les invitations dans le concours de pré-lancement.</li>
+        </ul>
+        <p>Aucune donnée bancaire, aucun code secret Mobile Money et aucune pièce d'identité ne sont demandés sur cette page.</p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">3. Base légale &amp; Finalités</h4>
+        <p>Le traitement repose exclusivement sur votre <strong class="text-bakko-dark">consentement libre, spécifique, éclairé et univoque</strong> exprimé via la case à cocher du formulaire.</p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">4. Zéro revente &amp; Durée de conservation</h4>
+        <p><strong class="text-bakko-dark">BAKKO s'engage à ne jamais vendre, louer ni céder vos données personnelles à des tiers commerciaux.</strong> Les données sont conservées pour une durée maximale de <strong class="text-bakko-dark">12 mois</strong> à compter du lancement officiel si le compte n'est pas activé.</p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">5. Vos droits &amp; Autorité de contrôle (IPDCP)</h4>
+        <p>Vous disposez à tout moment d'un droit d'accès, de rectification, d'opposition et d'effacement en écrivant à <strong class="text-bakko-dark">privacy@bakko.tg</strong> ou en répondant « STOP » sur WhatsApp, ainsi que du droit de saisir l'<strong class="text-bakko-dark">IPDCP</strong> au Togo.</p>
+      </div>
+      <div class="px-6 py-4 border-t border-slate-100 bg-slate-50 flex justify-end">
+        <button type="button" onclick="closeModal('privacy-modal')" class="bg-bakko-dark text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-slate-800 cursor-pointer">J'ai compris</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE 2 : CONDITIONS GÉNÉRALES -->
+  <div id="terms-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3 bg-bakko-surface">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-bakko-greenDark">Conformité UEMOA / BCEAO</span>
+          <h3 id="terms-title" class="font-display font-black text-xl text-bakko-dark">Conditions Générales &amp; Règlement</h3>
+        </div>
+        <button type="button" onclick="closeModal('terms-modal')" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-200 text-bakko-dark flex items-center justify-center cursor-pointer" aria-label="Fermer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
+        <h4 class="font-display font-bold text-bakko-dark text-base">1. Nature juridique du service (Conformité UEMOA / BCEAO)</h4>
+        <p>
+          <strong class="text-bakko-dark">BAKKO est exclusivement un programme de fidélité commerciale et de récompenses marketing (cashback).</strong> Bakko n'est ni une banque, ni un établissement de crédit, ni un émetteur de monnaie électronique. Toute conversion vers Mobile Money (Mixx by Yas, Flooz) ou en forfaits télécoms est exécutée via des prestataires agréés.
+        </p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">2. Conditions du Bonus Membre Fondateur (+500 FCFA)</h4>
+        <ul class="list-disc pl-5 space-y-1">
+          <li>L'offre de bienvenue de <strong>500 FCFA</strong> est réservée aux <strong>500 premiers inscrits</strong> validés avant la clôture des 500 places.</li>
+          <li>Le bonus est crédité dans le portefeuille de récompenses et <strong>débloqué uniquement après la réalisation d'un premier achat réel validé d'au moins 1 000 FCFA</strong> chez un commerçant partenaire Bakko dans les 30 jours suivant le lancement.</li>
+          <li><strong>Lutte anti-fraude :</strong> Strictement limité à un (1) Pass VIP et un (1) bonus par personne physique et numéro de téléphone unique.</li>
+        </ul>
+        <h4 class="font-display font-bold text-bakko-dark text-base">3. Règlement du Concours « Top Parrain »</h4>
+        <p>
+          Les trois (3) participants cumulant le plus grand nombre d'inscriptions valides et uniques via leur lien personnel avant la clôture des 500 places reçoivent : <strong>25 000 FCFA</strong> (1er), <strong>15 000 FCFA</strong> (2e) et <strong>10 000 FCFA</strong> (3e) après vérification anti-doublon.
+        </p>
+        <h4 class="font-display font-bold text-bakko-dark text-base">4. Animations de rue &amp; Droit à l'image</h4>
+        <p>
+          Aucune image d'un participant aux défis de rue à Lomé n'est diffusée sans son consentement exprès recueilli sur place.
+        </p>
+      </div>
+      <div class="px-6 py-4 border-t border-slate-100 bg-slate-50 flex justify-end">
+        <button type="button" onclick="closeModal('terms-modal')" class="bg-bakko-dark text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-slate-800 cursor-pointer">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE 3 : MENTIONS LÉGALES -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3 bg-bakko-surface">
+        <h3 id="legal-title" class="font-display font-black text-xl text-bakko-dark">Mentions Légales &amp; Contact</h3>
+        <button type="button" onclick="closeModal('legal-modal')" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-200 text-bakko-dark flex items-center justify-center cursor-pointer" aria-label="Fermer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
+        <div>
+          <h4 class="font-display font-bold text-bakko-dark">Éditeur de la plateforme</h4>
+          <p><strong>Projet &amp; Équipe BAKKO</strong> — Initiative technologique de fidélité commerciale locale.<br />Siège opérationnel : Lomé, Région Maritime, République Togolaise.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-bakko-dark">Contact &amp; Exercice de vos droits</h4>
+          <p>
+            Support utilisateurs &amp; commerçants : <strong>contact@bakko.tg</strong><br />
+            Protection des données &amp; désinscription : <strong>privacy@bakko.tg</strong><br />
+            Désinscription WhatsApp immédiate : répondez simplement <strong>STOP</strong> à nos notifications.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-bakko-dark">Propriété intellectuelle</h4>
+          <p>La marque <strong>BAKKO</strong>, le logo, la charte graphique et le concept de Pass VIP sont protégés conformément aux règles OAPI.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-bakko-dark">Marques citées</h4>
+          <p>Mixx by Yas et Flooz sont des marques déposées appartenant à leurs opérateurs respectifs au Togo.</p>
+        </div>
+      </div>
+      <div class="px-6 py-4 border-t border-slate-100 bg-slate-50 flex justify-end">
+        <button type="button" onclick="closeModal('legal-modal')" class="bg-bakko-dark text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-slate-800 cursor-pointer">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE 4 : PRÉ-INSCRIPTION COMMERÇANT PARTENAIRE -->
+  <div id="merchant-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="merchant-title">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3 bg-bakko-dark text-white">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-bakko-green">25 Places Pilotes • Lomé</span>
+          <h3 id="merchant-title" class="font-display font-black text-xl">Devenir Commerce Partenaire</h3>
+        </div>
+        <button type="button" onclick="closeModal('merchant-modal')" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer" aria-label="Fermer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto">
+        <form id="merchant-form" class="space-y-4" novalidate>
+          <div class="text-xs sm:text-sm text-slate-700 bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 font-medium flex items-start gap-2.5">
+            <svg class="w-5 h-5 text-bakko-greenDark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <rect x="3" y="8" width="18" height="4" rx="1"/>
+              <path d="M12 8v13"/>
+              <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+              <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+            </svg>
+            <span><strong class="text-bakko-dark">Offre Lancement :</strong> 5 000 FCFA de budget cashback offerts + chevalet QR imprimé gratuit + passage vidéo TikTok dans votre boutique.</span>
+          </div>
+
+          <div id="merchant-error" class="hidden bg-rose-50 border border-rose-200 text-rose-700 rounded-xl px-3.5 py-2.5 text-xs font-semibold"></div>
+
+          <div>
+            <label for="m-name" class="block text-xs font-bold text-bakko-dark mb-1">Nom du commerce / boutique *</label>
+            <input type="text" id="m-name" required placeholder="Ex : Tasty Shawarma UL, King's Barber..." class="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-sm font-semibold" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="m-category" class="block text-xs font-bold text-bakko-dark mb-1">Catégorie *</label>
+              <select id="m-category" required class="w-full min-h-[46px] px-3 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-sm font-semibold bg-white">
+                <option value="" disabled selected>Choisir...</option>
+                <option value="Fast-Food / Maquis">Fast-Food / Restaurant</option>
+                <option value="Barbershop / Beauté">Barbershop / Salon / Onglerie</option>
+                <option value="Mode / Sneakers">Boutique Mode / Sneakers</option>
+                <option value="Tech / Accessoires">Accessoires Tech / Téléphones</option>
+                <option value="Loisirs / Sport">Loisirs / Salle de Jeux / Sport</option>
+                <option value="Autre">Autre commerce</option>
+              </select>
+            </div>
+            <div>
+              <label for="m-zone" class="block text-xs font-bold text-bakko-dark mb-1">Quartier à Lomé *</label>
+              <select id="m-zone" required class="w-full min-h-[46px] px-3 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-sm font-semibold bg-white">
+                <option value="" disabled selected>Choisir...</option>
+                <option value="Campus UL">Campus UL</option>
+                <option value="Tokoin">Tokoin</option>
+                <option value="Hédzranawoé">Hédzranawoé</option>
+                <option value="Agoè Assiyéyé / Cacavéli">Agoè Assiyéyé / Cacavéli</option>
+                <option value="Adidogomé">Adidogomé</option>
+                <option value="Bè / Dékon">Bè / Dékon</option>
+                <option value="Baguida / Avépozo">Baguida / Avépozo</option>
+                <option value="Autre quartier de Lomé">Autre quartier</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="m-phone" class="block text-xs font-bold text-bakko-dark mb-1">Numéro WhatsApp du gérant (+228) *</label>
+            <div class="flex items-stretch rounded-xl border-2 border-slate-200 focus-within:border-bakko-green overflow-hidden">
+              <span class="px-3 bg-slate-100 border-r border-slate-200 flex items-center text-xs font-bold text-bakko-dark">+228</span>
+              <input type="tel" id="m-phone" required inputmode="numeric" maxlength="11" placeholder="90 00 00 00" class="w-full min-h-[46px] px-3 py-2.5 outline-none text-sm font-bold" />
+            </div>
+          </div>
+
+          <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+            <input type="checkbox" id="m-consent" required class="mt-0.5 w-4 h-4 accent-[#00D26A] shrink-0" />
+            <span>J'accepte d'être recontacté par l'équipe Bakko sur WhatsApp pour activer mon espace commerçant (conforme Loi n°2019-014 Togo).</span>
+          </label>
+
+          <button type="submit" id="submit-merchant-btn" class="w-full min-h-[50px] bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base rounded-2xl shadow-emerald-glow transition-all cursor-pointer">
+            Demander mon pack partenaire gratuit
+          </button>
+        </form>
+
+        <div id="merchant-success" class="hidden text-center py-6 space-y-3">
+          <div class="w-16 h-16 rounded-full bg-bakko-greenSoft text-bakko-greenDark flex items-center justify-center mx-auto">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <h4 class="font-display font-black text-xl text-bakko-dark">Demande enregistrée</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Merci. L'équipe terrain Bakko va contacter <strong id="m-success-biz" class="text-bakko-dark"></strong> sur WhatsApp sous 24h pour planifier la pose de votre chevalet QR gratuit et activer vos <strong>5 000 FCFA</strong> de budget offert.
+          </p>
+          <button type="button" onclick="closeModal('merchant-modal')" class="mt-2 bg-bakko-dark text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-slate-800 cursor-pointer">
+            Retour à la page
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canvas caché pour la génération HD du Pass VIP téléchargeable -->
+  <canvas id="vip-pass-canvas" width="1080" height="1620" class="hidden"></canvas>
+
+  <script src="config.js"></script>
+  <script src="qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

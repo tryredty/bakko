@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','app.js','config.js','qrcode.min.js','bakko_liste_d_attente_vip_lom_togo.html'])fs.copyFileSync(f,'dist/'+f);\"",
+  "outputDirectory": "dist",
+  "cleanUrls": true
+}

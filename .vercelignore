@@ -1,0 +1,7 @@
+data/
+google-apps-script/
+server.js
+xlsx-writer.js
+inscriptions_bakko.xlsx
+inscriptions_bakko.csv
+dist/

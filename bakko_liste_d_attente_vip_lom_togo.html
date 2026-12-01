@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="refresh" content="0; url=index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAKKO — Redirection</title>
+  <script>
+    (function () {
+      var target = 'index.html' + (window.location.search || '') + (window.location.hash || '');
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 2rem; text-align: center;">
+  <p>Redirection vers la page d'inscription BAKKO...</p>
+  <p><a href="index.html">Ouvrir la page BAKKO</a></p>
+</body>
+</html>
