@@ -5,3 +5,8 @@ xlsx-writer.js
 inscriptions_bakko.xlsx
 inscriptions_bakko.csv
 dist/
+node_modules/
+src/
+tailwind.config.js
+package.json
+package-lock.json

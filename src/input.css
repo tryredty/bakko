@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Styles spécifiques (anciennement dans <style> de index.html) */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Outfit', sans-serif;
+}
+
+.vip-pattern {
+  background-image:
+    radial-gradient(circle at 85% 15%, rgba(0, 210, 106, 0.32) 0%, transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(250, 204, 21, 0.22) 0%, transparent 45%),
+    linear-gradient(135deg, #0F172A 0%, #111C35 55%, #0B2B1E 100%);
+}
+
+@keyframes slideUpFade {
+  0% { opacity: 0; transform: translateY(14px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.toast-enter {
+  animation: slideUpFade 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(540deg); opacity: 0; }
+}
+.confetti-piece {
+  position: fixed;
+  top: -12px;
+  z-index: 90;
+  pointer-events: none;
+  animation: confettiFall linear forwards;
+}
+
+.faq-content {
+  transition: max-height 0.28s ease, opacity 0.28s ease;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+.faq-item.open .faq-content {
+  max-height: 420px;
+  opacity: 1;
+}
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+  

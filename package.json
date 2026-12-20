@@ -1,0 +1,14 @@
+{
+  "name": "bakko-landing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Landing page liste d'attente BAKKO Lomé",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --watch",
+    "dev": "node server.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

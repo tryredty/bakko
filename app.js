@@ -3,33 +3,25 @@
 
   const cfg = window.BAKKO_CONFIG || {};
   const TOTAL_FOUNDER_SPOTS = Number(cfg.TOTAL_SPOTS) || 500;
-  const BASE_CLAIMED = Number(cfg.BASE_CLAIMED) || 224;
   const GOOGLE_SCRIPT_URL = (cfg.GOOGLE_SCRIPT_URL || '').trim();
   const POLL_INTERVAL_MS = Number(cfg.POLL_INTERVAL_MS) || 15000;
+  // Le compteur public ne s'affiche qu'à partir d'un vrai volume d'inscrits.
+  const SHOW_COUNTER_FROM = Number.isFinite(Number(cfg.SHOW_COUNTER_FROM)) ? Number(cfg.SHOW_COUNTER_FROM) : 50;
+  const SITE_URL = (cfg.SITE_URL || 'https://sitebakko.vercel.app/').trim();
+  const PAGE_LOADED_AT = Date.now();
 
   const STORAGE_KEYS = {
-    USER: 'bakko_vip_member_v2',
-    STATS: 'bakko_waitlist_stats_v2',
-    MERCHANT: 'bakko_merchant_lead_v2'
+    USER: 'bakko_vip_member_v3',
+    STATS: 'bakko_waitlist_stats_v3',
+    MERCHANT: 'bakko_merchant_lead_v3'
   };
 
+  // Aucune valeur fictive : tant que le serveur n'a pas répondu, on n'affiche aucun chiffre.
   const DEFAULT_STATS = {
     totalSpots: TOTAL_FOUNDER_SPOTS,
-    baseClaimed: BASE_CLAIMED,
-    claimed: BASE_CLAIMED,
-    remaining: TOTAL_FOUNDER_SPOTS - BASE_CLAIMED,
-    zones: [
-      { name: 'Campus UL', shortName: 'Campus UL', count: 68, target: 100 },
-      { name: 'Tokoin', shortName: 'Tokoin', count: 54, target: 100 },
-      { name: 'Agoè Assiyéyé / Cacavéli', shortName: 'Agoè', count: 42, target: 100 },
-      { name: 'Hédzranawoé', shortName: 'Hédzranawoé', count: 34, target: 100 },
-      { name: 'Adidogomé', shortName: 'Adidogomé', count: 26, target: 100 }
-    ],
-    topReferrers: [
-      { rank: 1, name: 'Kodjo A.', zone: 'Campus UL', count: 14, prize: '25 000 F' },
-      { rank: 2, name: 'Afi M.', zone: 'Tokoin', count: 11, prize: '15 000 F' },
-      { rank: 3, name: 'Yao K.', zone: 'Agoè', count: 9, prize: '10 000 F' }
-    ]
+    claimed: 0,
+    remaining: TOTAL_FOUNDER_SPOTS,
+    topReferrers: []
   };
 
   let stats = loadLocalStats();
@@ -55,7 +47,7 @@
     if (raw) {
       try {
         const parsed = JSON.parse(raw);
-        if (parsed && typeof parsed.claimed === 'number' && Array.isArray(parsed.zones)) {
+        if (parsed && typeof parsed.claimed === 'number' && Array.isArray(parsed.topReferrers)) {
           return parsed;
         }
       } catch (e) {}
@@ -69,15 +61,13 @@
 
   function applyStatsPayload(incoming) {
     if (!incoming || typeof incoming.claimed !== 'number') return;
+    const total = incoming.totalSpots || TOTAL_FOUNDER_SPOTS;
+    const claimed = Math.min(total, Math.max(0, incoming.claimed));
     stats = {
-      totalSpots: incoming.totalSpots || TOTAL_FOUNDER_SPOTS,
-      baseClaimed: incoming.baseClaimed || BASE_CLAIMED,
-      claimed: Math.min(TOTAL_FOUNDER_SPOTS, Math.max(BASE_CLAIMED, incoming.claimed)),
-      remaining: Math.max(0, (incoming.totalSpots || TOTAL_FOUNDER_SPOTS) - incoming.claimed),
-      zones: Array.isArray(incoming.zones) && incoming.zones.length ? incoming.zones : stats.zones,
-      topReferrers: Array.isArray(incoming.topReferrers) && incoming.topReferrers.length
-        ? incoming.topReferrers
-        : stats.topReferrers
+      totalSpots: total,
+      claimed: claimed,
+      remaining: Math.max(0, total - claimed),
+      topReferrers: Array.isArray(incoming.topReferrers) ? incoming.topReferrers : []
     };
     saveLocalStats();
     renderStatsAndZones();
@@ -166,19 +156,29 @@
     const claimed = Math.min(total, Math.max(0, stats.claimed));
     const remaining = Math.max(0, total - claimed);
     const pct = ((claimed / total) * 100).toFixed(1);
+    // Compteur affiché seulement s'il reflète un vrai volume (ou si c'est complet).
+    const showCounter = claimed >= SHOW_COUNTER_FROM || remaining <= 0;
+    const fr = function (n) { return n.toLocaleString('fr-FR'); };
 
     const setText = function (id, val) {
       const el = document.getElementById(id);
       if (el) el.textContent = val;
     };
+    const toggle = function (id, visible) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden', !visible);
+    };
 
-    setText('nav-claimed', claimed.toLocaleString('fr-FR'));
-    setText('nav-total', total.toLocaleString('fr-FR'));
-    setText('hook-claimed', claimed.toLocaleString('fr-FR'));
-    setText('hook-total', total.toLocaleString('fr-FR'));
-    setText('hero-claimed', claimed.toLocaleString('fr-FR'));
-    setText('hero-total', total.toLocaleString('fr-FR'));
-    setText('hero-remaining', remaining.toLocaleString('fr-FR'));
+    setText('nav-spots-label', showCounter ? fr(claimed) + ' / ' + fr(total) + ' places' : fr(total) + ' places');
+    setText('hook-spots-label', showCounter
+      ? 'Déjà ' + fr(claimed) + ' / ' + fr(total) + ' places prises'
+      : fr(total) + ' places Membre Fondateur');
+
+    toggle('live-gauge', showCounter);
+    toggle('gauge-placeholder', !showCounter);
+    setText('hero-claimed', fr(claimed));
+    setText('hero-total', fr(total));
+    setText('hero-remaining', fr(remaining));
     setText('hero-percent', pct);
 
     const bar = document.getElementById('hero-progress-bar');
@@ -191,7 +191,7 @@
       if (remaining <= 0) {
         submitBtn.disabled = true;
         submitBtn.classList.add('opacity-60', 'cursor-not-allowed');
-        submitLabel.textContent = 'Liste VIP complète (500 / 500)';
+        submitLabel.textContent = 'Places Fondateur complètes (' + fr(total) + ' / ' + fr(total) + ')';
       } else {
         submitBtn.disabled = false;
         submitBtn.classList.remove('opacity-60', 'cursor-not-allowed');
@@ -205,7 +205,15 @@
   function renderTopReferrers() {
     const container = document.getElementById('top-referrers-list');
     if (!container) return;
-    const list = stats.topReferrers || DEFAULT_STATS.topReferrers;
+    const list = Array.isArray(stats.topReferrers) ? stats.topReferrers : [];
+
+    if (!list.length) {
+      container.innerHTML =
+        '<p class="text-xs text-slate-500 bg-slate-50 border border-slate-200/70 rounded-xl px-3 py-2.5">' +
+        'Aucun parrainage pour l\'instant. Partage ton lien : le classement s\'affiche dès les premières inscriptions.' +
+        '</p>';
+      return;
+    }
 
     container.innerHTML = list.map(function (item, idx) {
       const rank = item.rank || (idx + 1);
@@ -223,7 +231,7 @@
             '<span>' + escapeHtml(item.name) + ' <span class="text-slate-500 font-medium text-xs">(' + escapeHtml(item.zone) + ')</span></span>' +
           '</div>' +
           '<div class="flex items-center gap-2">' +
-            '<span class="font-bold text-slate-600">' + item.count + ' amis</span>' +
+            '<span class="font-bold text-slate-600">' + Number(item.count || 0) + ' inscrits</span>' +
             '<span class="' + (isFirst ? 'bg-bakko-gold' : 'bg-slate-200') + ' text-bakko-dark font-black text-[11px] px-2 py-0.5 rounded-lg">' + escapeHtml(item.prize) + '</span>' +
           '</div>' +
         '</div>'
@@ -245,7 +253,7 @@
   function getPersonalReferralLink(refCode) {
     const baseUrl = (window.location.origin && window.location.origin !== 'null' && window.location.protocol.indexOf('http') === 0)
       ? window.location.origin + window.location.pathname
-      : 'https://sitebakko.vercel.app/';
+      : SITE_URL;
     return baseUrl + '?ref=' + encodeURIComponent(refCode);
   }
 
@@ -353,7 +361,7 @@
 
     const waMessage =
       'Salut ! Je viens de bloquer mon Pass VIP Membre Fondateur ' + numStr +
-      ' sur BAKKO, la nouvelle appli a Lome qui te rembourse du cash sur tes achats (convertible en forfaits internet et appel des 200 F ou Mixx/Flooz).\n\n' +
+      ' sur BAKKO, la nouvelle appli a Lome qui te rembourse une partie de tes achats (convertible en forfaits internet et appel des 200 F, ou retrait Mixx/Flooz des 10 000 F).\n\n' +
       'Inscris-toi en 15 sec avec mon lien pour recevoir +500 FCFA offerts au lancement avant la cloture des 500 places :\n' +
       personalLink;
     document.getElementById('whatsapp-share-btn').href = 'https://wa.me/?text=' + encodeURIComponent(waMessage);
@@ -390,71 +398,40 @@
     }
   }
 
-  async function submitVipRegistration(payload) {
-    // 1. Google Apps Script Web App si configuré
+  async function parseJsonResponse(res) {
+    try {
+      return await res.json();
+    } catch (e) {
+      throw new Error('invalid_response');
+    }
+  }
+
+  // Envoie l'inscription au vrai backend. Aucun repli local : si l'envoi échoue,
+  // l'utilisateur voit une erreur et réessaie (rien n'est affiché comme réussi).
+  async function postToBackend(action, payload, localPath) {
     if (GOOGLE_SCRIPT_URL) {
       const res = await fetch(GOOGLE_SCRIPT_URL, {
         method: 'POST',
         redirect: 'follow',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({ action: 'vip', ...payload })
+        body: JSON.stringify({ action: action, ...payload })
       });
-      return res.json();
+      return parseJsonResponse(res);
     }
-
-    // 2. Serveur Node.js local temps réel (Excel + SSE) si servi en HTTP/HTTPS
     if (isHttpOrigin()) {
-      try {
-        const res = await fetch('/api/register', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-        if (res.status !== 404 && res.status !== 405) {
-          return res.json();
-        }
-      } catch (e) {}
+      const res = await fetch(localPath, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      return parseJsonResponse(res);
     }
+    throw new Error('no_backend');
+  }
 
-    // 3. Repli local offline (ouverture directe file:// sans backend)
-    if (stats.claimed >= TOTAL_FOUNDER_SPOTS) {
-      return { ok: false, full: true, error: 'Les 500 places VIP sont complètes.' };
-    }
-    const cleanPrefix = payload.firstName
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .replace(/[^a-zA-Z]/g, '')
-      .toUpperCase()
-      .slice(0, 3) || 'LOM';
-
-    const nextClaimed = Math.min(TOTAL_FOUNDER_SPOTS, stats.claimed + 1);
-    const updatedZones = stats.zones.map(function (z) {
-      return z.name === payload.neighborhood ? { ...z, count: z.count + 1 } : z;
-    });
-
-    const member = {
-      firstName: payload.firstName.charAt(0).toUpperCase() + payload.firstName.slice(1),
-      phone: '+228 ' + payload.rawPhone.replace(/(\d{2})(?=\d)/g, '$1 ').trim(),
-      neighborhood: payload.neighborhood,
-      memberNumber: nextClaimed,
-      refCode: 'BAK-' + cleanPrefix + nextClaimed,
-      referredBy: payload.referredBy || null,
-      createdAt: new Date().toISOString()
-    };
-
-    return {
-      ok: true,
-      alreadyRegistered: false,
-      member: member,
-      stats: {
-        totalSpots: TOTAL_FOUNDER_SPOTS,
-        baseClaimed: BASE_CLAIMED,
-        claimed: nextClaimed,
-        remaining: Math.max(0, TOTAL_FOUNDER_SPOTS - nextClaimed),
-        zones: updatedZones,
-        topReferrers: stats.topReferrers
-      }
-    };
+  function antiBotFields(honeypotId) {
+    const hp = document.getElementById(honeypotId);
+    return { website: hp ? hp.value : '', elapsedMs: Date.now() - PAGE_LOADED_AT };
   }
 
   document.getElementById('waitlist-form').addEventListener('submit', async function (e) {
@@ -486,13 +463,13 @@
 
     setVipSubmitLoading(true);
     try {
-      const result = await submitVipRegistration({
+      const result = await postToBackend('vip', {
         firstName: firstName,
-        rawPhone: rawPhone,
         phone: rawPhone,
         neighborhood: neighborhood,
-        referredBy: referredBy || null
-      });
+        referredBy: referredBy || null,
+        ...antiBotFields('vip-website')
+      }, '/api/register');
 
       if (!result || !result.ok) {
         if (result && result.stats) applyStatsPayload(result.stats);
@@ -512,12 +489,12 @@
         showActionToast('Numéro déjà inscrit : ton Pass VIP #' + String(member.memberNumber).padStart(4, '0') + ' a été restauré.');
       } else {
         triggerConfetti();
-        showActionToast('Pass VIP #' + String(member.memberNumber).padStart(4, '0') + ' activé. +500 FCFA verrouillés.');
+        showActionToast('Place #' + String(member.memberNumber).padStart(4, '0') + ' réservée. +500 FCFA à débloquer au lancement.');
       }
 
       document.getElementById('pass-vip-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
     } catch (err) {
-      showFormError('Impossible de joindre le serveur. Vérifie ta connexion et réessaie.');
+      showFormError('Ton inscription n\'a pas pu être enregistrée. Vérifie ta connexion internet et réessaie dans un instant.');
     } finally {
       setVipSubmitLoading(false);
     }
@@ -834,33 +811,6 @@
   /* -------------------------------------------------------------------
    * 10. FORMULAIRE DE PRÉ-INSCRIPTION COMMERÇANTS
    * ------------------------------------------------------------------- */
-  async function submitMerchantLead(payload) {
-    if (GOOGLE_SCRIPT_URL) {
-      const res = await fetch(GOOGLE_SCRIPT_URL, {
-        method: 'POST',
-        redirect: 'follow',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({ action: 'merchant', ...payload })
-      });
-      return res.json();
-    }
-
-    if (isHttpOrigin()) {
-      try {
-        const res = await fetch('/api/merchant', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-        if (res.status !== 404 && res.status !== 405) {
-          return res.json();
-        }
-      } catch (e) {}
-    }
-
-    return { ok: true, merchant: payload };
-  }
-
   document.getElementById('merchant-form').addEventListener('submit', async function (e) {
     e.preventDefault();
     const err = document.getElementById('merchant-error');
@@ -893,12 +843,13 @@
     submitBtn.textContent = 'Enregistrement...';
 
     try {
-      const res = await submitMerchantLead({
+      const res = await postToBackend('merchant', {
         bizName: bizName,
         category: category,
         zone: zone,
-        phone: '+228 ' + phone.replace(/(\d{2})(?=\d)/g, '$1 ').trim()
-      });
+        phone: '+228 ' + phone.replace(/(\d{2})(?=\d)/g, '$1 ').trim(),
+        ...antiBotFields('m-website')
+      }, '/api/merchant');
 
       if (!res || !res.ok) {
         err.textContent = (res && res.error) || 'Erreur lors de l\'enregistrement.';
@@ -919,7 +870,7 @@
       document.getElementById('merchant-success').classList.remove('hidden');
       showActionToast('Demande commerce partenaire enregistrée.');
     } catch (ex) {
-      err.textContent = 'Impossible de joindre le serveur.';
+      err.textContent = 'Votre demande n\'a pas pu être enregistrée. Vérifiez votre connexion et réessayez.';
       err.classList.remove('hidden');
     } finally {
       submitBtn.disabled = false;

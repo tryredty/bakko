@@ -4,98 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BAKKO — Ton argent revient | Pass VIP Lancement Lomé (500 places)</title>
-  <meta name="description" content="Réserve l'une des 500 places VIP Membre Fondateur Bakko à Lomé : +500 FCFA offerts dès ton 1er scan, cashback convertible en forfaits internet et appel (dès 200 F) ou Mixx by Yas / Flooz." />
+  <meta name="description" content="Réserve l'une des 500 places VIP Membre Fondateur Bakko à Lomé : +500 FCFA offerts dès ton 1er scan, cashback convertible en forfaits internet et appel (dès 200 F) ou retrait Mixx by Yas / Flooz (dès 10 000 F)." />
   <meta name="theme-color" content="#00D26A" />
+  <link rel="canonical" href="https://sitebakko.vercel.app/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+
+  <!-- Open Graph (aperçu des liens partagés sur WhatsApp, Facebook...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bakko" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://sitebakko.vercel.app/" />
+  <meta property="og:title" content="Bakko — Ton argent revient | 500 places Membre Fondateur à Lomé" />
+  <meta property="og:description" content="Fais tes achats à Lomé, scanne le QR Bakko à la caisse et récupère une partie de ton argent. +500 FCFA offerts aux 500 premiers inscrits." />
+  <meta property="og:image" content="https://sitebakko.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bakko — Ton argent revient, Lomé" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bakko — Ton argent revient | 500 places Membre Fondateur à Lomé" />
+  <meta name="twitter:description" content="Fais tes achats à Lomé, scanne le QR Bakko à la caisse et récupère une partie de ton argent. +500 FCFA offerts aux 500 premiers inscrits." />
+  <meta name="twitter:image" content="https://sitebakko.vercel.app/og-image.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            bakko: {
-              green: '#00D26A',
-              greenDark: '#00B359',
-              greenSoft: '#E6FBF0',
-              dark: '#0F172A',
-              slate: '#1E293B',
-              gold: '#FACC15',
-              goldDark: '#CA8A04',
-              surface: '#F8FAFC'
-            }
-          },
-          fontFamily: {
-            display: ['Outfit', 'sans-serif'],
-            sans: ['Plus Jakarta Sans', 'sans-serif']
-          },
-          boxShadow: {
-            'emerald-glow': '0 14px 34px -10px rgba(0, 210, 106, 0.45)',
-            'card-soft': '0 20px 50px -15px rgba(15, 23, 42, 0.08)',
-            'vip-card': '0 24px 60px -15px rgba(15, 23, 42, 0.35)'
-          }
-        }
-      }
-    };
-  </script>
-
-  <style>
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #FFFFFF;
-      color: #0F172A;
-      overflow-x: hidden;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    h1, h2, h3, .font-display {
-      font-family: 'Outfit', sans-serif;
-    }
-
-    .vip-pattern {
-      background-image:
-        radial-gradient(circle at 85% 15%, rgba(0, 210, 106, 0.32) 0%, transparent 45%),
-        radial-gradient(circle at 12% 88%, rgba(250, 204, 21, 0.22) 0%, transparent 45%),
-        linear-gradient(135deg, #0F172A 0%, #111C35 55%, #0B2B1E 100%);
-    }
-
-    @keyframes slideUpFade {
-      0% { opacity: 0; transform: translateY(14px) scale(0.97); }
-      100% { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    .toast-enter {
-      animation: slideUpFade 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes confettiFall {
-      0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
-      100% { transform: translateY(100vh) rotate(540deg); opacity: 0; }
-    }
-    .confetti-piece {
-      position: fixed;
-      top: -12px;
-      z-index: 90;
-      pointer-events: none;
-      animation: confettiFall linear forwards;
-    }
-
-    .faq-content {
-      transition: max-height 0.28s ease, opacity 0.28s ease;
-      max-height: 0;
-      opacity: 0;
-      overflow: hidden;
-    }
-    .faq-item.open .faq-content {
-      max-height: 420px;
-      opacity: 1;
-    }
-    .faq-item.open .faq-chevron {
-      transform: rotate(180deg);
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="antialiased selection:bg-bakko-green selection:text-bakko-dark">
 
@@ -143,7 +80,7 @@
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-bakko-green opacity-75"></span>
             <span class="relative inline-flex rounded-full h-2 w-2 bg-bakko-green"></span>
           </span>
-          <span><span id="nav-claimed">224</span> / <span id="nav-total">500</span> places</span>
+          <span id="nav-spots-label">500 places</span>
         </div>
 
         <button
@@ -238,7 +175,7 @@
             </span>
             <div>
               <p class="font-display font-bold text-bakko-dark text-base leading-tight">Mixx by Yas &amp; Flooz</p>
-              <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-0.5">Retrait direct dès 2 000 FCFA</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-0.5">Retrait dès 10 000 FCFA</p>
             </div>
           </div>
         </div>
@@ -281,7 +218,7 @@
             <svg class="w-4 h-4 text-bakko-greenDark shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
               <polyline points="20 6 9 17 4 12"/>
             </svg>
-            <span>Déjà <strong id="hook-claimed" class="text-bakko-dark font-bold">224</strong> / <strong id="hook-total" class="text-bakko-dark font-bold">500</strong> places prises</span>
+            <span id="hook-spots-label">500 places Membre Fondateur</span>
           </span>
         </div>
       </div>
@@ -296,7 +233,7 @@
 
           <!-- COLONNE GAUCHE : JAUGE EN DIRECT + AVANTAGES CLÉS -->
           <div class="lg:col-span-5 space-y-6">
-            <!-- Jauge temps réel 500 places (224 de base) -->
+            <!-- Jauge 500 places : affichée seulement à partir d'un vrai volume d'inscrits (SHOW_COUNTER_FROM) -->
             <div class="bg-white border border-slate-200/90 rounded-3xl p-5 shadow-sm">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <div class="flex items-center gap-2">
@@ -313,23 +250,32 @@
                     <p class="text-sm sm:text-base font-display font-bold text-bakko-dark">500 Pass VIP disponibles</p>
                   </div>
                 </div>
+              </div>
+
+              <p id="gauge-placeholder" class="text-sm text-slate-600 leading-relaxed">
+                Les <strong class="text-bakko-dark">500 premiers inscrits</strong> deviennent Membres Fondateurs et reçoivent <strong class="text-bakko-dark">+500 FCFA</strong> au lancement. Le compteur public s'affichera dès que la liste aura vraiment démarré.
+              </p>
+
+              <div id="live-gauge" class="hidden">
+              <div class="flex justify-end mb-2">
                 <span id="live-sync-pill" class="inline-flex items-center gap-1.5 text-xs font-bold text-bakko-greenDark bg-bakko-greenSoft px-2.5 py-1 rounded-full">
                   <span class="w-1.5 h-1.5 rounded-full bg-bakko-green"></span>
-                  <span id="hero-percent">44.8</span>% rempli
+                  <span id="hero-percent">0</span>% rempli
                 </span>
               </div>
 
               <div class="w-full h-3.5 bg-slate-100 rounded-full overflow-hidden p-0.5">
-                <div id="hero-progress-bar" class="h-full rounded-full bg-gradient-to-r from-bakko-green to-emerald-400 transition-all duration-700" style="width: 44.8%;"></div>
+                <div id="hero-progress-bar" class="h-full rounded-full bg-gradient-to-r from-bakko-green to-emerald-400 transition-all duration-700" style="width: 0%;"></div>
               </div>
 
               <div class="mt-3 flex items-center justify-between text-xs sm:text-sm font-medium">
                 <span class="text-slate-600">
-                  <strong id="hero-claimed" class="text-bakko-dark font-extrabold">224</strong> / <span id="hero-total">500</span> places prises
+                  <strong id="hero-claimed" class="text-bakko-dark font-extrabold">0</strong> / <span id="hero-total">500</span> places prises
                 </span>
                 <span class="text-bakko-greenDark font-bold">
-                  <span id="hero-remaining">276</span> places restantes
+                  <span id="hero-remaining">500</span> places restantes
                 </span>
+              </div>
               </div>
             </div>
 
@@ -366,7 +312,7 @@
                     <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
                   </svg>
                 </span>
-                <span><strong class="text-bakko-dark">Concours Top Parrain</strong> : 50 000 FCFA à partager avant la sortie</span>
+                <span><strong class="text-bakko-dark">Concours Top Parrain</strong> : 50 000 FCFA à partager après le lancement</span>
               </li>
             </ul>
           </div>
@@ -417,7 +363,12 @@
                 <span id="form-error-text"></span>
               </div>
 
-              <form id="waitlist-form" class="space-y-4" novalidate>
+              <form id="waitlist-form" class="space-y-4 relative" novalidate>
+                <!-- Champ piège anti-robot : invisible pour les humains, ne pas remplir -->
+                <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+                  <label for="vip-website">Ne pas remplir ce champ</label>
+                  <input type="text" id="vip-website" name="website" tabindex="-1" autocomplete="off" />
+                </div>
                 <div>
                   <label for="firstName" class="block text-sm font-bold text-bakko-dark mb-1.5">
                     Ton prénom <span class="text-rose-500">*</span>
@@ -512,14 +463,14 @@
                     </span>
                   </div>
                   <p class="text-xs text-slate-600 font-medium leading-snug">
-                    Un ami t'a invité ? Entre son code pour l'aider à grimper dans le Concours Top Parrain (50 000 F).
+                    Un ami t'a invité ? Entre son code : il compte pour son Concours Top Parrain (50 000 F) dès que tu fais ton premier achat.
                   </p>
                   <input
                     type="text"
                     id="referralInput"
                     name="referralInput"
                     maxlength="20"
-                    placeholder="Ex : BAK-KOD108"
+                    placeholder="Ex : BAK-KOF-X7QF"
                     class="w-full min-h-[48px] px-4 py-2.5 rounded-xl border-2 border-emerald-200 bg-white focus:border-bakko-green focus:ring-4 focus:ring-bakko-green/15 outline-none text-bakko-dark font-mono font-extrabold tracking-wider uppercase placeholder:font-sans placeholder:normal-case placeholder:tracking-normal placeholder:font-medium placeholder:text-slate-400 transition-all"
                   />
                 </div>
@@ -536,7 +487,7 @@
                     />
                     <span class="text-xs text-slate-600 leading-relaxed font-medium">
                       J'accepte la
-                      <button type="button" onclick="openModal('privacy-modal')" class="text-bakko-dark font-bold underline decoration-bakko-green decoration-2 underline-offset-2 hover:text-bakko-greenDark cursor-pointer">Politique de Confidentialité (Loi n°2019-014 Togo)</button>
+                      <button type="button" onclick="openModal('privacy-modal')" class="text-bakko-dark font-bold underline decoration-bakko-green decoration-2 underline-offset-2 hover:text-bakko-greenDark cursor-pointer">Politique de Confidentialité</button>
                       et les
                       <button type="button" onclick="openModal('terms-modal')" class="text-bakko-dark font-bold underline decoration-bakko-green decoration-2 underline-offset-2 hover:text-bakko-greenDark cursor-pointer">Conditions d'Utilisation</button>,
                       et j'autorise Bakko à m'envoyer le lien de l'application sur WhatsApp au lancement.
@@ -570,7 +521,7 @@
                       <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
                       <path d="m9 12 2 2 4-4"/>
                     </svg>
-                    Conforme Loi 2019-014 (Togo)
+                    Données confidentielles, jamais revendues
                   </span>
                 </div>
               </form>
@@ -729,10 +680,10 @@
                     Concours Top Parrain
                   </span>
                   <h3 class="font-display font-black text-lg text-bakko-dark mt-2">
-                    Gagne jusqu'à 25 000 FCFA cash avant la sortie
+                    Gagne jusqu'à 25 000 FCFA après le lancement
                   </h3>
                   <p class="text-xs text-slate-600 mt-0.5">
-                    Partage ton lien unique sur WhatsApp pour grimper dans le Top 3 de Lomé.
+                    Partage ton lien sur WhatsApp. Pour les gains, seuls comptent tes filleuls qui activent leur compte et font un premier achat validé.
                   </p>
                 </div>
 
@@ -776,7 +727,7 @@
 
                 <div class="pt-3 border-t border-slate-100">
                   <div class="flex items-center justify-between text-xs font-bold text-slate-500 mb-2.5">
-                    <span>Top 3 Parrains en direct</span>
+                    <span>Classement provisoire (inscriptions)</span>
                     <span>Cash à gagner</span>
                   </div>
                   <div id="top-referrers-list" class="space-y-2 text-xs sm:text-sm"></div>
@@ -878,7 +829,7 @@
               Encaisse tes gains
             </h3>
             <p class="text-sm text-slate-600 leading-relaxed font-medium">
-              Convertis ton cashback en <strong class="text-bakko-dark">forfait internet ou forfait appel dès 200 F</strong> ou retire sur <strong class="text-bakko-dark">Mixx by Yas / Flooz dès 2 000 F</strong>.
+              Convertis ton cashback en <strong class="text-bakko-dark">forfait internet ou forfait appel dès 200 F</strong> ou retire sur <strong class="text-bakko-dark">Mixx by Yas / Flooz dès 10 000 F</strong>.
             </p>
           </div>
         </div>
@@ -947,7 +898,7 @@
               Concours Top Parrain (50 000 F)
             </h3>
             <p class="text-sm text-slate-600 leading-relaxed font-medium">
-              Invite tes amis sur WhatsApp : <strong class="text-bakko-dark">25 000 F</strong> (1er), <strong class="text-bakko-dark">15 000 F</strong> (2e) et <strong class="text-bakko-dark">10 000 F</strong> (3e) remis en direct avant la sortie.
+              Invite tes amis sur WhatsApp : <strong class="text-bakko-dark">25 000 F</strong> (1er), <strong class="text-bakko-dark">15 000 F</strong> (2e) et <strong class="text-bakko-dark">10 000 F</strong> (3e), versés après le lancement. Seuls comptent les filleuls qui activent leur compte et font un premier achat validé.
             </p>
           </div>
         </div>
@@ -1046,7 +997,7 @@
             </button>
             <div class="faq-content px-5">
               <p class="pb-4 text-sm text-slate-600 leading-relaxed font-medium">
-                Dès <strong class="text-bakko-dark">200 FCFA</strong> cumulés, convertis tes gains en <strong class="text-bakko-dark">forfait internet ou forfait appel (Yas / Moov)</strong> en un clic ; et dès <strong class="text-bakko-dark">2 000 FCFA</strong>, demande un transfert vers ton compte <strong class="text-bakko-dark">Mixx by Yas</strong> ou <strong class="text-bakko-dark">Flooz</strong> via nos partenaires de paiement agréés.
+                Dès <strong class="text-bakko-dark">200 FCFA</strong> cumulés, convertis tes gains en <strong class="text-bakko-dark">forfait internet ou forfait appel (Yas / Moov)</strong> en un clic ; et dès <strong class="text-bakko-dark">10 000 FCFA</strong>, demande un transfert vers ton compte <strong class="text-bakko-dark">Mixx by Yas</strong> ou <strong class="text-bakko-dark">Flooz</strong> via nos partenaires de paiement agréés.
               </p>
             </div>
           </div>
@@ -1060,7 +1011,7 @@
             </button>
             <div class="faq-content px-5">
               <p class="pb-4 text-sm text-slate-600 leading-relaxed font-medium">
-                Uniquement pour t'envoyer ton accès prioritaire (réservé aux <strong class="text-bakko-dark">500 places VIP</strong>) le jour du lancement et rattacher ton bonus de +500 FCFA à ton compte. Conformément à la <strong class="text-bakko-dark">Loi togolaise n°2019-014</strong>, nous ne revendons jamais ton numéro et tu peux te désinscrire à tout moment.
+                Uniquement pour t'envoyer ton accès prioritaire (réservé aux <strong class="text-bakko-dark">500 places VIP</strong>) le jour du lancement et rattacher ton bonus de +500 FCFA à ton compte. Nous nous engageons à protéger tes données : nous ne revendons jamais ton numéro et tu peux te désinscrire à tout moment.
               </p>
             </div>
           </div>
@@ -1095,7 +1046,7 @@
           <ul class="space-y-2 text-sm">
             <li>
               <button type="button" onclick="openModal('privacy-modal')" class="hover:text-bakko-green transition-colors text-left cursor-pointer">
-                Politique de Confidentialité (Loi n°2019-014 Togo)
+                Politique de Confidentialité
               </button>
             </li>
             <li>
@@ -1126,14 +1077,14 @@
                 <rect width="20" height="16" x="2" y="4" rx="2"/>
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
               </svg>
-              <span>contact@bakko.tg</span>
+              <span>contact@bakko.win</span>
             </li>
             <li class="flex items-center gap-2">
               <svg class="w-4 h-4 text-bakko-green shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
                 <path d="m9 12 2 2 4-4"/>
               </svg>
-              <span>privacy@bakko.tg</span>
+              <span>privacy@bakko.win</span>
             </li>
             <li>
               <button type="button" onclick="openModal('merchant-modal')" class="text-bakko-green hover:underline font-semibold cursor-pointer">
@@ -1147,7 +1098,7 @@
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
         <p>© 2026 BAKKO Togo. Tous droits réservés.</p>
         <p class="flex items-center gap-2">
-          <span>Conforme Loi n°2019-014 (IPDCP Togo)</span>
+          <span>Tes données restent confidentielles</span>
           <span>•</span>
           <span class="inline-flex items-center gap-1.5">
             Conçu à Lomé
@@ -1179,7 +1130,7 @@
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3 bg-bakko-surface">
         <div>
-          <span class="text-[11px] font-extrabold uppercase tracking-wider text-bakko-greenDark">Conformité Loi n°2019-014 (Togo)</span>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-bakko-greenDark">Protection de tes données</span>
           <h3 id="privacy-title" class="font-display font-black text-xl text-bakko-dark">Politique de Confidentialité</h3>
         </div>
         <button type="button" onclick="closeModal('privacy-modal')" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-200 text-bakko-dark flex items-center justify-center cursor-pointer" aria-label="Fermer">
@@ -1191,10 +1142,10 @@
       <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
         <p class="text-xs font-semibold text-slate-400">Dernière mise à jour : Novembre 2026 • République Togolaise</p>
         <p>
-          La présente Politique de Confidentialité explique de manière transparente comment <strong class="text-bakko-dark">BAKKO</strong> collecte, utilise et protège vos données personnelles lors de votre inscription à la liste d'attente pré-lancement, conformément à la <strong class="text-bakko-dark">Loi n°2019-014 du 29 octobre 2019 relative à la protection des données à caractère personnel en République Togolaise</strong>.
+          La présente Politique de Confidentialité explique de manière transparente comment <strong class="text-bakko-dark">BAKKO</strong> collecte, utilise et protège vos données personnelles lors de votre inscription à la liste d'attente pré-lancement. Nous nous engageons à respecter les principes de la <strong class="text-bakko-dark">Loi n°2019-014 du 29 octobre 2019 relative à la protection des données à caractère personnel en République Togolaise</strong>.
         </p>
         <h4 class="font-display font-bold text-bakko-dark text-base">1. Responsable du traitement</h4>
-        <p>Le traitement des données est assuré par l'équipe éditrice du projet <strong class="text-bakko-dark">BAKKO</strong>, basée à Lomé, République Togolaise. Contact dédié : <strong class="text-bakko-dark">privacy@bakko.tg</strong>.</p>
+        <p>Le traitement des données est assuré par l'équipe éditrice du projet <strong class="text-bakko-dark">BAKKO</strong>, basée à Lomé, République Togolaise. Contact dédié : <strong class="text-bakko-dark">privacy@bakko.win</strong>.</p>
         <h4 class="font-display font-bold text-bakko-dark text-base">2. Données collectées</h4>
         <ul class="list-disc pl-5 space-y-1">
           <li><strong>Prénom :</strong> pour personnaliser votre Pass VIP Membre Fondateur.</li>
@@ -1208,7 +1159,7 @@
         <h4 class="font-display font-bold text-bakko-dark text-base">4. Zéro revente &amp; Durée de conservation</h4>
         <p><strong class="text-bakko-dark">BAKKO s'engage à ne jamais vendre, louer ni céder vos données personnelles à des tiers commerciaux.</strong> Les données sont conservées pour une durée maximale de <strong class="text-bakko-dark">12 mois</strong> à compter du lancement officiel si le compte n'est pas activé.</p>
         <h4 class="font-display font-bold text-bakko-dark text-base">5. Vos droits &amp; Autorité de contrôle (IPDCP)</h4>
-        <p>Vous disposez à tout moment d'un droit d'accès, de rectification, d'opposition et d'effacement en écrivant à <strong class="text-bakko-dark">privacy@bakko.tg</strong> ou en répondant « STOP » sur WhatsApp, ainsi que du droit de saisir l'<strong class="text-bakko-dark">IPDCP</strong> au Togo.</p>
+        <p>Vous disposez à tout moment d'un droit d'accès, de rectification, d'opposition et d'effacement en écrivant à <strong class="text-bakko-dark">privacy@bakko.win</strong> ou en répondant « STOP » sur WhatsApp, ainsi que du droit de saisir l'<strong class="text-bakko-dark">IPDCP</strong> au Togo.</p>
       </div>
       <div class="px-6 py-4 border-t border-slate-100 bg-slate-50 flex justify-end">
         <button type="button" onclick="closeModal('privacy-modal')" class="bg-bakko-dark text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-slate-800 cursor-pointer">J'ai compris</button>
@@ -1237,14 +1188,20 @@
         </p>
         <h4 class="font-display font-bold text-bakko-dark text-base">2. Conditions du Bonus Membre Fondateur (+500 FCFA)</h4>
         <ul class="list-disc pl-5 space-y-1">
-          <li>L'offre de bienvenue de <strong>500 FCFA</strong> est réservée aux <strong>500 premiers inscrits</strong> validés avant la clôture des 500 places.</li>
+          <li>L'offre de bienvenue de <strong>500 FCFA</strong> est réservée aux <strong>500 premiers inscrits</strong> sur cette liste.</li>
           <li>Le bonus est crédité dans le portefeuille de récompenses et <strong>débloqué uniquement après la réalisation d'un premier achat réel validé d'au moins 1 000 FCFA</strong> chez un commerçant partenaire Bakko dans les 30 jours suivant le lancement.</li>
           <li><strong>Lutte anti-fraude :</strong> Strictement limité à un (1) Pass VIP et un (1) bonus par personne physique et numéro de téléphone unique.</li>
         </ul>
         <h4 class="font-display font-bold text-bakko-dark text-base">3. Règlement du Concours « Top Parrain »</h4>
         <p>
-          Les trois (3) participants cumulant le plus grand nombre d'inscriptions valides et uniques via leur lien personnel avant la clôture des 500 places reçoivent : <strong>25 000 FCFA</strong> (1er), <strong>15 000 FCFA</strong> (2e) et <strong>10 000 FCFA</strong> (3e) après vérification anti-doublon.
+          Les trois (3) participants ayant parrainé le plus de <strong>filleuls validés</strong> reçoivent : <strong>25 000 FCFA</strong> (1er), <strong>15 000 FCFA</strong> (2e) et <strong>10 000 FCFA</strong> (3e).
         </p>
+        <ul class="list-disc pl-5 space-y-1.5">
+          <li>Un filleul est <strong>validé</strong> uniquement s'il s'est inscrit avec le lien ou le code du parrain, a <strong>activé son compte Bakko</strong> au lancement et a réalisé un <strong>premier achat réel validé</strong> chez un commerçant partenaire dans les 30 jours suivant le lancement.</li>
+          <li>Le classement affiché sur la page avant le lancement est <strong>provisoire</strong> : il compte les inscriptions, pas les filleuls validés.</li>
+          <li>Le Top 3 final est <strong>vérifié manuellement</strong> par l'équipe Bakko avant tout paiement (doublons, faux numéros, auto-parrainage). Toute fraude entraîne l'exclusion du concours.</li>
+          <li>Les gains sont versés sur Mixx by Yas ou Flooz après cette vérification.</li>
+        </ul>
         <h4 class="font-display font-bold text-bakko-dark text-base">4. Animations de rue &amp; Droit à l'image</h4>
         <p>
           Aucune image d'un participant aux défis de rue à Lomé n'est diffusée sans son consentement exprès recueilli sur place.
@@ -1275,8 +1232,8 @@
         <div>
           <h4 class="font-display font-bold text-bakko-dark">Contact &amp; Exercice de vos droits</h4>
           <p>
-            Support utilisateurs &amp; commerçants : <strong>contact@bakko.tg</strong><br />
-            Protection des données &amp; désinscription : <strong>privacy@bakko.tg</strong><br />
+            Support utilisateurs &amp; commerçants : <strong>contact@bakko.win</strong><br />
+            Protection des données &amp; désinscription : <strong>privacy@bakko.win</strong><br />
             Désinscription WhatsApp immédiate : répondez simplement <strong>STOP</strong> à nos notifications.
           </p>
         </div>
@@ -1311,7 +1268,12 @@
       </div>
 
       <div class="p-6 overflow-y-auto">
-        <form id="merchant-form" class="space-y-4" novalidate>
+        <form id="merchant-form" class="space-y-4 relative" novalidate>
+          <!-- Champ piège anti-robot : invisible pour les humains, ne pas remplir -->
+                <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+                  <label for="m-website">Ne pas remplir ce champ</label>
+                  <input type="text" id="m-website" name="website" tabindex="-1" autocomplete="off" />
+                </div>
           <div class="text-xs sm:text-sm text-slate-700 bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 font-medium flex items-start gap-2.5">
             <svg class="w-5 h-5 text-bakko-greenDark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
               <rect x="3" y="8" width="18" height="4" rx="1"/>
@@ -1368,7 +1330,7 @@
 
           <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
             <input type="checkbox" id="m-consent" required class="mt-0.5 w-4 h-4 accent-[#00D26A] shrink-0" />
-            <span>J'accepte d'être recontacté par l'équipe Bakko sur WhatsApp pour activer mon espace commerçant (conforme Loi n°2019-014 Togo).</span>
+            <span>J'accepte d'être recontacté par l'équipe Bakko sur WhatsApp pour activer mon espace commerçant.</span>
           </label>
 
           <button type="submit" id="submit-merchant-btn" class="w-full min-h-[50px] bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base rounded-2xl shadow-emerald-glow transition-all cursor-pointer">

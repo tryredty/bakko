@@ -23,21 +23,49 @@ const XLSX_PATH = path.join(ROOT_DIR, 'inscriptions_bakko.xlsx');
 const CSV_PATH = path.join(ROOT_DIR, 'inscriptions_bakko.csv');
 
 const TOTAL_SPOTS = 500;
-const BASE_CLAIMED = 224;
+const PRIZES = ['25 000 F', '15 000 F', '10 000 F'];
+const REF_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // sans 0/O ni 1/I
+const MIN_FILL_MS = 3000;
+const GENERIC_ERROR = 'Inscription impossible pour le moment. Réessaie dans quelques minutes.';
 
-const BASE_ZONES = [
-  { name: 'Campus UL', shortName: 'Campus UL', base: 68, target: 100 },
-  { name: 'Tokoin', shortName: 'Tokoin', base: 54, target: 100 },
-  { name: 'Agoè Assiyéyé / Cacavéli', shortName: 'Agoè', base: 42, target: 100 },
-  { name: 'Hédzranawoé', shortName: 'Hédzranawoé', base: 34, target: 100 },
-  { name: 'Adidogomé', shortName: 'Adidogomé', base: 26, target: 100 }
-];
+// Limites anti-spam en mémoire : [nombre max, fenêtre en ms]
+const LIMIT_PER_IP = [30, 10 * 60 * 1000]; // large : beaucoup d'abonnés mobiles partagent une IP (NAT opérateur)
+const LIMIT_PER_PHONE = [5, 10 * 60 * 1000];
+const LIMIT_PER_REFCODE = [20, 60 * 60 * 1000];
+const rateBuckets = new Map();
 
-const BASE_REFERRERS = [
-  { name: 'Kodjo A.', zone: 'Campus UL', count: 14, refCode: 'BAK-KOD108' },
-  { name: 'Afi M.', zone: 'Tokoin', count: 11, refCode: 'BAK-AFI134' },
-  { name: 'Yao K.', zone: 'Agoè', count: 9, refCode: 'BAK-YAO162' }
-];
+function isRateLimited(key, limit) {
+  const now = Date.now();
+  const bucket = rateBuckets.get(key);
+  if (!bucket || bucket.resetAt <= now) {
+    rateBuckets.set(key, { count: 1, resetAt: now + limit[1] });
+    return false;
+  }
+  if (bucket.count >= limit[0]) return true;
+  bucket.count += 1;
+  return false;
+}
+
+function looksLikeBot(body) {
+  if (String(body.website || '').trim() !== '') return true;
+  const elapsed = Number(body.elapsedMs);
+  return !Number.isFinite(elapsed) || elapsed < MIN_FILL_MS;
+}
+
+function clientIp(req) {
+  return String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+}
+
+function generateRefCode(firstName, existingCodes) {
+  const crypto = require('crypto');
+  const prefix = `BAK-${cleanPrefix(firstName)}-`;
+  const pick = (len) => Array.from(crypto.randomBytes(len), (b) => REF_ALPHABET[b % REF_ALPHABET.length]).join('');
+  for (let i = 0; i < 20; i++) {
+    const code = prefix + pick(4);
+    if (!existingCodes.has(code)) return code;
+  }
+  return prefix + pick(6);
+}
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -112,74 +140,41 @@ function cleanPrefix(firstName) {
 function computeStats(db) {
   const cfg = readBakkoConfig();
   const realSignups = db.vip.length;
-  const claimed = Math.min(TOTAL_SPOTS, BASE_CLAIMED + realSignups);
+  const claimed = Math.min(TOTAL_SPOTS, realSignups);
   const remaining = Math.max(0, TOTAL_SPOTS - claimed);
 
-  const zoneExtras = {};
   const memberByCode = {};
-  const referralCounts = {};
-
   for (const m of db.vip) {
-    zoneExtras[m.neighborhood] = (zoneExtras[m.neighborhood] || 0) + 1;
     if (m.refCode) {
       memberByCode[m.refCode.toUpperCase()] = {
         name: m.firstName,
         zone: m.neighborhood === 'Agoè Assiyéyé / Cacavéli' ? 'Agoè' : m.neighborhood
       };
     }
-    if (m.referredBy) {
-      const ref = m.referredBy.toUpperCase();
+  }
+
+  // Seuls les codes appartenant à un vrai membre comptent (pas d'auto-parrainage).
+  const referralCounts = {};
+  for (const m of db.vip) {
+    const ref = (m.referredBy || '').toUpperCase();
+    if (ref && ref !== (m.refCode || '').toUpperCase() && memberByCode[ref]) {
       referralCounts[ref] = (referralCounts[ref] || 0) + 1;
     }
   }
 
-  const zones = BASE_ZONES.map((z) => ({
-    name: z.name,
-    shortName: z.shortName,
-    count: z.base + (zoneExtras[z.name] || 0),
-    target: z.target
-  }));
-
-  const combined = {};
-  for (const b of BASE_REFERRERS) {
-    combined[b.refCode] = {
-      name: b.name,
-      zone: b.zone,
-      count: b.count + (referralCounts[b.refCode] || 0)
-    };
-  }
-  for (const code of Object.keys(referralCounts)) {
-    if (!combined[code]) {
-      const owner = memberByCode[code];
-      combined[code] = {
-        name: owner ? owner.name : code,
-        zone: owner ? owner.zone : 'Lomé',
-        count: referralCounts[code]
-      };
-    }
-  }
-
-  const prizes = ['25 000 F', '15 000 F', '10 000 F'];
-  const topReferrers = Object.values(combined)
+  const topReferrers = Object.keys(referralCounts)
+    .map((code) => ({ ...memberByCode[code], count: referralCounts[code] }))
     .sort((a, b) => b.count - a.count)
     .slice(0, 3)
-    .map((item, idx) => ({
-      rank: idx + 1,
-      name: item.name,
-      zone: item.zone,
-      count: item.count,
-      prize: prizes[idx] || ''
-    }));
+    .map((item, idx) => ({ rank: idx + 1, name: item.name, zone: item.zone, count: item.count, prize: PRIZES[idx] || '' }));
 
   return {
     ok: true,
     source: 'excel_local',
     totalSpots: TOTAL_SPOTS,
-    baseClaimed: BASE_CLAIMED,
     realSignups,
     claimed,
     remaining,
-    zones,
     topReferrers,
     merchantsCount: db.merchants.length,
     sheetUrl: cfg.GOOGLE_SHEET_URL || '',
@@ -226,7 +221,7 @@ function persistAllExports(db) {
       m.refCode,
       m.referredBy || '',
       500,
-      'Confirmé'
+      'Inscrit (à activer)'
     ].map(csvEscape).join(';'));
   }
   writeAtomic(CSV_PATH, '\uFEFF' + csvLines.join('\r\n'));
@@ -328,9 +323,12 @@ const server = http.createServer(async (req, res) => {
   if (req.method === 'POST' && pathname === '/api/register') {
     try {
       const body = await readJsonBody(req);
-      const firstName = String(body.firstName || '').trim();
-      const neighborhood = String(body.neighborhood || '').trim();
-      const referredBy = String(body.referredBy || '').trim().toUpperCase().slice(0, 20) || null;
+      if (looksLikeBot(body) || isRateLimited('ip_' + clientIp(req), LIMIT_PER_IP)) {
+        return sendJson(res, 429, { ok: false, error: GENERIC_ERROR });
+      }
+      const firstName = String(body.firstName || '').trim().slice(0, 30);
+      const neighborhood = String(body.neighborhood || '').trim().slice(0, 60);
+      let referredBy = String(body.referredBy || '').trim().toUpperCase().slice(0, 20) || null;
       const phoneObj = normalizePhone(body.phone || body.rawPhone);
 
       if (firstName.length < 2) {
@@ -341,6 +339,9 @@ const server = http.createServer(async (req, res) => {
       }
       if (!neighborhood) {
         return sendJson(res, 400, { ok: false, error: 'Choisis ton quartier à Lomé.' });
+      }
+      if (isRateLimited('phone_' + phoneObj.digits, LIMIT_PER_PHONE)) {
+        return sendJson(res, 429, { ok: false, error: 'Trop de tentatives avec ce numéro. Réessaie dans 10 minutes.' });
       }
 
       const db = loadDb();
@@ -358,23 +359,29 @@ const server = http.createServer(async (req, res) => {
         });
       }
 
-      if (BASE_CLAIMED + db.vip.length >= TOTAL_SPOTS) {
+      if (db.vip.length >= TOTAL_SPOTS) {
         return sendJson(res, 409, {
           ok: false,
           full: true,
-          error: 'Les 500 places VIP sont complètes.',
+          error: 'Les 500 places Membre Fondateur sont complètes.',
           stats: computeStats(db)
         });
       }
 
+      const existingCodes = new Set(db.vip.map((m) => (m.refCode || '').toUpperCase()));
+      if (referredBy && !existingCodes.has(referredBy)) referredBy = null;
+      if (referredBy && isRateLimited('ref_' + referredBy, LIMIT_PER_REFCODE)) {
+        return sendJson(res, 429, { ok: false, error: GENERIC_ERROR });
+      }
+
       const formattedName = firstName.charAt(0).toUpperCase() + firstName.slice(1);
-      const memberNumber = BASE_CLAIMED + db.vip.length + 1;
+      const memberNumber = db.vip.reduce((max, m) => Math.max(max, m.memberNumber || 0), 0) + 1;
       const member = {
         firstName: formattedName,
         phone: phoneObj.formatted,
         neighborhood,
         memberNumber,
-        refCode: `BAK-${cleanPrefix(formattedName)}${memberNumber}`,
+        refCode: generateRefCode(formattedName, existingCodes),
         referredBy,
         createdAt: new Date().toISOString().replace('T', ' ').slice(0, 19)
       };
@@ -382,7 +389,7 @@ const server = http.createServer(async (req, res) => {
       db.vip.push(member);
       const stats = persistAllExports(db);
       broadcastStats(stats);
-      mirrorToGoogleSheets({ action: 'vip', ...member });
+      mirrorToGoogleSheets({ action: 'vip', ...member, website: '', elapsedMs: body.elapsedMs });
 
       return sendJson(res, 201, {
         ok: true,
@@ -399,7 +406,10 @@ const server = http.createServer(async (req, res) => {
   if (req.method === 'POST' && pathname === '/api/merchant') {
     try {
       const body = await readJsonBody(req);
-      const bizName = String(body.bizName || '').trim();
+      if (looksLikeBot(body) || isRateLimited('ip_' + clientIp(req), LIMIT_PER_IP)) {
+        return sendJson(res, 429, { ok: false, error: GENERIC_ERROR });
+      }
+      const bizName = String(body.bizName || '').trim().slice(0, 80);
       const category = String(body.category || '').trim();
       const zone = String(body.zone || '').trim();
       const phoneObj = normalizePhone(body.phone);
@@ -423,7 +433,7 @@ const server = http.createServer(async (req, res) => {
       db.merchants.push(merchant);
       const stats = persistAllExports(db);
       broadcastStats(stats);
-      mirrorToGoogleSheets({ action: 'merchant', ...merchant });
+      mirrorToGoogleSheets({ action: 'merchant', ...merchant, website: '', elapsedMs: body.elapsedMs });
 
       return sendJson(res, 201, { ok: true, merchant, stats });
     } catch (err) {

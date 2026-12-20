@@ -238,11 +238,11 @@ function generateBakkoWorkbookBuffer({ stats, vip, merchants }) {
   }
 
   const baseZones = [
-    { name: 'Campus UL', base: 68 },
-    { name: 'Tokoin', base: 54 },
-    { name: 'Agoè Assiyéyé / Cacavéli', base: 42 },
-    { name: 'Hédzranawoé', base: 34 },
-    { name: 'Adidogomé', base: 26 }
+    { name: 'Campus UL', base: 0 },
+    { name: 'Tokoin', base: 0 },
+    { name: 'Agoè Assiyéyé / Cacavéli', base: 0 },
+    { name: 'Hédzranawoé', base: 0 },
+    { name: 'Adidogomé', base: 0 }
   ];
 
   const mainZoneNewSum = baseZones.reduce((acc, z) => acc + (zoneCounts[z.name] || 0), 0);
@@ -252,7 +252,7 @@ function generateBakkoWorkbookBuffer({ stats, vip, merchants }) {
     [{ v: 'BAKKO LOME — SUIVI DES INSCRIPTIONS EN DIRECT', s: 1 }, { v: '', s: 1 }, { v: '', s: 1 }, { v: '', s: 1 }, { v: '', s: 1 }, { v: '', s: 1 }],
     [{ v: 'Indicateur', s: 2 }, { v: 'Valeur', s: 2 }, { v: 'Notes', s: 2 }],
     ['Capacité totale Pass VIP', { v: stats.totalSpots, s: 4 }, 'Plafond Membres Fondateurs'],
-    ['Places prises de base', { v: stats.baseClaimed, s: 4 }, 'Base initiale au démarrage'],
+    ['Places prises de base', { v: 0, s: 4 }, 'Aucune base fictive : uniquement les vraies inscriptions'],
     ['Nouvelles inscriptions (temps réel)', { v: realCount, f: 'COUNTA(Inscriptions_VIP!A2:A1000)', s: 4 }, 'Calculé automatiquement depuis Inscriptions_VIP'],
     [{ v: 'Total places prises', s: 3 }, { v: totalClaimed, f: 'MIN(B3,B4+B5)', s: 5 }, { v: 'Actualisé automatiquement', s: 3 }],
     [{ v: 'Places restantes', s: 3 }, { v: remaining, f: 'MAX(0,B3-B6)', s: 5 }, { v: 'Avant clôture des 500 places', s: 3 }],
