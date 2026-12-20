@@ -22,7 +22,7 @@ const DB_PATH = path.join(DATA_DIR, 'db.json');
 const XLSX_PATH = path.join(ROOT_DIR, 'inscriptions_bakko.xlsx');
 const CSV_PATH = path.join(ROOT_DIR, 'inscriptions_bakko.csv');
 
-const TOTAL_SPOTS = 1000;
+const TOTAL_SPOTS = 500;
 const PRIZES = ['25 000 F', '15 000 F', '10 000 F'];
 const REF_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // sans 0/O ni 1/I
 const MIN_FILL_MS = 3000;
@@ -220,8 +220,8 @@ function persistAllExports(db) {
       m.neighborhood,
       m.refCode,
       m.referredBy || '',
-      500,
-      'Inscrit (à activer)'
+      m.memberNumber <= TOTAL_SPOTS ? 500 : 0,
+      m.memberNumber <= TOTAL_SPOTS ? 'Inscrit (à activer)' : 'Inscrit (sans bonus)'
     ].map(csvEscape).join(';'));
   }
   writeAtomic(CSV_PATH, '\uFEFF' + csvLines.join('\r\n'));
@@ -355,15 +355,6 @@ const server = http.createServer(async (req, res) => {
           ok: true,
           alreadyRegistered: true,
           member: existing,
-          stats: computeStats(db)
-        });
-      }
-
-      if (db.vip.length >= TOTAL_SPOTS) {
-        return sendJson(res, 409, {
-          ok: false,
-          full: true,
-          error: 'Les 1 000 places Membre Fondateur sont complètes.',
           stats: computeStats(db)
         });
       }

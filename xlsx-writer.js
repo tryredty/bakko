@@ -303,8 +303,8 @@ function generateBakkoWorkbookBuffer({ stats, vip, merchants }) {
       m.neighborhood,
       m.refCode,
       m.referredBy || '',
-      { v: 500, s: 8 },
-      'Confirmé'
+      { v: m.memberNumber <= stats.totalSpots ? 500 : 0, s: 8 },
+      m.memberNumber <= stats.totalSpots ? 'Confirmé' : 'Confirmé (sans bonus)'
     ])
   ];
 

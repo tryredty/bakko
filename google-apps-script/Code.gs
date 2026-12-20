@@ -13,7 +13,7 @@
  */
 
 var SPREADSHEET_ID = '1gnp2dTapBaByb2w_o6w5u5OrQEDTaxZezjDdvaji0cM';
-var TOTAL_SPOTS = 1000;
+var TOTAL_SPOTS = 500;
 
 // Délai minimum entre l'affichage du formulaire et l'envoi (un humain met plus de 3 s).
 var MIN_FILL_MS = 3000;
@@ -265,10 +265,6 @@ function handleVip(ss, payload) {
     }
   }
 
-  if (rows.length >= TOTAL_SPOTS) {
-    return jsonResponse({ ok: false, full: true, error: 'Les 1 000 places Membre Fondateur sont complètes.', stats: computeStats(ss, rows) });
-  }
-
   // Un code parrain inconnu est ignoré (pas d'erreur bloquante pour l'utilisateur).
   if (referredBy && !existingCodes[referredBy]) referredBy = '';
 
@@ -279,11 +275,13 @@ function handleVip(ss, payload) {
 
   var formattedName = firstName.charAt(0).toUpperCase() + firstName.slice(1);
   var memberNumber = Math.max(maxNumber, rows.length) + 1;
+  // Seuls les TOTAL_SPOTS premiers inscrits sont Fondateurs et reçoivent le bonus.
+  var isFounder = memberNumber <= TOTAL_SPOTS;
   var refCode = generateRefCode(formattedName, existingCodes);
   var nowStr = Utilities.formatDate(new Date(), 'Africa/Lome', 'yyyy-MM-dd HH:mm:ss');
 
   var vipSheet = ss.getSheetByName('Inscriptions_VIP');
-  var newRow = [nowStr, '#' + pad4(memberNumber), formattedName, "'" + vPhone.formatted, neighborhood, refCode, referredBy, 500, 'Inscrit (à activer)'];
+  var newRow = [nowStr, '#' + pad4(memberNumber), formattedName, "'" + vPhone.formatted, neighborhood, refCode, referredBy, isFounder ? 500 : 0, isFounder ? 'Inscrit (à activer)' : 'Inscrit (sans bonus)'];
   vipSheet.appendRow(newRow);
   SpreadsheetApp.flush();
   rows.push(newRow);

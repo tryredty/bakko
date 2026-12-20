@@ -24,6 +24,26 @@
     topReferrers: []
   };
 
+  // Seuls les TOTAL_FOUNDER_SPOTS premiers inscrits sont Fondateurs (bonus +500 FCFA).
+  function isFounder(member) {
+    return Number(member && member.memberNumber) <= TOTAL_FOUNDER_SPOTS;
+  }
+
+  // Numéro de membre affiché : 7 -> "#0007"
+  function memberTag(member) {
+    return '#' + String(member.memberNumber).padStart(4, '0');
+  }
+
+  // Petits utilitaires DOM (ignorent silencieusement un élément absent)
+  function setText(id, val) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = val;
+  }
+  function toggleVisible(id, visible) {
+    const el = document.getElementById(id);
+    if (el) el.classList.toggle('hidden', !visible);
+  }
+
   let stats = loadLocalStats();
   let backendMode = GOOGLE_SCRIPT_URL ? 'google_sheets' : 'auto';
   let toastTimer = null;
@@ -156,26 +176,37 @@
     const claimed = Math.min(total, Math.max(0, stats.claimed));
     const remaining = Math.max(0, total - claimed);
     const pct = ((claimed / total) * 100).toFixed(1);
-    // Compteur affiché seulement s'il reflète un vrai volume (ou si c'est complet).
-    const showCounter = claimed >= SHOW_COUNTER_FROM || remaining <= 0;
+    const full = remaining <= 0;
+    // Jauge affichée seulement s'il y a un vrai volume, et masquée une fois complet
+    // (on affiche « les inscriptions continuent » plutôt que « 500 / 500 »).
+    const showCounter = claimed >= SHOW_COUNTER_FROM && !full;
     const fr = function (n) { return n.toLocaleString('fr-FR'); };
 
-    const setText = function (id, val) {
-      const el = document.getElementById(id);
-      if (el) el.textContent = val;
-    };
-    const toggle = function (id, visible) {
-      const el = document.getElementById(id);
-      if (el) el.classList.toggle('hidden', !visible);
-    };
+    setText('nav-spots-label', full
+      ? 'Les inscriptions continuent'
+      : (showCounter ? fr(claimed) + ' / ' + fr(total) + ' places' : fr(total) + ' places'));
+    setText('hook-spots-label', full
+      ? 'Les inscriptions continuent'
+      : (showCounter
+        ? 'Déjà ' + fr(claimed) + ' / ' + fr(total) + ' places prises'
+        : fr(total) + ' places Membre Fondateur'));
+    setText('hero-cta-label', full
+      ? 'M\'inscrire gratuitement'
+      : 'Réserver ma place gratuite (+500 F offerts)');
 
-    setText('nav-spots-label', showCounter ? fr(claimed) + ' / ' + fr(total) + ' places' : fr(total) + ' places');
-    setText('hook-spots-label', showCounter
-      ? 'Déjà ' + fr(claimed) + ' / ' + fr(total) + ' places prises'
-      : fr(total) + ' places Membre Fondateur');
+    setText('gauge-title', full ? 'Les inscriptions continuent' : fr(total) + ' Pass VIP disponibles');
+    toggleVisible('live-gauge', showCounter);
+    toggleVisible('gauge-placeholder', !showCounter && !full);
+    toggleVisible('gauge-full', full);
 
-    toggle('live-gauge', showCounter);
-    toggle('gauge-placeholder', !showCounter);
+    // Une fois les places Fondateur prises, on ne promet plus le bonus aux nouveaux inscrits.
+    toggleVisible('perk-bonus', !full);
+    toggleVisible('signup-bonus-badge', !full);
+    setText('signup-title', full ? 'Inscris-toi gratuitement' : 'Réserve ton Pass VIP Gratuit');
+    setText('perk-bonus-title', full ? 'Bonus Fondateur : places complètes' : '+500 FCFA offerts au lancement');
+    setText('perk-bonus-text', full
+      ? 'Les ' + fr(total) + ' premiers inscrits ont reçu +500 FCFA. Tu profites quand même du cashback chez tous les partenaires dès le lancement.'
+      : 'Verrouillés sur ton compte Membre Fondateur et débloqués dès ton premier achat validé chez un partenaire à Lomé.');
     setText('hero-claimed', fr(claimed));
     setText('hero-total', fr(total));
     setText('hero-remaining', fr(remaining));
@@ -184,22 +215,19 @@
     const bar = document.getElementById('hero-progress-bar');
     if (bar) bar.style.width = pct + '%';
 
-    // Désactiver proprement le formulaire si toutes les places sont atteintes
-    const submitBtn = document.getElementById('submit-vip-btn');
+    // Les inscriptions restent ouvertes après les places Fondateur, mais sans bonus.
     const submitLabel = document.getElementById('submit-vip-label');
-    if (submitBtn && submitLabel) {
-      if (remaining <= 0) {
-        submitBtn.disabled = true;
-        submitBtn.classList.add('opacity-60', 'cursor-not-allowed');
-        submitLabel.textContent = 'Places Fondateur complètes (' + fr(total) + ' / ' + fr(total) + ')';
-      } else {
-        submitBtn.disabled = false;
-        submitBtn.classList.remove('opacity-60', 'cursor-not-allowed');
-        if (!submitBtn.dataset.loading) {
-          submitLabel.textContent = 'Réserver mon Pass VIP Gratuit';
-        }
-      }
+    const submitBtn = document.getElementById('submit-vip-btn');
+    if (submitBtn && submitLabel && !submitBtn.dataset.loading) {
+      submitLabel.textContent = submitIdleLabel();
     }
+  }
+
+  function submitIdleLabel() {
+    const total = stats.totalSpots || TOTAL_FOUNDER_SPOTS;
+    return Math.max(0, stats.claimed) >= total
+      ? 'M\'inscrire (places Fondateur complètes, sans bonus)'
+      : 'Réserver mon Pass VIP Gratuit';
   }
 
   function renderTopReferrers() {
@@ -349,21 +377,32 @@
     document.getElementById('signup-card').classList.add('hidden');
     document.getElementById('vip-dashboard').classList.remove('hidden');
 
-    const numStr = '#' + String(member.memberNumber).padStart(4, '0');
-    document.getElementById('vip-welcome-name').textContent = member.firstName;
-    document.getElementById('vip-member-number').textContent = numStr;
-    document.getElementById('vip-card-name').textContent = member.firstName;
-    document.getElementById('vip-card-neighborhood').textContent = member.neighborhood;
-    document.getElementById('vip-card-refcode').textContent = member.refCode;
+    const numStr = memberTag(member);
+    const founder = isFounder(member);
+    setText('vip-welcome-name', member.firstName);
+    setText('vip-member-number', numStr);
+    setText('vip-card-name', member.firstName);
+    setText('vip-card-neighborhood', member.neighborhood);
+    setText('vip-card-refcode', member.refCode);
+    setText('vip-welcome-text', founder ? 'Ta place VIP est bloquée.' : 'Ton inscription est confirmée.');
+    setText('vip-welcome-sub', founder
+      ? 'Télécharge ton Pass ci-dessous et garde-le dans ta galerie pour nos tournages à Lomé.'
+      : 'Les ' + TOTAL_FOUNDER_SPOTS + ' places Fondateur (avec bonus +500 FCFA) sont complètes, mais tu as bien ton accès au lancement. Télécharge ton Pass ci-dessous.');
+    setText('vip-card-tier', founder ? 'Membre Fondateur • Lomé' : 'Membre • Lomé');
+    setText('vip-card-footer', founder ? TOTAL_FOUNDER_SPOTS + ' Premiers Fondateurs' : 'Accès au lancement');
+    toggleVisible('vip-bonus-badge', founder);
 
     const personalLink = getPersonalReferralLink(member.refCode);
     document.getElementById('personal-ref-link').value = personalLink;
 
-    const waMessage =
-      'Salut ! Je viens de bloquer mon Pass VIP Membre Fondateur ' + numStr +
-      ' sur BAKKO, la nouvelle appli a Lome qui te rembourse une partie de tes achats (convertible en forfaits internet et appel des 200 F, ou retrait Mixx/Flooz des 10 000 F).\n\n' +
-      'Inscris-toi en 15 sec avec mon lien pour recevoir +500 FCFA offerts au lancement avant la cloture des places Fondateur :\n' +
-      personalLink;
+    const waMessage = founder
+      ? 'Salut ! Je viens de bloquer mon Pass VIP Membre Fondateur ' + numStr +
+        ' sur BAKKO, la nouvelle appli a Lome qui te rembourse une partie de tes achats (convertible en forfaits internet et appel des 200 F, ou retrait Mixx/Flooz des 10 000 F).\n\n' +
+        'Inscris-toi en 15 sec avec mon lien pour recevoir +500 FCFA offerts au lancement avant la cloture des places Fondateur :\n' +
+        personalLink
+      : 'Salut ! Je viens de m\'inscrire sur BAKKO, la nouvelle appli a Lome qui te rembourse une partie de tes achats (convertible en forfaits internet et appel des 200 F, ou retrait Mixx/Flooz des 10 000 F).\n\n' +
+        'Inscris-toi en 15 sec avec mon lien pour etre pret au lancement :\n' +
+        personalLink;
     document.getElementById('whatsapp-share-btn').href = 'https://wa.me/?text=' + encodeURIComponent(waMessage);
 
     renderQrSvg(personalLink);
@@ -394,7 +433,7 @@
       delete btn.dataset.loading;
       btn.disabled = false;
       btn.classList.remove('opacity-80');
-      label.textContent = 'Réserver mon Pass VIP Gratuit';
+      label.textContent = submitIdleLabel();
     }
   }
 
@@ -486,10 +525,12 @@
       showVipDashboard(member);
 
       if (result.alreadyRegistered) {
-        showActionToast('Numéro déjà inscrit : ton Pass VIP #' + String(member.memberNumber).padStart(4, '0') + ' a été restauré.');
+        showActionToast('Numéro déjà inscrit : ton Pass VIP ' + memberTag(member) + ' a été restauré.');
       } else {
         triggerConfetti();
-        showActionToast('Place #' + String(member.memberNumber).padStart(4, '0') + ' réservée. +500 FCFA à débloquer au lancement.');
+        showActionToast(isFounder(member)
+          ? 'Place ' + memberTag(member) + ' réservée. +500 FCFA à débloquer au lancement.'
+          : 'Inscription ' + memberTag(member) + ' confirmée. Places Fondateur complètes : pas de bonus.');
       }
 
       document.getElementById('pass-vip-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -584,7 +625,7 @@
 
     ctx.fillStyle = '#00D26A';
     ctx.font = '800 26px "Plus Jakarta Sans", Arial, sans-serif';
-    ctx.fillText('PASS VIP MEMBRE FONDATEUR', 182, 353);
+    ctx.fillText(isFounder(member) ? 'PASS VIP MEMBRE FONDATEUR' : 'PASS MEMBRE BAKKO', 182, 353);
 
     ctx.fillStyle = '#94A3B8';
     ctx.font = '700 28px "Plus Jakarta Sans", Arial, sans-serif';
@@ -592,7 +633,7 @@
 
     ctx.fillStyle = '#FFFFFF';
     ctx.font = '900 138px Outfit, Arial, sans-serif';
-    ctx.fillText('#' + String(member.memberNumber).padStart(4, '0'), 118, 588);
+    ctx.fillText(memberTag(member), 118, 588);
 
     ctx.fillStyle = '#94A3B8';
     ctx.font = '700 26px "Plus Jakarta Sans", Arial, sans-serif';
@@ -613,7 +654,7 @@
     ctx.fillStyle = '#0F172A';
     ctx.textAlign = 'center';
     ctx.font = '900 38px Outfit, Arial, sans-serif';
-    ctx.fillText('BONUS VERROUILLE : +500 FCFA', W / 2, 927);
+    ctx.fillText(isFounder(member) ? 'BONUS VERROUILLE : +500 FCFA' : 'ACCES AU LANCEMENT', W / 2, 927);
 
     const qrBoxSize = 320;
     const qrBoxX = (W - qrBoxSize) / 2;
