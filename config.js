@@ -8,7 +8,7 @@
  *                     simplement « 1 000 places Membre Fondateur », sans jauge.
  */
 window.BAKKO_CONFIG = {
-  GOOGLE_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycby3uhhRRfP3NvQGbvhGCuS1X3B0fPK2etyz8BxBPt7kf4aH6jMgpSTfUzP4TDh-MFcEqA/exec',
+  GOOGLE_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbyGevSJK_kJ5jejykxobnqCXW73Y1Lw0nLqVH7kfKl8QPNsGdz5dc0eVFCSQW8lviJDEA/exec',
   GOOGLE_SHEET_URL: 'https://docs.google.com/spreadsheets/d/1gnp2dTapBaByb2w_o6w5u5OrQEDTaxZezjDdvaji0cM/edit',
   SITE_URL: 'https://sitebakko.vercel.app/',
   TOTAL_SPOTS: 1000,
