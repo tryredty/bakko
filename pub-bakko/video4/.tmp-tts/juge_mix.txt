@@ -1,0 +1,46 @@
+{
+ "transcription": "Même shawarma, deux téléphones, mais un seul te rembourse ! À gauche : deux mille cinq cents francs, je paie… et rien. À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent ! Et c'est mon premier achat : mes cinq cents francs de bienvenue se débloquent ! Le barbier ? Plus deux cents. Le jus ? Plus soixante ! Fin de journée : zéro… contre neuf cent dix francs. De quoi payer mon forfait internet ! L'appli arrive bientôt : inscris-toi sur bakko point win, les cinq cents premiers ont cinq cents francs offerts ! Alors, team gauche ou team droite ? Dis-le en commentaire !",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "l01",
+   "avis": "Accroche piquante et dynamique, l'accentuation sur « un seul » fonctionne parfaitement."
+  },
+  {
+   "ligne": "l02",
+   "avis": "Bonne rupture de ton, le « et rien » est bien désabusé et sec comme attendu."
+  },
+  {
+   "ligne": "l03",
+   "avis": "Montée en tension bien gérée suivie d'une explosion de joie communicative sur « et hop »."
+  },
+  {
+   "ligne": "l04",
+   "avis": "Rythme très rapide mais l'enthousiasme et le sourire dans la voix sont parfaitement au rendez-vous."
+  },
+  {
+   "ligne": "l05",
+   "avis": "Enchaînement ultra rythmé, percutant et triomphant."
+  },
+  {
+   "ligne": "l06",
+   "avis": "La respiration avant « neuf cent dix francs » marque bien le contraste, suivi d'une satisfaction légère et naturelle."
+  },
+  {
+   "ligne": "l07",
+   "avis": "Urgence bien transmise, « bakko point win » et les montants sont nets et intelligibles malgré la vitesse."
+  },
+  {
+   "ligne": "l08",
+   "avis": "Ton complice, joueur et engageant pour clôturer sur l'interaction."
+  }
+ ],
+ "notes": {
+  "energie": 9.5,
+  "emotion": 9.5,
+  "clarte": 9,
+  "naturel": 9.5,
+  "envie_de_s_inscrire": 9.5
+ },
+ "verdict": "Excellente prise, parfaitement calibrée pour les codes de TikTok. Le débit est rapide, sans temps mort, le jeu d'acteur est juste et spontané sans sonner pub conventionnelle, et la diction reste très claire sur l'URL et les chiffres clés."
+}

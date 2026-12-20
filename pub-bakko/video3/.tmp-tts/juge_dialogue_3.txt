@@ -1,0 +1,79 @@
+{
+ "transcription": "Woézo, mon frère ! Tu sais combien t'as dépensé cette année ? Euh… pas beaucoup ? Presque un million ! Hein ?! Un million ?! Zém, shawarma, crédit : deux mille cinq cents par jour… fois trois cent soixante-cinq ! Neuf cent mille ?! Et j'ai récupéré combien ? Zéro. Aïe aïe aïe… tout ça, parti ! Et si une partie te revenait ? Comment ça ? Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient ! Faut déposer de l'argent ? Jamais ! Et c'est gratuit : bakko point win ! Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire ! Akpé !",
+ "problemes": [
+  "l01 : 'Woézo' est prononcé correctement sur le plan phonétique, mais l'intonation manque de chaleur togolaise naturelle (sonne un peu voix de synthèse).",
+  "l05 : Débit trop haché et saccadé sur 'Zém, shawarma, crédit' et avant 'trois cent soixante-cinq', ce qui casse le rythme naturel d'un décompte rapide sur les doigts.",
+  "l11 : 'Avec Bakko' manque de spontanéité et de projection joviale ; 'Bakko' est bien articulé mais un peu plaqué.",
+  "l15 : 'Akpé' est étiré de façon un peu artificielle au lieu d'être un mot de fin complice et claquant."
+ ],
+ "lignes": [
+  {
+   "ligne": "l01 Ama",
+   "avis": "Salutation claire, mais l'intention taquine et chaleureuse reste trop sage et scolaire."
+  },
+  {
+   "ligne": "l02 Kossi",
+   "avis": "Bonne hésitation, ton naturel et spontané."
+  },
+  {
+   "ligne": "l03 Ama",
+   "avis": "Manque un peu d'impact et de jubilation sur la révélation du montant."
+  },
+  {
+   "ligne": "l04 Kossi",
+   "avis": "Très bon choc, l'énergie monte bien et le rythme est vif."
+  },
+  {
+   "ligne": "l05 Ama",
+   "avis": "Rythme trop fragmenté ; les pauses entre chaque dépense ralentissent inutilement l'enchaînement."
+  },
+  {
+   "ligne": "l06 Kossi",
+   "avis": "Étonnement bien rendu, passage réussi de la stupeur à l'inquiétude."
+  },
+  {
+   "ligne": "l07 Ama",
+   "avis": "Le mot tombe bien à plat comme demandé, effet réussi."
+  },
+  {
+   "ligne": "l08 Kossi",
+   "avis": "Excellente déploration théâtrale, expressif et vivant."
+  },
+  {
+   "ligne": "l09 Ama",
+   "avis": "Intention mystérieuse présente, mais manque un brin de complicité."
+  },
+  {
+   "ligne": "l10 Kossi",
+   "avis": "Intrigué et bien calé dans le tempo."
+  },
+  {
+   "ligne": "l11 Ama",
+   "avis": "Manque d'explosion sur 'Avec Bakko !' ; l'explication reste un peu trop publicitaire/posée."
+  },
+  {
+   "ligne": "l12 Kossi",
+   "avis": "Méfiance bien dosée, ton direct et jeune."
+  },
+  {
+   "ligne": "l13 Ama",
+   "avis": "'Jamais !' est ferme, l'URL 'bakko point win' est très nette et fluide."
+  },
+  {
+   "ligne": "l14 Kossi",
+   "avis": "Très dynamique, l'appel à l'action pour TikTok est entraînant et engageant."
+  },
+  {
+   "ligne": "l15 Ama",
+   "avis": "Souriant mais la tenue de note sur 'Akpé' sonne un peu figée."
+  }
+ ],
+ "notes": {
+  "energie": 7.5,
+  "emotion": 7,
+  "clarte": 9,
+  "naturel": 7,
+  "envie_de_s_inscrire": 7.5
+ },
+ "verdict": "L'alternance homme/femme (Ama et Kossi) est parfaitement respectée et le texte est suivi mot à mot. Kossi apporte une excellente dynamique TikTok, vivante et crédible. Ama est très claire et intelligible mais pèche par un débit parfois trop découpé (notamment sur l'énumération de la ligne 05) et des intonations éwées ('Woézo', 'Akpé') qui manquent de fluidité locale. Pour maximiser la rétention sur TikTok, resserrer les silences au montage et donner plus d'entrain familier à Ama."
+}

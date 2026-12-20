@@ -1,0 +1,60 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .abs { position:absolute; }
+  .full { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .kicker { position:absolute; left:140px; font-size:44px; font-weight:600; color:#64748B; letter-spacing:-.01em; white-space:nowrap; }
+  .big { position:absolute; left:140px; font-size:168px; font-weight:900; letter-spacing:-.045em; line-height:.95; white-space:nowrap; }
+  .mid { position:absolute; left:140px; font-size:56px; font-weight:700; letter-spacing:-.02em; white-space:nowrap; }
+  .bill { position:absolute; width:420px; height:210px; filter: drop-shadow(0 22px 30px rgba(15,23,42,.28)); }
+  .tile { position:absolute; background:#fff; border-radius:64px; display:flex; align-items:center; justify-content:center;
+           box-shadow:0 24px 50px rgba(15,23,42,.22); }
+  .receipt { position:absolute; width:470px; background:linear-gradient(180deg,#FFFFFF 0%,#F6F6F2 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:44px 40px 70px; filter: drop-shadow(0 24px 34px rgba(15,23,42,.22)); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:40px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:28px; color:#6B7280; margin-top:6px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:26px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:30px; line-height:1.5; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:40px; font-weight:800; }
+
+  .kicker, .big, .mid { left:150px; }
+  .big { font-size:150px; }
+  .mid { font-size:50px; }
+  .center { left:0; width:1080px; text-align:center; }
+  .receipt { width:360px; padding:30px 30px 52px; }
+  .receipt .hd { font-size:30px; }
+  .receipt .sub { font-size:22px; }
+  .receipt .rule { margin:16px 0; }
+  .receipt .row { font-size:24px; }
+  .receipt .tot { font-size:30px; }
+  .chip { font-size:40px; font-weight:800; letter-spacing:-.02em; padding:12px 26px; border-radius:999px; background:#fff;
+           border:3px solid #E2E8F0; box-shadow:0 10px 24px rgba(15,23,42,.10); white-space:nowrap; }
+  .row2 { display:flex; align-items:center; gap:20px; }
+</style>
+<div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+
+  <div class="full" style="background:#F8FAFC"></div>
+  <div id="s6-layer" class="full" style="background:#00D26A">
+    <div id="s6-t1" class="big" style="top:322px;font-size:150px">100&nbsp;%<br>gratuit.</div>
+    <div id="s6-t2" class="mid" style="top:625px;font-size:46px;line-height:1.25">Zéro abonnement.<br>Zéro carte bancaire.</div>
+    <div id="s6-t3" class="big" style="top:770px;font-size:120px">Même en<br>espèces.</div>
+    <div id="s6-bill" class="abs" data-layout-ignore style="left:340px;top:1310px;width:420px;height:210px;filter:drop-shadow(0 22px 30px rgba(15,23,42,.3))">
+      <img src="assets/img/billets/billet-10000.png" alt="" style="position:absolute;left:25px;top:-231px;height:357px;transform:rotate(-12deg)">
+      <img src="assets/img/billets/billet-5000.png" alt="" style="position:absolute;left:197px;top:-244px;height:357px;transform:rotate(9deg)">
+      <img src="assets/img/billets/billet-1000.png" alt="Billets en francs CFA" style="position:absolute;left:0;top:0;width:420px;transform:rotate(-3deg)">
+    </div>
+  </div>
+
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s6-t1", "#s6-t2", "#s6-t3"], { opacity: 0 });
+  tl.fromTo("#s6-layer", { x: 1080, filter: "blur(18px)" }, { x: 0, filter: "blur(0px)", duration: 0.34, ease: "power3.out" }, 0);
+  tl.fromTo("#s6-t1", { opacity: 0, x: -30, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 0.300);
+  tl.fromTo("#s6-t2", { opacity: 0, y: 20, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.650);
+  tl.fromTo("#s6-t3", { opacity: 0, x: -30, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 1.120);
+  tl.fromTo("#s6-bill", { x: 500, y: 300, rotation: 30, scale: 0.8, filter: "blur(10px)" }, { x: 0, y: 0, rotation: -8, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 1.270);
+
+  window.__timelines["s6"] = tl;
+</script>
+</template>

@@ -1,0 +1,77 @@
+{
+ "transcription": "Woézo mon frère ! Tu sais combien t'as dépensé cette année ? Euh… pas beaucoup. Presque un million ! Hein ?! Un million ?! Zém, shawarma, crédit : deux mille cinq cents par jour fois trois cent soixante-cinq ! Neuf cent mille ?! Et j'ai récupéré combien ? Zéro. Aïe aïe aïe aïe aïe… tout ça parti ! Et si une partie te revenait ? Comment ça ? Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient ! Faut déposer de l'argent ? Jamais ! Et c'est gratuit : bakko point win ! Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire ! Akpé !",
+ "problemes": [
+  "l08 : Kossi ajoute deux « aïe » supplémentaires (« Aïe aïe aïe aïe aïe » au lieu de « Aïe aïe aïe »), ce qui reste toutefois très naturel et expressif.",
+  "l02 : La fin de « beaucoup » est légèrement précipitée par l'enchaînement rapide de la réplique suivante, mais reste compréhensible."
+ ],
+ "lignes": [
+  {
+   "ligne": "l01",
+   "avis": "Excellente accroche, chaleureuse et taquine. « Woézo » est parfaitement prononcé en éwé (wo-é-zo)."
+  },
+  {
+   "ligne": "l02",
+   "avis": "Le ton hésitant et décontracté fonctionne très bien face à l'interpellation."
+  },
+  {
+   "ligne": "l03",
+   "avis": "Attaque percutante et piquante, l'effet de surprise est immédiatement installé."
+  },
+  {
+   "ligne": "l04",
+   "avis": "Excellente réaction de choc, voix montante et spontanée."
+  },
+  {
+   "ligne": "l05",
+   "avis": "Rythme impeccable, énumération vivante très ancrée dans le quotidien loméen."
+  },
+  {
+   "ligne": "l06",
+   "avis": "Très bonne surprise sur le chiffre, transition d'intonation fluide vers l'inquiétude."
+  },
+  {
+   "ligne": "l07",
+   "avis": "Le « Zéro » froid et lourd après le stop de musique fonctionne à merveille pour l'effet comique."
+  },
+  {
+   "ligne": "l08",
+   "avis": "Lamentation dramatique très réussie, expressive et drôle."
+  },
+  {
+   "ligne": "l09",
+   "avis": "Intonation plus douce et mystérieuse, relance parfaitement la curiosité."
+  },
+  {
+   "ligne": "l10",
+   "avis": "Réplique brève et incisive, bien intriguée."
+  },
+  {
+   "ligne": "l11",
+   "avis": "Superbe explosion d'énergie avec le retour de l'amapiano. « Bakko » est clair et valorisé."
+  },
+  {
+   "ligne": "l12",
+   "avis": "Méfiance bien dosée, typique de l'objection utilisateur."
+  },
+  {
+   "ligne": "l13",
+   "avis": "Ton rassurant et péremptoire sur « Jamais », « bakko point win » est articulé nettement."
+  },
+  {
+   "ligne": "l14",
+   "avis": "Très bon CTA : enthousiaste, rieur, avec une interpellation directe propice à générer des commentaires."
+  },
+  {
+   "ligne": "l15",
+   "avis": "« Akpé » est impeccable (ak-pé), chaleureux et souriant pour clore la vidéo."
+  }
+ ],
+ "notes": {
+  "energie": 9.5,
+  "emotion": 9,
+  "clarte": 9.5,
+  "naturel": 9,
+  "envie_de_s_inscrire": 9
+ },
+ "verdict": "Prise validée pour diffusion (BAT). L'alternance des deux voix (femme/homme) est parfaite, le rythme est ultra-dynamique sans temps mort, idéal pour capter l'attention sur TikTok. Les termes éwés « Woézo » et « Akpé » sont prononcés à la perfection. Le mixage amapiano soutient l'action sans jamais masquer les voix, la coupure nette au scratch sur « Zéro » amène un vrai impact comique, et la question finale sur les dépenses quotidiennes incite fortement à répondre en commentaire."
+}

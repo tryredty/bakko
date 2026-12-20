@@ -1,0 +1,85 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voices": {
+  "Ama": "Laomedeia",
+  "Kossi": "Puck"
+ },
+ "style": "Real, lively conversation between two young friends from Lomé, Togo, speaking French with a warm West African accent and rhythm, for TikTok. Full of energy, joy and genuine emotion, fast back-and-forth with almost no dead air, never robotic, never like an advert, never shouting. Ama is the clever, playful friend who knows the trick, a big smile in her voice. Kossi is the spender who discovers it: expressive, dramatic, very reactive, funny.",
+ "lines": [
+  [
+   "Ama",
+   "Woézo, mon frère ! Tu sais combien t'as dépensé cette année ?",
+   "warm, cheeky friendly greeting (« Woézo » is Ewe for welcome, said wo-é-zo), then a teasing question, leaning in"
+  ],
+  [
+   "Kossi",
+   "Euh… pas beaucoup ?",
+   "casual, unsure, a little laugh"
+  ],
+  [
+   "Ama",
+   "Presque un million !",
+   "drops the bomb with relish, big smile, punchy"
+  ],
+  [
+   "Kossi",
+   "Hein ?! Un million ?!",
+   "genuinely shocked, voice jumps up, cuts in fast"
+  ],
+  [
+   "Ama",
+   "Zém, shawarma, crédit : deux mille cinq cents par jour… fois trois cent soixante-cinq !",
+   "counting fast on her fingers, rhythmic and playful, building up to « trois cent soixante-cinq »"
+  ],
+  [
+   "Kossi",
+   "Neuf cent mille ?! Et j'ai récupéré combien ?",
+   "stunned on « neuf cent mille », then worried and hopeful"
+  ],
+  [
+   "Ama",
+   "Zéro.",
+   "a beat of silence, then flat, deadpan, heavy"
+  ],
+  [
+   "Kossi",
+   "Aïe aïe aïe… tout ça, parti !",
+   "dramatic lament, half laughing, half crying, very expressive"
+  ],
+  [
+   "Ama",
+   "Et si une partie te revenait ?",
+   "softer, mysterious, a knowing smile"
+  ],
+  [
+   "Kossi",
+   "Comment ça ?",
+   "intrigued, quick"
+  ],
+  [
+   "Ama",
+   "Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient !",
+   "bursts with excitement on « Avec Bakko ! », then bright and clear, a happy lift on « une partie te revient »"
+  ],
+  [
+   "Kossi",
+   "Faut déposer de l'argent ?",
+   "suspicious, half joking"
+  ],
+  [
+   "Ama",
+   "Jamais ! Et c'est gratuit : bakko point win !",
+   "firm and joyful on « Jamais ! », clear and upbeat on « bakko point win »"
+  ],
+  [
+   "Kossi",
+   "Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire !",
+   "won over and excited, then turns to the viewer with a playful, smiling challenge"
+  ],
+  [
+   "Ama",
+   "Akpé !",
+   "warm, grateful, smiling (« Akpé » is Ewe for thank you, said ak-pé)"
+  ]
+ ]
+}

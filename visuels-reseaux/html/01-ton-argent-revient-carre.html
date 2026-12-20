@@ -1,0 +1,112 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=block" rel="stylesheet">
+<style>:root{--w:1080px;--h:1080px;--pad-t:76px;--pad-b:76px;--gap:30px}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: var(--w); height: var(--h); overflow: hidden; }
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif; color: #fff;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(0,210,106,.30) 0, transparent 38%),
+    radial-gradient(circle at 6% 94%, rgba(250,204,21,.20) 0, transparent 40%),
+    linear-gradient(150deg, #0F172A 0%, #0E1A30 55%, #08261A 100%);
+  -webkit-font-smoothing: antialiased;
+}
+.page { position: relative; width: 100%; height: 100%; padding: var(--pad-t) 84px var(--pad-b);
+        display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }
+/* fine trame de points, très discrète */
+.page::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,.07) 1.4px, transparent 1.6px);
+  background-size: 36px 36px;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%);
+          mask-image: linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%); }
+.page > * { position: relative; }
+.display { font-family: 'Outfit', sans-serif; }
+
+.top { display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 18px; }
+.brand svg { width: 76px; height: 76px; }
+.brand b { font-family: 'Outfit'; font-weight: 900; font-size: 50px; letter-spacing: -1.5px; }
+.brand b i { font-style: normal; color: #00D26A; }
+.tag { font-size: 20px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
+       border: 2px solid rgba(255,255,255,.18); border-radius: 999px; padding: 12px 22px;
+       display: inline-flex; align-items: center; gap: 12px; color: #E2E8F0; }
+.tag .dot { width: 12px; height: 12px; border-radius: 50%; background: #00D26A;
+            box-shadow: 0 0 0 6px rgba(0,210,106,.22); }
+
+.main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: var(--gap); }
+.eyebrow { font-size: 22px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase; color: #00D26A; }
+h1 { font-family: 'Outfit'; font-weight: 900; letter-spacing: -3px; line-height: .98; }
+.g { color: #00D26A; } .o { color: #FACC15; } .muted { color: #94A3B8; }
+.lead { font-size: 32px; line-height: 1.4; font-weight: 500; color: #CBD5E1; }
+.lead b { color: #fff; font-weight: 800; }
+
+.bottom { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.cta { background: #00D26A; color: #0F172A; font-family: 'Outfit'; font-weight: 900; font-size: 36px;
+       border-radius: 26px; padding: 26px 36px; display: inline-flex; align-items: center; gap: 18px;
+       box-shadow: 0 22px 48px -16px rgba(0,210,106,.6); white-space: nowrap; }
+.cta .ico { width: 34px; height: 34px; stroke-width: 2.8; }
+.cta small { font-size: 24px; font-weight: 800; opacity: .75; }
+.note { font-size: 20px; font-weight: 700; color: #94A3B8; text-align: right; line-height: 1.45; }
+.ico { width: 1em; height: 1em; }
+
+.card { background: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.12); border-radius: 32px; }
+.chip { display: inline-flex; align-items: center; gap: 14px; background: #FACC15; color: #0F172A;
+        font-family: 'Outfit'; font-weight: 900; border-radius: 20px; padding: 14px 24px; }
+
+.hero { display: flex; align-items: center; gap: 40px; }
+.hero > div:first-child { flex: 1; min-width: 0; }
+body.story .hero { flex-direction: column; align-items: flex-start; gap: 80px; }
+h1 { font-size: 96px; letter-spacing: -2.5px; } body.story h1 { font-size: 150px; }
+.phone { flex-shrink: 0; width: 360px; background: #0B1120; border-radius: 48px; padding: 16px;
+         border: 2px solid rgba(255,255,255,.14); box-shadow: 0 40px 90px -30px rgba(0,0,0,.8), 0 0 0 10px rgba(0,210,106,.07); }
+body.story .phone { width: 100%; padding: 22px; }
+.screen { border-radius: 36px; padding: 28px; background: linear-gradient(160deg,#13213D,#0B2A1D); }
+.rec { display: flex; align-items: center; gap: 16px; padding: 20px; }
+.rec .i { width: 60px; height: 60px; border-radius: 18px; background: #fff; color: #0F172A;
+          display: flex; align-items: center; justify-content: center; font-size: 30px; flex-shrink: 0; }
+.rec p { font-size: 21px; font-weight: 800; line-height: 1.2; } .rec span { font-size: 16px; color: #94A3B8; font-weight: 600; }
+body.carre .rec { flex-wrap: wrap; } body.carre .rec .px { margin-left: 76px; font-size: 24px; }
+.rec .px { margin-left: auto; font-family: 'Outfit'; font-weight: 900; font-size: 26px; white-space: nowrap; }
+.arrow { display: flex; justify-content: center; color: #00D26A; font-size: 40px; margin: 12px 0; }
+.win { background: #00D26A; color: #0F172A; border-radius: 26px; padding: 22px; text-align: center; }
+.win small { font-size: 16px; font-weight: 800; letter-spacing: 3px; }
+.win div { font-family: 'Outfit'; font-weight: 900; font-size: 76px; line-height: 1; margin-top: 6px; }
+.use { margin-top: 14px; display: flex; gap: 10px; }
+.use span { flex: 1; text-align: center; background: rgba(255,255,255,.08); border-radius: 16px; padding: 14px 6px;
+            font-size: 17px; font-weight: 800; }
+body.story .rec p { font-size: 30px; } body.story .rec span { font-size: 22px; } body.story .rec .px { font-size: 38px; }
+body.story .rec .i { width: 84px; height: 84px; font-size: 42px; }
+body.story .win div { font-size: 120px; } body.story .win small { font-size: 22px; }
+body.story .use span { font-size: 24px; padding: 20px 8px; } body.story .screen { padding: 36px; }
+.ill { font-size: 15px; color: #64748B; text-align: center; margin-top: 14px; font-weight: 600; }
+body.story .ill { font-size: 20px; }
+</style></head>
+<body class="carre"><div class="page">
+  <div class="top"><div class="brand"><svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="4" y="4" width="112" height="112" rx="30" fill="#00D26A"/>
+<path d="M90 27L96 20" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+<path d="M97 39L105 36" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+<path d="M95 51L103 54" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+<circle cx="58" cy="43" r="10" fill="#FACC15"/>
+<path d="M40 78V36C40 25 48 18 59 18C71 18 80 26 80 38C80 47 74 54 65 56C77 58 86 67 86 80C86 95 73 104 57 104C45 104 35 98 30 89" stroke="#0F172A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 78V36C40 25 48 18 59 18C71 18 80 26 80 38C80 47 74 54 65 56C77 58 86 67 86 80C86 95 73 104 57 104C45 104 35 98 30 89" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 79L29 94L45 88" stroke="#0F172A" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 79L29 94L45 88" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><b>bakko<i>.</i></b></div>
+  <span class="tag"><span class="dot"></span>Bientôt à Lomé</span></div>
+  <div class="main">
+<div class="hero">
+  <div>
+    <p class="eyebrow">Cashback local à Lomé</p>
+    <h1 style="margin-top:22px">Tu achètes.<br>Ton argent<br><span class="g">revient.</span></h1>
+    
+  </div>
+  <div class="phone"><div class="screen">
+    <div class="rec card"><span class="i"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><div><p>Shawarma</p><span>Payé en espèces</span></div><span class="px">3&nbsp;000&nbsp;F</span></div>
+    <div class="arrow"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+    <div class="win"><small>CASHBACK REÇU</small><div>+120&nbsp;F</div></div>
+    <div class="use"><span>Forfait internet</span><span>Appel</span><span>Mixx / Flooz</span></div>
+  </div><p class="ill">Exemple · taux selon le partenaire</p></div>
+</div></div>
+  <div class="bottom"><span class="cta">Réserve ta place <svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg> <small>bakko.win</small></span><span class="note">Gratuit<br>500 places seulement</span></div>
+</div></body></html>

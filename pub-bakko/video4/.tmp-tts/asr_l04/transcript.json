@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w0",
+    "text": "Le",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "barbier",
+    "start": 0.24,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "?",
+    "start": 0.72,
+    "end": 0.8
+  },
+  {
+    "id": "w3",
+    "text": "Plus",
+    "start": 0.88,
+    "end": 1.12
+  },
+  {
+    "id": "w4",
+    "text": "200.",
+    "start": 1.12,
+    "end": 1.52
+  },
+  {
+    "id": "w5",
+    "text": "Le",
+    "start": 1.6,
+    "end": 1.76
+  },
+  {
+    "id": "w6",
+    "text": "jus,",
+    "start": 1.76,
+    "end": 2.16
+  },
+  {
+    "id": "w7",
+    "text": "plus",
+    "start": 2.24,
+    "end": 2.48
+  },
+  {
+    "id": "w8",
+    "text": "60.",
+    "start": 2.48,
+    "end": 2.88
+  }
+]

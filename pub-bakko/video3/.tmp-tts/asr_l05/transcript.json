@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w0",
+    "text": "Zem,",
+    "start": 0.08,
+    "end": 0.72
+  },
+  {
+    "id": "w1",
+    "text": "Shawarma,",
+    "start": 0.72,
+    "end": 1.76
+  },
+  {
+    "id": "w2",
+    "text": "Crédit,",
+    "start": 1.76,
+    "end": 2.48
+  },
+  {
+    "id": "w3",
+    "text": "2500",
+    "start": 2.48,
+    "end": 3.2
+  },
+  {
+    "id": "w4",
+    "text": "par",
+    "start": 3.36,
+    "end": 3.52
+  },
+  {
+    "id": "w5",
+    "text": "jour",
+    "start": 3.52,
+    "end": 3.76
+  },
+  {
+    "id": "w6",
+    "text": "x",
+    "start": 3.76,
+    "end": 4
+  },
+  {
+    "id": "w7",
+    "text": "365.",
+    "start": 4,
+    "end": 4.96
+  }
+]

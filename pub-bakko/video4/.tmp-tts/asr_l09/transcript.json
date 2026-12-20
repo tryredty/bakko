@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w0",
+    "text": "Alors,",
+    "start": 0,
+    "end": 0.48
+  },
+  {
+    "id": "w1",
+    "text": "team",
+    "start": 0.48,
+    "end": 0.88
+  },
+  {
+    "id": "w2",
+    "text": "gauche",
+    "start": 0.88,
+    "end": 1.2
+  },
+  {
+    "id": "w3",
+    "text": "ou",
+    "start": 1.2,
+    "end": 1.36
+  },
+  {
+    "id": "w4",
+    "text": "team",
+    "start": 1.36,
+    "end": 1.68
+  },
+  {
+    "id": "w5",
+    "text": "droite",
+    "start": 1.68,
+    "end": 2
+  },
+  {
+    "id": "w6",
+    "text": "?",
+    "start": 2,
+    "end": 2.08
+  },
+  {
+    "id": "w7",
+    "text": "Dis-le",
+    "start": 2.16,
+    "end": 2.56
+  },
+  {
+    "id": "w8",
+    "text": "en",
+    "start": 2.72,
+    "end": 2.8
+  },
+  {
+    "id": "w9",
+    "text": "commentaire.",
+    "start": 2.8,
+    "end": 3.2
+  }
+]

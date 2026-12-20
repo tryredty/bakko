@@ -1,0 +1,408 @@
+{
+ "tts_provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "single_take": true,
+ "gaps": {
+  "l01": 0.35,
+  "l02": 0.0,
+  "l03": 0.0,
+  "l04": 0.0,
+  "l05": 0.0,
+  "l06": 0.0,
+  "l07": 0.0,
+  "l08": 0.0,
+  "l09": 0.0
+ },
+ "voices": [
+  {
+   "id": "l01",
+   "path": "assets/voice/l01.wav",
+   "words": [
+    {
+     "text": "Cette",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "année,",
+     "start": 0.24,
+     "end": 0.56
+    },
+    {
+     "text": "t'as",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "text": "dépensé",
+     "start": 0.88,
+     "end": 1.36
+    },
+    {
+     "text": "presque",
+     "start": 1.36,
+     "end": 1.68
+    },
+    {
+     "text": "un",
+     "start": 1.68,
+     "end": 1.92
+    },
+    {
+     "text": "million…",
+     "start": 1.92,
+     "end": 2.48
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "path": "assets/voice/l02.wav",
+   "words": [
+    {
+     "text": "…et",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "t'as",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "text": "récupéré",
+     "start": 0.48,
+     "end": 1.36
+    },
+    {
+     "text": "zéro.",
+     "start": 1.36,
+     "end": 2.391
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "path": "assets/voice/l03.wav",
+   "words": [
+    {
+     "text": "Zém,",
+     "start": 0,
+     "end": 0.56
+    },
+    {
+     "text": "shawarma,",
+     "start": 0.56,
+     "end": 1.36
+    },
+    {
+     "text": "crédit",
+     "start": 1.36,
+     "end": 1.92
+    },
+    {
+     "text": "deux",
+     "start": 1.92,
+     "end": 2.1
+    },
+    {
+     "text": "mille",
+     "start": 2.1,
+     "end": 2.28
+    },
+    {
+     "text": "cinq",
+     "start": 2.28,
+     "end": 2.46
+    },
+    {
+     "text": "cents",
+     "start": 2.46,
+     "end": 2.64
+    },
+    {
+     "text": "par",
+     "start": 2.64,
+     "end": 2.8
+    },
+    {
+     "text": "jour.",
+     "start": 2.8,
+     "end": 3.432
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "path": "assets/voice/l04.wav",
+   "words": [
+    {
+     "text": "Fois",
+     "start": 0,
+     "end": 0.4
+    },
+    {
+     "text": "trois",
+     "start": 0.4,
+     "end": 0.773
+    },
+    {
+     "text": "cent",
+     "start": 0.773,
+     "end": 1.147
+    },
+    {
+     "text": "soixante-cinq",
+     "start": 1.147,
+     "end": 1.52
+    },
+    {
+     "text": "plus",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "text": "de",
+     "start": 1.76,
+     "end": 1.92
+    },
+    {
+     "text": "neuf",
+     "start": 1.92,
+     "end": 2.187
+    },
+    {
+     "text": "cent",
+     "start": 2.187,
+     "end": 2.453
+    },
+    {
+     "text": "mille",
+     "start": 2.453,
+     "end": 2.72
+    },
+    {
+     "text": "francs.",
+     "start": 2.72,
+     "end": 3.203
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "path": "assets/voice/l05.wav",
+   "words": [
+    {
+     "text": "Tout",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "ça…",
+     "start": 0.24,
+     "end": 0.64
+    },
+    {
+     "text": "parti.",
+     "start": 0.64,
+     "end": 1.226
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "path": "assets/voice/l06.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "si",
+     "start": 0.24,
+     "end": 0.4
+    },
+    {
+     "text": "une",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "text": "partie",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "text": "revenait",
+     "start": 0.88,
+     "end": 1.479
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "path": "assets/voice/l07.wav",
+   "words": [
+    {
+     "text": "Avec",
+     "start": 0,
+     "end": 0.48
+    },
+    {
+     "text": "Bakko,",
+     "start": 0.48,
+     "end": 1.2
+    },
+    {
+     "text": "tu",
+     "start": 1.2,
+     "end": 1.44
+    },
+    {
+     "text": "paies",
+     "start": 1.44,
+     "end": 1.76
+    },
+    {
+     "text": "comme",
+     "start": 1.76,
+     "end": 1.92
+    },
+    {
+     "text": "d'habitude,",
+     "start": 1.92,
+     "end": 2.48
+    },
+    {
+     "text": "même",
+     "start": 2.48,
+     "end": 2.72
+    },
+    {
+     "text": "en",
+     "start": 2.72,
+     "end": 2.96
+    },
+    {
+     "text": "espèces…",
+     "start": 2.96,
+     "end": 3.52
+    },
+    {
+     "text": "et",
+     "start": 3.52,
+     "end": 3.76
+    },
+    {
+     "text": "une",
+     "start": 3.76,
+     "end": 3.92
+    },
+    {
+     "text": "partie",
+     "start": 3.92,
+     "end": 4.24
+    },
+    {
+     "text": "te",
+     "start": 4.24,
+     "end": 4.4
+    },
+    {
+     "text": "revient.",
+     "start": 4.4,
+     "end": 4.892
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "path": "assets/voice/l08.wav",
+   "words": [
+    {
+     "text": "Jamais",
+     "start": 0,
+     "end": 0.48
+    },
+    {
+     "text": "de",
+     "start": 0.48,
+     "end": 0.64
+    },
+    {
+     "text": "dépôt.",
+     "start": 0.64,
+     "end": 1.12
+    },
+    {
+     "text": "C'est",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "text": "gratuit",
+     "start": 1.28,
+     "end": 1.76
+    },
+    {
+     "text": "bakko",
+     "start": 1.76,
+     "end": 2.08
+    },
+    {
+     "text": "point",
+     "start": 2.08,
+     "end": 2.4
+    },
+    {
+     "text": "win",
+     "start": 2.4,
+     "end": 2.72
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "path": "assets/voice/l09.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "toi,",
+     "start": 0.16,
+     "end": 0.56
+    },
+    {
+     "text": "tu",
+     "start": 0.56,
+     "end": 0.72
+    },
+    {
+     "text": "dépenses",
+     "start": 0.72,
+     "end": 1.2
+    },
+    {
+     "text": "combien",
+     "start": 1.2,
+     "end": 1.52
+    },
+    {
+     "text": "par",
+     "start": 1.52,
+     "end": 1.6
+    },
+    {
+     "text": "jour",
+     "start": 1.6,
+     "end": 1.905
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "w0",
+    "text": "A",
+    "start": 0,
+    "end": 0.08
+  },
+  {
+    "id": "w1",
+    "text": "gauche,",
+    "start": 0.16,
+    "end": 0.64
+  },
+  {
+    "id": "w2",
+    "text": "2500",
+    "start": 0.64,
+    "end": 1.44
+  },
+  {
+    "id": "w3",
+    "text": "francs,",
+    "start": 1.52,
+    "end": 2
+  },
+  {
+    "id": "w4",
+    "text": "je",
+    "start": 2,
+    "end": 2.24
+  },
+  {
+    "id": "w5",
+    "text": "paie.",
+    "start": 2.24,
+    "end": 2.88
+  },
+  {
+    "id": "w6",
+    "text": "Et",
+    "start": 2.88,
+    "end": 3.2
+  },
+  {
+    "id": "w7",
+    "text": "rien.",
+    "start": 3.2,
+    "end": 3.68
+  },
+  {
+    "id": "w8",
+    "text": "Même",
+    "start": 3.84,
+    "end": 4.08
+  },
+  {
+    "id": "w9",
+    "text": "pas",
+    "start": 4.08,
+    "end": 4.32
+  },
+  {
+    "id": "w10",
+    "text": "merci.",
+    "start": 4.32,
+    "end": 4.96
+  }
+]

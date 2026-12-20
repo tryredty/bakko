@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w0",
+    "text": "Jamais.",
+    "start": 0,
+    "end": 0.88
+  },
+  {
+    "id": "w1",
+    "text": "Et",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "id": "w2",
+    "text": "c'est",
+    "start": 1.04,
+    "end": 1.2
+  },
+  {
+    "id": "w3",
+    "text": "gratuit.",
+    "start": 1.2,
+    "end": 1.6
+  },
+  {
+    "id": "w4",
+    "text": "Bac",
+    "start": 1.76,
+    "end": 2
+  },
+  {
+    "id": "w5",
+    "text": "au",
+    "start": 2.08,
+    "end": 2.16
+  },
+  {
+    "id": "w6",
+    "text": "point",
+    "start": 2.24,
+    "end": 2.32
+  },
+  {
+    "id": "w7",
+    "text": "win.",
+    "start": 2.48,
+    "end": 2.88
+  }
+]

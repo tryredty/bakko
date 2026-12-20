@@ -1,0 +1,21 @@
+{
+ "model": "gemini-3.8-flash-lite-tts",
+ "voice": "Laomedeia",
+ "style": "High-energy French voiceover for a TikTok / Instagram ad, young West African vibe. A big smile in the voice, genuinely excited and enthusiastic, punchy, fast and bouncy rhythm, no dead air, only tiny breaths between sentences. Emotional arc: the first three sentences are relatable and teasing, with a playful sigh on « il part ». « Et s'il revenait ? » is curious and intriguing. « Voici Bakko ! » bursts with joy, like revealing a great surprise. The explanation is upbeat, confident and crystal clear, stressing the amounts « deux cents francs » and « deux mille francs ». « Et boum ! » is amazed and happy. The launch sentences are urgent and thrilling (« cinq cents places »), the bonus sentence generous and excited. Finish warm and triumphant on « Ton argent revient ! ». Never monotone, never robotic, never shouting.",
+ "lines": [
+  "À Lomé, chaque jour, tu dépenses.",
+  "Un shawarma. Une coupe chez le barbier. Des baskets.",
+  "Et tout cet argent… il part.",
+  "Et s'il revenait ?",
+  "Voici Bakko !",
+  "Tu paies comme d'habitude : en espèces, Mixx ou Flooz.",
+  "Tu scannes le QR Bakko à la caisse, le vendeur valide en deux secondes.",
+  "Et boum ! Une partie de ton argent revient direct sur ton téléphone !",
+  "Ton solde grimpe à chaque achat. Dès deux cents francs, tu le convertis en forfait internet ou appel.",
+  "Et dès deux mille francs, tu retires ton argent sur Mixx ou Flooz !",
+  "C'est gratuit, et ça marche même en espèces !",
+  "L'appli arrive bientôt à Lomé, mais il n'y a que cinq cents places au lancement !",
+  "Inscris-toi vite sur la liste d'attente : cinq cents francs de bonus de départ, débloqués dès ton premier achat !",
+  "Bakko. Ton argent revient ! Réserve ta place sur bakko point win !"
+ ]
+}

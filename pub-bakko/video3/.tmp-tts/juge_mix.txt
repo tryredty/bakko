@@ -1,0 +1,50 @@
+{
+ "transcription": "Cette année, t'as dépensé presque un million. Et t'as récupéré : zéro. Zém, shawarma, crédit : deux mille cinq cents par jour. Fois trois cent soixante-cinq : plus de neuf cent mille francs. Tout ça… parti. Et si une partie revenait ? Avec Bakko, tu paies comme d'habitude, même en espèces… et une partie te revient. Jamais de dépôt. C'est gratuit : bakko point win ! Et toi, tu dépenses combien par jour ?",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "Cette année, t'as dépensé presque un million…",
+   "avis": "Accroche efficace, bonne énergie d'intro."
+  },
+  {
+   "ligne": "…et t'as récupéré : zéro.",
+   "avis": "Rupture de ton bien sentie, le contraste fonctionne."
+  },
+  {
+   "ligne": "Zém, shawarma, crédit : deux mille cinq cents par jour.",
+   "avis": "Énumération fluide et rythmée, chiffres bien articulés."
+  },
+  {
+   "ligne": "Fois trois cent soixante-cinq : plus de neuf cent mille francs.",
+   "avis": "L'effet de vertige et d'accumulation est bien marqué."
+  },
+  {
+   "ligne": "Tout ça… parti.",
+   "avis": "Bonne pause dramatique, soupir/déception bien dosé."
+  },
+  {
+   "ligne": "Et si une partie revenait ?",
+   "avis": "Intonation interrogative et engageante, transition réussie."
+  },
+  {
+   "ligne": "Avec Bakko, tu paies comme d'habitude, même en espèces… et une partie te revient.",
+   "avis": "Ton rassurant et explicatif, « Bakko » est prononcé nettement."
+  },
+  {
+   "ligne": "Jamais de dépôt. C'est gratuit : bakko point win !",
+   "avis": "Call-to-action percutant, l'URL est limpide."
+  },
+  {
+   "ligne": "Et toi, tu dépenses combien par jour ?",
+   "avis": "Question finale spontanée et engageante pour susciter les commentaires."
+  }
+ ],
+ "notes": {
+  "energie": 8.5,
+  "emotion": 7.5,
+  "clarte": 9.5,
+  "naturel": 7.5,
+  "envie_de_s_inscrire": 8.0
+ },
+ "verdict": "Prise très propre et techniquement irréprochable : le texte est respecté à la lettre, le timing est percutant pour TikTok et l'articulation de la marque et des chiffres est parfaite. Le seul bémol réside dans le grain très « pub métropolitaine/studio » qui manque légèrement de couleur ou de décontraction locale pour des jeunes de Lomé, mais le dynamisme compense largement."
+}

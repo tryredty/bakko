@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w0",
+    "text": "Même",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "Shawarma,",
+    "start": 0.24,
+    "end": 1.28
+  },
+  {
+    "id": "w2",
+    "text": "deux",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "id": "w3",
+    "text": "téléphones,",
+    "start": 1.52,
+    "end": 2.24
+  },
+  {
+    "id": "w4",
+    "text": "mais",
+    "start": 2.24,
+    "end": 2.48
+  },
+  {
+    "id": "w5",
+    "text": "un",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "id": "w6",
+    "text": "seul",
+    "start": 2.72,
+    "end": 2.96
+  },
+  {
+    "id": "w7",
+    "text": "te",
+    "start": 3.12,
+    "end": 3.28
+  },
+  {
+    "id": "w8",
+    "text": "rembourse.",
+    "start": 3.28,
+    "end": 3.92
+  }
+]

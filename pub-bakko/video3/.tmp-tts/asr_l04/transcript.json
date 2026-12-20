@@ -1,0 +1,32 @@
+[
+  {
+    "id": "w0",
+    "text": "Hein",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "?",
+    "start": 0.32,
+    "end": 0.4
+  },
+  {
+    "id": "w2",
+    "text": "Un",
+    "start": 0.48,
+    "end": 0.64
+  },
+  {
+    "id": "w3",
+    "text": "million",
+    "start": 0.72,
+    "end": 1.04
+  },
+  {
+    "id": "w4",
+    "text": "?",
+    "start": 1.04,
+    "end": 1.2
+  }
+]

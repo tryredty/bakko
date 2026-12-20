@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #F8FAFC; }
+      #root { width: 100%; height: 100%; position: relative; font-family: Outfit, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="39.03" data-width="1080" data-height="1920">
+      <div id="bg" class="clip" data-composition-id="bg" data-composition-src="compositions/bg.html" data-start="0" data-duration="39.03" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:0"></div>
+      <div id="film" class="clip" data-composition-id="film" data-composition-src="compositions/film.html" data-start="0" data-duration="39.03" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="cap" class="clip" data-composition-id="cap" data-composition-src="compositions/cap.html" data-start="0" data-duration="39.03" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:20"></div>
+
+      <!-- Voix off : Laomedeia (la voix de la vidéo 1), une seule prise Gemini, français sans accent imité -->
+      <audio id="vo01" class="clip" src="assets/voice/l01.wav" data-start="0.100" data-duration="3.807" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo02" class="clip" src="assets/voice/l02.wav" data-start="3.987" data-duration="4.664" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo03" class="clip" src="assets/voice/l03.wav" data-start="8.750" data-duration="5.027" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo04" class="clip" src="assets/voice/l04.wav" data-start="13.837" data-duration="2.810" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo05" class="clip" src="assets/voice/l05.wav" data-start="16.748" data-duration="3.041" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo06" class="clip" src="assets/voice/l06.wav" data-start="19.889" data-duration="5.580" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo07" class="clip" src="assets/voice/l07.wav" data-start="25.609" data-duration="3.920" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo08" class="clip" src="assets/voice/l08.wav" data-start="29.629" data-duration="4.380" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo09" class="clip" src="assets/voice/l09.wav" data-start="34.109" data-duration="3.017" data-track-index="4" data-volume="1"></audio>
+
+      <!-- Musique : amapiano 112 BPM ; étouffée à gauche, coupée sur « et rien » (6.559 s), reprend sur un temps fort à « hop » (11.412 s) -->
+      <audio id="music" class="clip" src="assets/audio/musique.wav" data-start="0" data-duration="39.03" data-track-index="6" data-volume="0.85" data-fade-out="0.8" data-fx-chain="{&quot;version&quot;: 1, &quot;nodes&quot;: [{&quot;type&quot;: &quot;peaking&quot;, &quot;id&quot;: &quot;bas&quot;, &quot;label&quot;: &quot;Moins de bas-médiums sous la voix&quot;, &quot;params&quot;: {&quot;frequency&quot;: 300, &quot;gain&quot;: -2.5, &quot;q&quot;: 1}}, {&quot;type&quot;: &quot;peaking&quot;, &quot;id&quot;: &quot;voix&quot;, &quot;label&quot;: &quot;Place pour la voix&quot;, &quot;params&quot;: {&quot;frequency&quot;: 2600, &quot;gain&quot;: -4, &quot;q&quot;: 0.8}}, {&quot;type&quot;: &quot;limiter&quot;, &quot;id&quot;: &quot;lim&quot;, &quot;label&quot;: &quot;Pas de saturation&quot;, &quot;params&quot;: {&quot;limit&quot;: -2}}]}" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 0.55}, {&quot;t&quot;: 6.559, &quot;v&quot;: 0.55}, {&quot;t&quot;: 11.402000000000001, &quot;v&quot;: 0.55}, {&quot;t&quot;: 11.412, &quot;v&quot;: 0.65}, {&quot;t&quot;: 37.125873000000006, &quot;v&quot;: 0.65}, {&quot;t&quot;: 37.425873, &quot;v&quot;: 0.95}, {&quot;t&quot;: 39.03, &quot;v&quot;: 0.95}]}]}"></audio>
+
+      <!-- Bruitages (sad.wav : trombone triste synthétisé par sad.py) -->
+      <audio id="fx-hook" class="clip" src="assets/audio/sfx_004.mp3" data-start="0.100" data-duration="0.550" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="fx-tel" class="clip" src="assets/audio/sfx_007.mp3" data-start="1.196" data-duration="0.300" data-track-index="8" data-volume="0.5"></audio>
+      <audio id="fx-seul" class="clip" src="assets/audio/notif.mp3" data-start="2.418" data-duration="0.700" data-track-index="9" data-volume="0.45"></audio>
+      <audio id="fx-payL" class="clip" src="assets/audio/sfx_001.mp3" data-start="5.736" data-duration="0.260" data-track-index="10" data-volume="0.4"></audio>
+      <audio id="fx-stop" class="clip" src="assets/audio/tapestop.mp3" data-start="6.509" data-duration="1.000" data-track-index="11" data-volume="0.6"></audio>
+      <audio id="fx-rien" class="clip" src="assets/audio/wobble.mp3" data-start="7.028" data-duration="1.400" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="fx-riser" class="clip" src="assets/audio/riser.mp3" data-start="8.750" data-duration="2.662" data-media-start="2.308" data-track-index="13" data-volume="0.4"></audio>
+      <audio id="fx-cash" class="clip" src="assets/audio/sfx_007.mp3" data-start="9.422" data-duration="0.300" data-track-index="14" data-volume="0.45"></audio>
+      <audio id="fx-scan" class="clip" src="assets/audio/sfx_001.mp3" data-start="10.419" data-duration="0.260" data-track-index="15" data-volume="0.4"></audio>
+      <audio id="fx-found" class="clip" src="assets/audio/notif.mp3" data-start="10.919" data-duration="0.700" data-track-index="16" data-volume="0.45"></audio>
+      <audio id="fx-send" class="clip" src="assets/audio/sfx_001.mp3" data-start="11.152" data-duration="0.260" data-track-index="7" data-volume="0.4"></audio>
+      <audio id="fx-hop" class="clip" src="assets/audio/impact.mp3" data-start="11.412" data-duration="2.500" data-track-index="8" data-volume="0.75"></audio>
+      <audio id="fx-coins1" class="clip" src="assets/audio/coins.mp3" data-start="11.432" data-duration="2.200" data-media-start="0.45" data-track-index="9" data-volume="0.5"></audio>
+      <audio id="fx-reg150" class="clip" src="assets/audio/sfx_003.mp3" data-start="11.965" data-duration="1.200" data-track-index="10" data-volume="0.45"></audio>
+      <audio id="fx-barb" class="clip" src="assets/audio/clink.mp3" data-start="14.884" data-duration="1.000" data-track-index="11" data-volume="0.55"></audio>
+      <audio id="fx-barbz" class="clip" src="assets/audio/sfx_004.mp3" data-start="14.984" data-duration="0.550" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="fx-jus" class="clip" src="assets/audio/clink.mp3" data-start="16.155" data-duration="1.000" data-track-index="13" data-volume="0.55"></audio>
+      <audio id="fx-jusz" class="clip" src="assets/audio/sfx_004.mp3" data-start="16.255" data-duration="0.550" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="fx-eag" class="clip" src="assets/audio/sfx_007.mp3" data-start="16.648" data-duration="0.300" data-track-index="15" data-volume="0.4"></audio>
+      <audio id="fx-tjr" class="clip" src="assets/audio/sfx_005.mp3" data-start="18.094" data-duration="1.500" data-track-index="16" data-volume="0.5"></audio>
+      <audio id="fx-sad" class="clip" src="assets/audio/sad.wav" data-start="18.742" data-duration="2.100" data-track-index="7" data-volume="0.55"></audio>
+      <audio id="fx-fin" class="clip" src="assets/audio/sfx_007.mp3" data-start="19.789" data-duration="0.300" data-track-index="8" data-volume="0.4"></audio>
+      <audio id="fx-zero" class="clip" src="assets/audio/wobble.mp3" data-start="21.285" data-duration="1.400" data-track-index="9" data-volume="0.35"></audio>
+      <audio id="fx-n410" class="clip" src="assets/audio/impact.mp3" data-start="22.356" data-duration="2.500" data-track-index="10" data-volume="0.65"></audio>
+      <audio id="fx-coins3" class="clip" src="assets/audio/coins.mp3" data-start="22.406" data-duration="2.000" data-media-start="0.45" data-track-index="11" data-volume="0.45"></audio>
+      <audio id="fx-reg410" class="clip" src="assets/audio/sfx_003.mp3" data-start="22.456" data-duration="1.200" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="fx-forf" class="clip" src="assets/audio/sfx_001.mp3" data-start="23.933" data-duration="0.260" data-track-index="13" data-volume="0.4"></audio>
+      <audio id="fx-toast" class="clip" src="assets/audio/notif.mp3" data-start="24.153" data-duration="0.700" data-track-index="14" data-volume="0.45"></audio>
+      <audio id="fx-out" class="clip" src="assets/audio/sfx_007.mp3" data-start="25.459" data-duration="0.300" data-track-index="15" data-volume="0.5"></audio>
+      <audio id="fx-merci" class="clip" src="assets/audio/impact.mp3" data-start="25.908" data-duration="2.000" data-track-index="16" data-volume="0.5"></audio>
+      <audio id="fx-coins4" class="clip" src="assets/audio/coins.mp3" data-start="25.958" data-duration="1.800" data-media-start="0.45" data-track-index="7" data-volume="0.4"></audio>
+      <audio id="fx-bar" class="clip" src="assets/audio/riser.mp3" data-start="26.830" data-duration="0.950" data-media-start="4.0" data-track-index="8" data-volume="0.25"></audio>
+      <audio id="fx-complet" class="clip" src="assets/audio/sfx_005.mp3" data-start="28.151" data-duration="1.500" data-track-index="9" data-volume="0.6"></audio>
+      <audio id="fx-3j" class="clip" src="assets/audio/sfx_004.mp3" data-start="28.451" data-duration="0.550" data-track-index="10" data-volume="0.45"></audio>
+      <audio id="fx-insc" class="clip" src="assets/audio/sfx_007.mp3" data-start="29.849" data-duration="0.300" data-track-index="11" data-volume="0.45"></audio>
+      <audio id="fx-url" class="clip" src="assets/audio/sfx_004.mp3" data-start="30.825" data-duration="0.550" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="fx-lots" class="clip" src="assets/audio/sfx_003.mp3" data-start="32.470" data-duration="1.200" data-track-index="13" data-volume="0.45"></audio>
+      <audio id="fx-coins5" class="clip" src="assets/audio/coins.mp3" data-start="32.520" data-duration="1.600" data-media-start="0.45" data-track-index="14" data-volume="0.35"></audio>
+      <audio id="fx-app" class="clip" src="assets/audio/sfx_004.mp3" data-start="31.375" data-duration="0.550" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="fx-back" class="clip" src="assets/audio/sfx_007.mp3" data-start="34.009" data-duration="0.300" data-track-index="16" data-volume="0.45"></audio>
+      <audio id="fx-tg" class="clip" src="assets/audio/wobble.mp3" data-start="34.981" data-duration="1.200" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="fx-td" class="clip" src="assets/audio/notif.mp3" data-start="35.679" data-duration="0.700" data-track-index="8" data-volume="0.45"></audio>
+      <audio id="fx-coins6" class="clip" src="assets/audio/coins.mp3" data-start="35.729" data-duration="1.500" data-media-start="0.45" data-track-index="9" data-volume="0.3"></audio>
+      <audio id="fx-end" class="clip" src="assets/audio/sfx_004.mp3" data-start="37.126" data-duration="0.550" data-track-index="10" data-volume="0.4"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

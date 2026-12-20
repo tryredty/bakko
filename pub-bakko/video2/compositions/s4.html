@@ -1,0 +1,90 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .hl { background:#00D26A; padding:0 .12em; border-radius:.12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:34px 34px 46px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:34px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:24px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:18px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:28px; line-height:1.55; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:34px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+<div id="s4-stage" class="stage">
+
+  <div id="s4-c1" class="t" style="top:300px;font-size:150px">Le vendeur</div>
+  <div id="s4-c2" class="t" style="top:300px;font-size:150px">paie Bakko.</div>
+  <div id="s4-c4" class="t" style="top:300px;font-size:84px">Bakko t'en reverse<br><span id="s4-c5" class="hl">une grande partie</span></div>
+  <div id="s4-shop" class="abs" data-layout-ignore style="left:120px;top:540px;width:320px;height:300px"><svg width="320" height="300" viewBox="0 0 320 300">
+  <rect x="18" y="78" width="284" height="212" rx="8" fill="#FFF7ED"/>
+  <g><rect x="0" y="44" width="40" height="64" fill="#00D26A"/><rect x="40" y="44" width="40" height="64" fill="#FFFFFF"/><rect x="80" y="44" width="40" height="64" fill="#00D26A"/><rect x="120" y="44" width="40" height="64" fill="#FFFFFF"/><rect x="160" y="44" width="40" height="64" fill="#00D26A"/><rect x="200" y="44" width="40" height="64" fill="#FFFFFF"/><rect x="240" y="44" width="40" height="64" fill="#00D26A"/><rect x="280" y="44" width="40" height="64" fill="#FFFFFF"/></g>
+  <g><circle cx="20" cy="108" r="20" fill="#00D26A"/><circle cx="60" cy="108" r="20" fill="#FFFFFF"/><circle cx="100" cy="108" r="20" fill="#00D26A"/><circle cx="140" cy="108" r="20" fill="#FFFFFF"/><circle cx="180" cy="108" r="20" fill="#00D26A"/><circle cx="220" cy="108" r="20" fill="#FFFFFF"/><circle cx="260" cy="108" r="20" fill="#00D26A"/><circle cx="300" cy="108" r="20" fill="#FFFFFF"/></g>
+  <rect x="0" y="40" width="320" height="8" rx="4" fill="#0B9F52"/>
+  <rect x="62" y="0" width="196" height="40" rx="10" fill="#0F172A"/>
+  <text x="160" y="29" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="25" fill="#fff" letter-spacing="3">BOUTIQUE</text>
+  <rect x="38" y="146" width="138" height="104" rx="8" fill="#DBEAFE"/>
+  <rect x="38" y="196" width="138" height="5" fill="#93C5FD"/>
+  <rect x="52" y="166" width="22" height="30" rx="3" fill="#F97316"/><rect x="82" y="172" width="18" height="24" rx="3" fill="#00D26A"/>
+  <rect x="108" y="160" width="26" height="36" rx="3" fill="#EF4444"/><rect x="142" y="170" width="20" height="26" rx="3" fill="#FACC15"/>
+  <rect x="56" y="214" width="30" height="30" rx="3" fill="#A855F7"/><rect x="96" y="220" width="24" height="24" rx="3" fill="#0EA5E9"/>
+  <rect x="130" y="212" width="32" height="32" rx="3" fill="#F97316"/>
+  <rect x="196" y="146" width="88" height="144" rx="6" fill="#0F172A"/>
+  <circle cx="270" cy="222" r="6" fill="#FACC15"/>
+  <rect x="18" y="282" width="284" height="10" rx="4" fill="#CBD5E1"/>
+</svg></div>
+  <div id="s4-l1" class="k" style="left:150px;top:858px;font-size:40px;color:#64748B">Le vendeur</div>
+  <div id="s4-tile" class="abs" style="left:572px;top:570px;width:230px;height:230px;border-radius:62px;background:#fff;box-shadow:0 20px 40px rgba(15,23,42,.2);"><img src="assets/img/logo.svg" alt="Logo Bakko" style="position:absolute;left:32px;top:32px;width:166px;height:166px"></div>
+  <div id="s4-l2" class="k" style="left:640px;top:808px;font-size:40px;color:#64748B">Bakko</div>
+  <svg id="s4-arrow" class="abs" data-layout-ignore width="150" height="40" style="left:440px;top:668px"><path d="M4 20 H130" stroke="#0F172A" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M120 6 L144 20 L120 34" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div id="s4-com" class="k" style="left:430px;top:612px;font-size:32px;color:#64748B">commission</div>
+  <img id="s4-p0" class="coin" data-layout-ignore src="assets/img/billets/piece-500.png" alt="Pièce de 500 F CFA" style="left:300px;top:700px;width:96px;height:96px"><img id="s4-p1" class="coin" data-layout-ignore src="assets/img/billets/piece-500.png" alt="Pièce de 500 F CFA" style="left:300px;top:700px;width:96px;height:96px"><img id="s4-p2" class="coin" data-layout-ignore src="assets/img/billets/piece-500.png" alt="Pièce de 500 F CFA" style="left:300px;top:700px;width:96px;height:96px">
+  <div id="s4-notif" class="card" style="left:120px;top:990px;width:660px;height:230px;border-radius:44px">
+    <div style="position:absolute;left:34px;top:32px;display:flex;align-items:center;gap:16px;font-size:30px;font-weight:700;color:#64748B">
+      <img src="assets/img/logo.svg" alt="" style="width:56px;height:56px">bakko · maintenant</div>
+    <div style="position:absolute;left:34px;top:112px;font-size:50px;font-weight:900;letter-spacing:-.03em">Cashback reçu</div>
+    <div id="s4-amt" style="position:absolute;right:34px;top:96px;font-size:76px;font-weight:900;letter-spacing:-.04em;background:#00D26A;border-radius:20px;padding:0 18px">+75 F</div>
+    <div style="position:absolute;left:34px;top:178px;font-size:28px;font-weight:600;color:#64748B">montant d'exemple</div>
+  </div>
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s4-c2", "#s4-c4", "#s4-c5", "#s4-shop", "#s4-l1", "#s4-tile", "#s4-l2", "#s4-arrow", "#s4-com", "#s4-p0", "#s4-p1", "#s4-p2", "#s4-notif", "#s4-amt"], { opacity: 0 });
+  tl.fromTo("#s4-c1", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 0.020);
+  tl.to("#s4-c1", { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power2.in" }, 0.970);
+  tl.fromTo("#s4-c2", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 1.040);
+  tl.to("#s4-c2", { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power2.in" }, 1.640);
+  tl.fromTo("#s4-c4", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 1.710);
+  tl.fromTo("#s4-c5", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.22, ease: "power3.out" }, 2.910);
+  tl.fromTo("#s4-shop", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.4)" }, 0.000);
+  tl.fromTo("#s4-l1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 0.100);
+  tl.fromTo("#s4-tile", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.4)" }, 0.740);
+  tl.fromTo("#s4-l2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 0.840);
+  tl.fromTo("#s4-arrow", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.25, ease: "expo.out" }, 1.040);
+  tl.fromTo("#s4-com", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: "expo.out" }, 1.090);
+  tl.set("#s4-p0", { opacity: 1 }, 1.090);
+  tl.fromTo("#s4-p0", { x: 0, y: 0, rotation: 0 }, { keyframes: [{ x: 160, y: -110, duration: 0.22, ease: "power1.out" }, { x: 452, y: 14, rotation: 200, duration: 0.24, ease: "power1.in" }] }, 1.090);
+  tl.set("#s4-p1", { opacity: 1 }, 1.180);
+  tl.fromTo("#s4-p1", { x: 0, y: 0, rotation: 0 }, { keyframes: [{ x: 160, y: -110, duration: 0.22, ease: "power1.out" }, { x: 472, y: 26, rotation: 240, duration: 0.24, ease: "power1.in" }] }, 1.180);
+  tl.set("#s4-p2", { opacity: 1 }, 1.270);
+  tl.fromTo("#s4-p2", { x: 0, y: 0, rotation: 0 }, { keyframes: [{ x: 160, y: -110, duration: 0.22, ease: "power1.out" }, { x: 492, y: 38, rotation: 280, duration: 0.24, ease: "power1.in" }] }, 1.270);
+  tl.to("#s4-tile", { scale: 1.08, duration: 0.08, yoyo: true, repeat: 1, ease: "power1.out" }, 1.540);
+  tl.fromTo("#s4-notif", { opacity: 0, y: -60 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 2.260);
+  tl.to("#s4-p0", { keyframes: [{ x: 300, y: 140, duration: 0.2, ease: "power1.out" }, { x: 380, y: 360, rotation: 520, scale: 0.8, duration: 0.25, ease: "power2.in" }, { opacity: 0, duration: 0.05 }] }, 2.560);
+  tl.to("#s4-p1", { keyframes: [{ x: 340, y: 140, duration: 0.2, ease: "power1.out" }, { x: 430, y: 360, rotation: 520, scale: 0.8, duration: 0.25, ease: "power2.in" }, { opacity: 0, duration: 0.05 }] }, 2.660);
+  tl.fromTo("#s4-amt", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.4)" }, 3.060);
+  tl.to("#s4-notif", { scale: 1.045, duration: 0.09, yoyo: true, repeat: 3, ease: "sine.inOut" }, 3.110);
+
+  window.__timelines["s4"] = tl;
+</script>
+</template>

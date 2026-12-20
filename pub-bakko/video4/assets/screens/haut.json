@@ -1,0 +1,20 @@
+{
+ "accueil-apres": "#F4F5F7",
+ "accueil": "#F4F5F7",
+ "attente": "#0A2427",
+ "barbier-attente": "#0A2427",
+ "barbier-gain": "#0A2427",
+ "bienvenue": "#646366",
+ "forfait-500": "#F5F5F7",
+ "forfait": "#F5F5F7",
+ "gain1": "#0A2427",
+ "gains": "#F4F5F7",
+ "jus-attente": "#0A2427",
+ "jus-gain": "#0A2427",
+ "montant-0": "#FFFFFF",
+ "montant-2": "#FFFFFF",
+ "montant-25": "#FFFFFF",
+ "montant-2500": "#FFFFFF",
+ "scan-camera": "#A4A7AF",
+ "valide1": "#0A2427"
+}

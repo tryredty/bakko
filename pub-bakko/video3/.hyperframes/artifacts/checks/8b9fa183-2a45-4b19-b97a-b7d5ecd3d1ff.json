@@ -1,0 +1,719 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 6 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s1.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s1.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-5000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s1.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/piece-500.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\s4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 2,
+    "findings": [
+      {
+        "selector": "#s1-z",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 119.37,
+          "y": 726.14,
+          "width": 343.69,
+          "height": 336.73
+        },
+        "time": 4.082,
+        "rect": {
+          "left": 119.37,
+          "top": 726.14,
+          "right": 463.06,
+          "bottom": 1062.87,
+          "width": 343.69,
+          "height": 336.73
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "0 F",
+        "message": "<div> \"0 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.082,
+        "lastSeen": 4.082,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.082
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 11.219,
+        "selector": "#s2-x",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 129.41,
+          "top": 797.21,
+          "right": 471.24,
+          "bottom": 988.33,
+          "width": 341.83,
+          "height": 191.12
+        },
+        "containerSelector": "#s2-n",
+        "text": "× 365",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 129.41,
+          "y": 797.21,
+          "width": 341.83,
+          "height": 191.12
+        },
+        "firstSeen": 11.219,
+        "lastSeen": 11.219,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.219
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 11.219,
+        "selector": "#s2-n",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 128.88,
+          "top": 878.82,
+          "right": 694.34,
+          "bottom": 1062.09,
+          "width": 565.46,
+          "height": 183.27
+        },
+        "containerSelector": "#s2-nl",
+        "text": "912 500 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 128.88,
+          "y": 878.82,
+          "width": 565.46,
+          "height": 183.27
+        },
+        "firstSeen": 11.219,
+        "lastSeen": 11.219,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.219
+        ]
+      }
+    ],
+    "duration": 24.49,
+    "samples": [
+      1.361,
+      4.082,
+      6.803,
+      9.524,
+      12.245,
+      14.966,
+      17.687,
+      20.408,
+      23.129,
+      24.457
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2:1; WCAG AA requires 3:1.",
+        "text": "exemple : 2 500 F par jour",
+        "fg": "rgb(100,116,139)",
+        "bg": "rgb(209,156,137)",
+        "ratio": 2,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(76,88,106)",
+        "large": true,
+        "selector": "#s1-ex",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 130,
+          "y": 568,
+          "width": 378.90625,
+          "height": 43
+        },
+        "time": 1.361,
+        "times": [
+          1.361
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.361,
+      6.803,
+      12.245,
+      17.687,
+      23.129
+    ],
+    "checked": 23,
+    "passed": 22
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.37 s (4.62–8.00 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.623,
+        "seconds": 3.374,
+        "floorSeconds": 3,
+        "until": 7.997
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"partis en un an.\" (4 words) is on screen 0.90 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "partis en un an.",
+        "selector": "#s2-nl",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 130,
+          "y": 1177.2,
+          "width": 353.61,
+          "height": 66
+        },
+        "time": 10.473,
+        "words": 4,
+        "seconds": 0.897,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 10.121,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.246,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.371,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.496,
+            "opacity": 0.64,
+            "heightPx": 66
+          },
+          {
+            "time": 10.621,
+            "opacity": 0.99,
+            "heightPx": 66
+          },
+          {
+            "time": 10.746,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 10.871,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 10.996,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 11.12,
+            "opacity": 1,
+            "heightPx": 67
+          },
+          {
+            "time": 11.245,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 11.37,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.495,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.62,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tu paies comme d'habitude,\" (4 words) is on screen 1.17 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Tu paies comme d'habitude,",
+        "selector": "#s4-c1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 129.54,
+          "y": 485,
+          "width": 586.18,
+          "height": 187.11
+        },
+        "time": 14.767,
+        "words": 4,
+        "seconds": 1.171,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 14.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.744,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.869,
+            "opacity": 0.99,
+            "heightPx": 187
+          },
+          {
+            "time": 14.994,
+            "opacity": 1,
+            "heightPx": 187
+          },
+          {
+            "time": 15.119,
+            "opacity": 1,
+            "heightPx": 187
+          },
+          {
+            "time": 15.244,
+            "opacity": 1,
+            "heightPx": 187
+          },
+          {
+            "time": 15.494,
+            "opacity": 1,
+            "heightPx": 187
+          },
+          {
+            "time": 15.619,
+            "opacity": 1,
+            "heightPx": 187
+          },
+          {
+            "time": 15.744,
+            "opacity": 1,
+            "heightPx": 187
+          },
+          {
+            "time": 15.869,
+            "opacity": 0.97,
+            "heightPx": 187
+          },
+          {
+            "time": 15.993,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.118,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.243,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"même en espèces…\" (3 words) is on screen 0.97 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "même en espèces…",
+        "selector": "#s4-c2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 123.48,
+          "y": 483,
+          "width": 550.21,
+          "height": 218
+        },
+        "time": 15.939,
+        "words": 3,
+        "seconds": 0.968,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 15.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.744,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.869,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.993,
+            "opacity": 0.81,
+            "heightPx": 218
+          },
+          {
+            "time": 16.118,
+            "opacity": 1,
+            "heightPx": 218
+          },
+          {
+            "time": 16.243,
+            "opacity": 1,
+            "heightPx": 218
+          },
+          {
+            "time": 16.368,
+            "opacity": 1,
+            "heightPx": 218
+          },
+          {
+            "time": 16.493,
+            "opacity": 1,
+            "heightPx": 218
+          },
+          {
+            "time": 16.618,
+            "opacity": 1,
+            "heightPx": 218
+          },
+          {
+            "time": 16.743,
+            "opacity": 1,
+            "heightPx": 218
+          },
+          {
+            "time": 16.868,
+            "opacity": 0.54,
+            "heightPx": 218
+          },
+          {
+            "time": 16.993,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.118,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.243,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"et une partie te revient.\" (5 words) is on screen 1.30 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "et une partie te revient.",
+        "selector": "#s4-c3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 129.24,
+          "y": 483,
+          "width": 518.98,
+          "height": 209.30999999999995
+        },
+        "time": 16.907,
+        "words": 5,
+        "seconds": 1.297,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 16.618,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.743,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.868,
+            "opacity": 0.38,
+            "heightPx": 209
+          },
+          {
+            "time": 16.993,
+            "opacity": 0.98,
+            "heightPx": 209
+          },
+          {
+            "time": 17.118,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 17.243,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 17.368,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 17.743,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 17.868,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 17.993,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 18.118,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 18.243,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.367,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.492,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 196
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

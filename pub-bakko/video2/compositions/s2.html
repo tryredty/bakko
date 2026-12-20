@@ -1,0 +1,51 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .hl { background:#00D26A; padding:0 .12em; border-radius:.12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:34px 34px 46px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:34px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:24px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:18px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:28px; line-height:1.55; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:34px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+<div id="s2-stage" class="stage">
+
+  <div id="s2-logo" class="abs" style="left:130px;top:296px;display:flex;align-items:center;gap:24px">
+    <img src="assets/img/logo.svg" alt="Logo Bakko" style="width:132px;height:132px">
+    <span style="font-size:136px;font-weight:900;letter-spacing:-.05em;line-height:1">bakko</span></div>
+  <div id="s2-c1" class="t" style="top:480px;font-size:120px">Tu ne déposes</div>
+  <div id="s2-c2" class="t" style="top:470px;font-size:104px"><span class="hl">jamais</span> un seul<br>franc.</div>
+  <div id="s2-card" class="card" style="left:130px;top:690px;width:650px;height:520px;border:3px solid #E2E8F0">
+    <div style="position:absolute;left:52px;top:44px;font-size:44px;font-weight:700;color:#64748B">Dépôt à faire</div>
+    <div style="position:absolute;left:46px;top:116px;font-size:300px;font-weight:900;letter-spacing:-.06em;line-height:1">0 F</div>
+  </div>
+  <div id="s2-stamp" class="abs" data-layout-allow-overlap style="left:214px;top:1062px;padding:6px 30px 10px;border:12px solid #00A855;border-radius:24px;
+       color:#00A855;font-size:112px;font-weight:900;letter-spacing:.01em;line-height:1;background:rgba(255,255,255,.55)">JAMAIS</div>
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s2-logo", "#s2-c1", "#s2-c2", "#s2-card", "#s2-stamp"], { opacity: 0 });
+  tl.fromTo("#s2-logo", { opacity: 0, scale: 0.55 }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(2.4)" }, 0.360);
+  tl.fromTo("#s2-c1", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 1.200);
+  tl.to("#s2-c1", { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power2.in" }, 1.850);
+  tl.fromTo("#s2-c2", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 1.920);
+  tl.fromTo("#s2-card", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.100);
+  tl.fromTo("#s2-stamp", { opacity: 0, scale: 2.4, rotation: -11 }, { opacity: 1, scale: 1, rotation: -11, duration: 0.12, ease: "power4.in" }, 2.840);
+  tl.to("#s2-stage", { keyframes: [{ x: 14.0, y: 5.6, duration: 0.047, ease: "sine.inOut" }, { x: -11.2, y: 5.6, duration: 0.047, ease: "sine.inOut" }, { x: 7.7, y: 3.1, duration: 0.047, ease: "sine.inOut" }, { x: -4.9, y: 2.4, duration: 0.047, ease: "sine.inOut" }, { x: 2.1, y: 0.8, duration: 0.047, ease: "sine.inOut" }, { x: 0.0, y: 0.0, duration: 0.047, ease: "sine.inOut" }] }, 2.960);
+
+  window.__timelines["s2"] = tl;
+</script>
+</template>

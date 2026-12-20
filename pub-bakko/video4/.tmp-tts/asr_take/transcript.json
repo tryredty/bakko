@@ -1,0 +1,620 @@
+[
+  {
+    "id": "w0",
+    "text": "Même",
+    "start": 0,
+    "end": 0.16
+  },
+  {
+    "id": "w1",
+    "text": "Shawarma,",
+    "start": 0.24,
+    "end": 1.28
+  },
+  {
+    "id": "w2",
+    "text": "deux",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "id": "w3",
+    "text": "téléphones,",
+    "start": 1.52,
+    "end": 2.24
+  },
+  {
+    "id": "w4",
+    "text": "mais",
+    "start": 2.24,
+    "end": 2.48
+  },
+  {
+    "id": "w5",
+    "text": "un",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "id": "w6",
+    "text": "seul",
+    "start": 2.72,
+    "end": 2.96
+  },
+  {
+    "id": "w7",
+    "text": "te",
+    "start": 3.12,
+    "end": 3.36
+  },
+  {
+    "id": "w8",
+    "text": "rembourse.",
+    "start": 3.36,
+    "end": 4.08
+  },
+  {
+    "id": "w9",
+    "text": "A",
+    "start": 4.08,
+    "end": 4.16
+  },
+  {
+    "id": "w10",
+    "text": "gauche,",
+    "start": 4.24,
+    "end": 4.72
+  },
+  {
+    "id": "w11",
+    "text": "2500",
+    "start": 4.72,
+    "end": 5.6
+  },
+  {
+    "id": "w12",
+    "text": "francs,",
+    "start": 5.6,
+    "end": 6.08
+  },
+  {
+    "id": "w13",
+    "text": "je",
+    "start": 6.08,
+    "end": 6.32
+  },
+  {
+    "id": "w14",
+    "text": "paie.",
+    "start": 6.32,
+    "end": 6.8
+  },
+  {
+    "id": "w15",
+    "text": "Et",
+    "start": 6.96,
+    "end": 7.28
+  },
+  {
+    "id": "w16",
+    "text": "rien.",
+    "start": 7.28,
+    "end": 7.92
+  },
+  {
+    "id": "w17",
+    "text": "Même",
+    "start": 7.92,
+    "end": 8.08
+  },
+  {
+    "id": "w18",
+    "text": "pas",
+    "start": 8.16,
+    "end": 8.4
+  },
+  {
+    "id": "w19",
+    "text": "merci.",
+    "start": 8.4,
+    "end": 9.12
+  },
+  {
+    "id": "w20",
+    "text": "A",
+    "start": 9.12,
+    "end": 9.28
+  },
+  {
+    "id": "w21",
+    "text": "droite,",
+    "start": 9.36,
+    "end": 9.76
+  },
+  {
+    "id": "w22",
+    "text": "je",
+    "start": 9.76,
+    "end": 10
+  },
+  {
+    "id": "w23",
+    "text": "paie",
+    "start": 10,
+    "end": 10.32
+  },
+  {
+    "id": "w24",
+    "text": "pareil,",
+    "start": 10.32,
+    "end": 10.88
+  },
+  {
+    "id": "w25",
+    "text": "je",
+    "start": 10.88,
+    "end": 11.04
+  },
+  {
+    "id": "w26",
+    "text": "scanne,",
+    "start": 11.04,
+    "end": 11.68
+  },
+  {
+    "id": "w27",
+    "text": "et",
+    "start": 11.68,
+    "end": 11.84
+  },
+  {
+    "id": "w28",
+    "text": "hop,",
+    "start": 12,
+    "end": 12.48
+  },
+  {
+    "id": "w29",
+    "text": "150",
+    "start": 12.48,
+    "end": 13.04
+  },
+  {
+    "id": "w30",
+    "text": "francs",
+    "start": 13.12,
+    "end": 13.36
+  },
+  {
+    "id": "w31",
+    "text": "qui",
+    "start": 13.36,
+    "end": 13.52
+  },
+  {
+    "id": "w32",
+    "text": "reviennent",
+    "start": 13.52,
+    "end": 13.92
+  },
+  {
+    "id": "w33",
+    "text": "direct.",
+    "start": 13.92,
+    "end": 14.48
+  },
+  {
+    "id": "w34",
+    "text": "Le",
+    "start": 14.48,
+    "end": 14.64
+  },
+  {
+    "id": "w35",
+    "text": "barbier,",
+    "start": 14.64,
+    "end": 15.2
+  },
+  {
+    "id": "w36",
+    "text": "plus",
+    "start": 15.36,
+    "end": 15.44
+  },
+  {
+    "id": "w37",
+    "text": "200.",
+    "start": 15.52,
+    "end": 15.92
+  },
+  {
+    "id": "w38",
+    "text": "Le",
+    "start": 16,
+    "end": 16.16
+  },
+  {
+    "id": "w39",
+    "text": "jus,",
+    "start": 16.16,
+    "end": 16.72
+  },
+  {
+    "id": "w40",
+    "text": "plus",
+    "start": 16.72,
+    "end": 16.8
+  },
+  {
+    "id": "w41",
+    "text": "60.",
+    "start": 16.96,
+    "end": 17.36
+  },
+  {
+    "id": "w42",
+    "text": "Et",
+    "start": 17.52,
+    "end": 17.68
+  },
+  {
+    "id": "w43",
+    "text": "à",
+    "start": 17.68,
+    "end": 17.76
+  },
+  {
+    "id": "w44",
+    "text": "gauche,",
+    "start": 17.76,
+    "end": 18.4
+  },
+  {
+    "id": "w45",
+    "text": "toujours",
+    "start": 18.4,
+    "end": 18.88
+  },
+  {
+    "id": "w46",
+    "text": "zero.",
+    "start": 18.88,
+    "end": 19.28
+  },
+  {
+    "id": "w47",
+    "text": "La",
+    "start": 19.52,
+    "end": 19.68
+  },
+  {
+    "id": "w48",
+    "text": "tristesse.",
+    "start": 19.76,
+    "end": 20.64
+  },
+  {
+    "id": "w49",
+    "text": "Fin",
+    "start": 20.88,
+    "end": 21.12
+  },
+  {
+    "id": "w50",
+    "text": "de",
+    "start": 21.28,
+    "end": 21.44
+  },
+  {
+    "id": "w51",
+    "text": "journée,",
+    "start": 21.44,
+    "end": 22.08
+  },
+  {
+    "id": "w52",
+    "text": "zéro",
+    "start": 22.08,
+    "end": 22.56
+  },
+  {
+    "id": "w53",
+    "text": "contre",
+    "start": 22.8,
+    "end": 23.28
+  },
+  {
+    "id": "w54",
+    "text": "410",
+    "start": 23.28,
+    "end": 24.08
+  },
+  {
+    "id": "w55",
+    "text": "francs.",
+    "start": 24.08,
+    "end": 24.56
+  },
+  {
+    "id": "w56",
+    "text": "De",
+    "start": 24.56,
+    "end": 24.8
+  },
+  {
+    "id": "w57",
+    "text": "quoi",
+    "start": 24.8,
+    "end": 25.04
+  },
+  {
+    "id": "w58",
+    "text": "payer",
+    "start": 25.04,
+    "end": 25.2
+  },
+  {
+    "id": "w59",
+    "text": "mon",
+    "start": 25.2,
+    "end": 25.36
+  },
+  {
+    "id": "w60",
+    "text": "forfait",
+    "start": 25.36,
+    "end": 25.92
+  },
+  {
+    "id": "w61",
+    "text": "internet?",
+    "start": 25.92,
+    "end": 26.64
+  },
+  {
+    "id": "w62",
+    "text": "Et",
+    "start": 26.64,
+    "end": 26.88
+  },
+  {
+    "id": "w63",
+    "text": "merci",
+    "start": 26.88,
+    "end": 27.28
+  },
+  {
+    "id": "w64",
+    "text": "à",
+    "start": 27.28,
+    "end": 27.44
+  },
+  {
+    "id": "w65",
+    "text": "vous.",
+    "start": 27.44,
+    "end": 27.68
+  },
+  {
+    "id": "w66",
+    "text": "Les",
+    "start": 27.84,
+    "end": 28
+  },
+  {
+    "id": "w67",
+    "text": "100",
+    "start": 28,
+    "end": 28.24
+  },
+  {
+    "id": "w68",
+    "text": "places",
+    "start": 28.48,
+    "end": 28.64
+  },
+  {
+    "id": "w69",
+    "text": "fondateurs",
+    "start": 28.8,
+    "end": 29.2
+  },
+  {
+    "id": "w70",
+    "text": "sont",
+    "start": 29.2,
+    "end": 29.36
+  },
+  {
+    "id": "w71",
+    "text": "partis",
+    "start": 29.36,
+    "end": 29.6
+  },
+  {
+    "id": "w72",
+    "text": "en",
+    "start": 29.6,
+    "end": 29.76
+  },
+  {
+    "id": "w73",
+    "text": "moins",
+    "start": 29.76,
+    "end": 30
+  },
+  {
+    "id": "w74",
+    "text": "de",
+    "start": 30,
+    "end": 30.16
+  },
+  {
+    "id": "w75",
+    "text": "3",
+    "start": 30.16,
+    "end": 30.4
+  },
+  {
+    "id": "w76",
+    "text": "jours.",
+    "start": 30.4,
+    "end": 30.88
+  },
+  {
+    "id": "w77",
+    "text": "Les",
+    "start": 30.88,
+    "end": 30.96
+  },
+  {
+    "id": "w78",
+    "text": "inscriptions",
+    "start": 31.12,
+    "end": 31.6
+  },
+  {
+    "id": "w79",
+    "text": "continue",
+    "start": 31.6,
+    "end": 31.84
+  },
+  {
+    "id": "w80",
+    "text": "sur",
+    "start": 31.92,
+    "end": 32.08
+  },
+  {
+    "id": "w81",
+    "text": "Baco.win",
+    "start": 32.08,
+    "end": 33.2
+  },
+  {
+    "id": "w82",
+    "text": "et",
+    "start": 33.28,
+    "end": 33.36
+  },
+  {
+    "id": "w83",
+    "text": "il",
+    "start": 33.36,
+    "end": 33.44
+  },
+  {
+    "id": "w84",
+    "text": "y",
+    "start": 33.44,
+    "end": 33.52
+  },
+  {
+    "id": "w85",
+    "text": "aura",
+    "start": 33.52,
+    "end": 33.68
+  },
+  {
+    "id": "w86",
+    "text": "des",
+    "start": 33.76,
+    "end": 33.92
+  },
+  {
+    "id": "w87",
+    "text": "lots",
+    "start": 33.92,
+    "end": 34.24
+  },
+  {
+    "id": "w88",
+    "text": "à",
+    "start": 34.24,
+    "end": 34.32
+  },
+  {
+    "id": "w89",
+    "text": "gagner",
+    "start": 34.32,
+    "end": 34.64
+  },
+  {
+    "id": "w90",
+    "text": "pour",
+    "start": 34.64,
+    "end": 34.72
+  },
+  {
+    "id": "w91",
+    "text": "les",
+    "start": 34.72,
+    "end": 34.88
+  },
+  {
+    "id": "w92",
+    "text": "inscrits.",
+    "start": 34.88,
+    "end": 35.52
+  },
+  {
+    "id": "w93",
+    "text": "Alors,",
+    "start": 35.52,
+    "end": 36
+  },
+  {
+    "id": "w94",
+    "text": "team",
+    "start": 36,
+    "end": 36.32
+  },
+  {
+    "id": "w95",
+    "text": "gauche",
+    "start": 36.32,
+    "end": 36.64
+  },
+  {
+    "id": "w96",
+    "text": "ou",
+    "start": 36.72,
+    "end": 36.88
+  },
+  {
+    "id": "w97",
+    "text": "team",
+    "start": 36.88,
+    "end": 37.2
+  },
+  {
+    "id": "w98",
+    "text": "droite",
+    "start": 37.2,
+    "end": 37.44
+  },
+  {
+    "id": "w99",
+    "text": "?",
+    "start": 37.44,
+    "end": 37.52
+  },
+  {
+    "id": "w100",
+    "text": "Dis-le",
+    "start": 37.68,
+    "end": 38
+  },
+  {
+    "id": "w101",
+    "text": "en",
+    "start": 38.16,
+    "end": 38.24
+  },
+  {
+    "id": "w102",
+    "text": "commentaire.",
+    "start": 38.24,
+    "end": 38.64
+  }
+]

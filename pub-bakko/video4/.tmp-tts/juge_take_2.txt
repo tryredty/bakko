@@ -1,0 +1,46 @@
+{
+ "transcription": "Même shawarma, deux téléphones, mais un seul te rembourse ! À gauche : deux mille cinq cents francs, je paie… et rien. À droite : je paie pareil, je scanne et hop ! Cent cinquante francs qui reviennent ! Et c'est mon premier achat : mes cinq cents francs de bienvenue se débloquent ! Le barbier ? Plus deux cents. Le jus ? Plus soixante ! Fin de journée : zéro contre neuf cent dix francs. De quoi payer mon forfait internet ! L'appli arrive bientôt ! Inscris-toi sur bakko point win, les cinq cents premiers ont cinq cents francs offerts ! Alors, team gauche ou team droite ? Dis-le en commentaire !",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "l01",
+   "avis": "Accroche efficace, l'emphase sur « un seul » est bien marquée et le ton est complice."
+  },
+  {
+   "ligne": "l02",
+   "avis": "Parfait contraste : le soupir et le « et rien » désabusé fonctionnent très bien."
+  },
+  {
+   "ligne": "l03",
+   "avis": "Belle montée en tension, le « et hop ! » apporte l'explosion de joie attendue."
+  },
+  {
+   "ligne": "l04",
+   "avis": "Très bon sourire dans la voix, enthousiasme communicatif et naturel."
+  },
+  {
+   "ligne": "l05",
+   "avis": "Rythme rapide et percutant, les montants s'enchaînent avec dynamisme."
+  },
+  {
+   "ligne": "l06",
+   "avis": "La rupture de tempo avant « neuf cent dix francs » est bien gérée, conclusion légère et satisfaite."
+  },
+  {
+   "ligne": "l07",
+   "avis": "Urgence bien dosée, « bakko point win » et les montants sont parfaitement intelligibles."
+  },
+  {
+   "ligne": "l08",
+   "avis": "Appel à l'action souriant, joueur et engageant pour clore la vidéo."
+  }
+ ],
+ "notes": {
+  "energie": 9,
+  "emotion": 9,
+  "clarte": 9.5,
+  "naturel": 9.5,
+  "envie_de_s_inscrire": 9
+ },
+ "verdict": "Excellente prise, prête à être diffusée. Le débit est dynamique et adapté aux codes de TikTok, sans temps mort. Le jeu d'acteur respecte parfaitement les contrastes demandés sans sonner publicitaire ou forcé. La diction de « bakko point win » et de tous les chiffres est impeccable en français standard naturel."
+}

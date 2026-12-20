@@ -1,0 +1,515 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video2\\compositions\\s4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 3 matching img entries with the same source/start/duration (src=\"assets/img/billets/piece-500.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video2\\compositions\\s4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 10
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 26.467,
+        "selector": "#s7-c0",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 130,
+          "top": 269,
+          "right": 704.39,
+          "bottom": 496,
+          "width": 574.39,
+          "height": 227
+        },
+        "containerSelector": "#s7-c1",
+        "text": "Alors…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s7.html",
+        "bbox": {
+          "x": 130,
+          "y": 269,
+          "width": 574.39,
+          "height": 227
+        },
+        "firstSeen": 26.467,
+        "lastSeen": 26.467,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.467
+        ]
+      }
+    ],
+    "duration": 37.6,
+    "samples": [
+      2.089,
+      6.267,
+      10.444,
+      14.622,
+      18.8,
+      22.978,
+      27.156,
+      31.333,
+      35.511,
+      37.567
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.089,
+      10.444,
+      18.8,
+      27.156,
+      35.511
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tu ne déposes\" (3 words) is on screen 0.70 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Tu ne déposes",
+        "selector": "#s2-c1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 125.49,
+          "y": 459,
+          "width": 714.13,
+          "height": 151
+        },
+        "time": 5.707,
+        "words": 3,
+        "seconds": 0.695,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 5.371,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.496,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.621,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.746,
+            "opacity": 0.87,
+            "heightPx": 151
+          },
+          {
+            "time": 5.871,
+            "opacity": 1,
+            "heightPx": 151
+          },
+          {
+            "time": 5.996,
+            "opacity": 1,
+            "heightPx": 151
+          },
+          {
+            "time": 6.121,
+            "opacity": 1,
+            "heightPx": 151
+          },
+          {
+            "time": 6.246,
+            "opacity": 1,
+            "heightPx": 151
+          },
+          {
+            "time": 6.371,
+            "opacity": 0.86,
+            "heightPx": 151
+          },
+          {
+            "time": 6.496,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.621,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.746,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"même en espèces.\" (3 words) is on screen 0.90 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "même en espèces.",
+        "selector": "#s3-c3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 127.55,
+          "y": 283,
+          "width": 470.59,
+          "height": 209.31
+        },
+        "time": 9.205,
+        "words": 3,
+        "seconds": 0.897,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 8.869,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.994,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.119,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.244,
+            "opacity": 0.93,
+            "heightPx": 209
+          },
+          {
+            "time": 9.369,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 9.494,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 9.619,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 9.744,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 9.868,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 9.993,
+            "opacity": 1,
+            "heightPx": 209
+          },
+          {
+            "time": 10.118,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.243,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.368,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"T'es de quel quartier ?\" (4 words) is on screen 1.13 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "T'es de quel quartier ?",
+        "selector": "#s5-q",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 130,
+          "y": 1028.16,
+          "width": 357.7,
+          "height": 157.24
+        },
+        "time": 17.27,
+        "words": 4,
+        "seconds": 1.132,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 16.989,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.114,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.239,
+            "opacity": 0.44,
+            "heightPx": 157
+          },
+          {
+            "time": 17.363,
+            "opacity": 0.95,
+            "heightPx": 157
+          },
+          {
+            "time": 17.488,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 17.613,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 17.738,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 17.988,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 18.113,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 18.238,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 18.363,
+            "opacity": 1,
+            "heightPx": 157
+          },
+          {
+            "time": 18.488,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.613,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.738,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Dis-le en commentaire ↓\" (4 words) is on screen 0.90 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Dis-le en commentaire ↓",
+        "selector": "#s5-cm",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 130,
+          "y": 1190.48,
+          "width": 436.23,
+          "height": 50
+        },
+        "time": 17.504,
+        "words": 4,
+        "seconds": 0.898,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 17.239,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.363,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.488,
+            "opacity": 0.18,
+            "heightPx": 50
+          },
+          {
+            "time": 17.613,
+            "opacity": 0.97,
+            "heightPx": 50
+          },
+          {
+            "time": 17.738,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 17.863,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 17.988,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 18.113,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 18.238,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 18.363,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 18.488,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.613,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.738,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 301
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

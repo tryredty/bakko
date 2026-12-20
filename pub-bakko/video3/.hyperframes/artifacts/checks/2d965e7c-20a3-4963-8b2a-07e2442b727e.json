@@ -1,0 +1,438 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/piece-500.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#p5-d",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p5.html",
+        "bbox": {
+          "x": 119.09,
+          "y": 299.81,
+          "width": 516.52,
+          "height": 197.34
+        },
+        "time": 25.48,
+        "rect": {
+          "left": 119.09,
+          "top": 299.81,
+          "right": 635.61,
+          "bottom": 497.15,
+          "width": 516.52,
+          "height": 197.34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Dépôt ?",
+        "message": "<div> \"Dépôt ?\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.48,
+        "lastSeen": 25.48,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.48
+        ]
+      }
+    ],
+    "duration": 35.28,
+    "samples": [
+      1.96,
+      5.88,
+      9.8,
+      13.72,
+      17.64,
+      21.56,
+      25.48,
+      29.4,
+      33.32,
+      35.247
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.96,
+      9.8,
+      17.64,
+      25.48,
+      33.32
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Dis-le en commentaire ↓\" (4 words) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Dis-le en commentaire ↓",
+        "selector": "#p6-cm > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p6.html",
+        "bbox": {
+          "x": 174,
+          "y": 836,
+          "width": 501.6600000000001,
+          "height": 58
+        },
+        "time": 34.789,
+        "words": 4,
+        "seconds": 0.495,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 34.532,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 34.657,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 34.781,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.906,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 35.031,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 35.155,
+            "opacity": 1,
+            "heightPx": 58
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Akpé !\" (1 word) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Akpé !",
+        "selector": "#p6-ak",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p6.html",
+        "bbox": {
+          "x": 154.51,
+          "y": 270.83,
+          "width": 566.32,
+          "height": 286.29
+        },
+        "time": 34.789,
+        "words": 1,
+        "seconds": 0.495,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 34.532,
+            "opacity": 1,
+            "heightPx": 273
+          },
+          {
+            "time": 34.657,
+            "opacity": 1,
+            "heightPx": 273
+          },
+          {
+            "time": 34.781,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.906,
+            "opacity": 1,
+            "heightPx": 286
+          },
+          {
+            "time": 35.031,
+            "opacity": 1,
+            "heightPx": 289
+          },
+          {
+            "time": 35.155,
+            "opacity": 1,
+            "heightPx": 290
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"« merci », en éwé\" (3 words) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "« merci », en éwé",
+        "selector": "#p6-ak-s",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p6.html",
+        "bbox": {
+          "x": 130,
+          "y": 560,
+          "width": 296.11,
+          "height": 50
+        },
+        "time": 34.789,
+        "words": 3,
+        "seconds": 0.495,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 34.532,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 34.657,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 34.781,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.906,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 35.031,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 35.155,
+            "opacity": 1,
+            "heightPx": 50
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"bakko.win\" (2 words) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "bakko.win",
+        "selector": "#p6-url",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p6.html",
+        "bbox": {
+          "x": 164,
+          "y": 639,
+          "width": 451.4100000000001,
+          "height": 126
+        },
+        "time": 34.789,
+        "words": 2,
+        "seconds": 0.495,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 34.532,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 34.657,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 34.781,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.906,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 35.031,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 35.155,
+            "opacity": 1,
+            "heightPx": 126
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 283
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

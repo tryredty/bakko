@@ -1,0 +1,315 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/piece-500.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#p5-d",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p5.html",
+        "bbox": {
+          "x": 119.09,
+          "y": 299.81,
+          "width": 516.52,
+          "height": 197.34
+        },
+        "time": 25.48,
+        "rect": {
+          "left": 119.09,
+          "top": 299.81,
+          "right": 635.61,
+          "bottom": 497.15,
+          "width": 516.52,
+          "height": 197.34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Dépôt ?",
+        "message": "<div> \"Dépôt ?\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.48,
+        "lastSeen": 25.48,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.48
+        ]
+      }
+    ],
+    "duration": 35.28,
+    "samples": [
+      1.96,
+      5.88,
+      9.8,
+      13.72,
+      17.64,
+      21.56,
+      25.48,
+      29.4,
+      33.32,
+      35.247
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.96,
+      9.8,
+      17.64,
+      25.48,
+      33.32
+    ],
+    "checked": 22,
+    "passed": 22
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"500 places seulement\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "500 places seulement",
+        "selector": "#p6-pl",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p6.html",
+        "bbox": {
+          "x": 163.72,
+          "y": 429.22,
+          "width": 416.55999999999995,
+          "height": 51.56
+        },
+        "time": 29.701,
+        "words": 3,
+        "seconds": 0.803,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 29.421,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.545,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.67,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.795,
+            "opacity": 1,
+            "heightPx": 52
+          },
+          {
+            "time": 29.919,
+            "opacity": 1,
+            "heightPx": 52
+          },
+          {
+            "time": 30.044,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 30.169,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 30.293,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 30.418,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 30.543,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.667,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.792,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 283
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

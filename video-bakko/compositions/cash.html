@@ -1,0 +1,59 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; }
+  #cash-ground { position:absolute; inset:0; background:#00D26A; }
+  #cash-rings { position:absolute; left:540px; top:900px; width:0; height:0; }
+  .ring { position:absolute; left:-500px; top:-500px; width:1000px; height:1000px; border-radius:50%;
+          border:3px solid rgba(255,255,255,.22); }
+  #cash-step { position:absolute; left:120px; top:300px; display:inline-block; background:#063D27; color:#FACC15;
+               font-weight:900; font-size:32px; letter-spacing:.06em; padding:8px 22px; border-radius:999px; }
+  #cash-title { position:absolute; left:120px; top:380px; width:760px; color:#063D27; font-weight:900; font-style:italic;
+                font-size:96px; line-height:1.02; letter-spacing:-.02em; }
+  #cash-title span { display:inline-block; }
+  #cash-card { position:absolute; left:120px; top:610px; width:660px; background:#fff; border-radius:44px;
+               padding:38px 44px; box-shadow:0 30px 80px rgba(6,61,39,.35); }
+  .cc-head { display:flex; align-items:center; gap:22px; }
+  .cc-head img { width:84px; height:84px; }
+  .cc-name { font-size:34px; font-weight:800; color:#0F172A; }
+  .cc-time { font-size:28px; color:#64748B; font-weight:500; }
+  .cc-label { margin-top:30px; font-size:34px; color:#334155; font-weight:600; }
+  .cc-amount { font-size:150px; font-weight:900; color:#00A04F; line-height:1; letter-spacing:-.03em; margin-top:6px; }
+  .cc-note { font-size:28px; color:#64748B; font-weight:500; margin-top:10px; }
+  #cash-chips { position:absolute; left:120px; top:1070px; width:660px; display:flex; flex-wrap:wrap; gap:18px; }
+  .chip { background:#063D27; color:#fff; font-size:34px; font-weight:800; padding:16px 30px; border-radius:999px; }
+  .chip b { color:#FACC15; }
+</style>
+<div id="root" data-composition-id="cash" data-width="1080" data-height="1920">
+  <div id="cash-ground"></div>
+  <div id="cash-rings" data-layout-ignore><div id="cash-r1" class="ring"></div><div id="cash-r2" class="ring"></div></div>
+  <div id="cash-step">ÉTAPE 3</div>
+  <div id="cash-title"><span class="w">Ton</span> <span class="w">cashback</span> <span class="w">tombe.</span></div>
+  <div id="cash-card">
+    <div class="cc-head"><img src="assets/logo.svg" alt=""><div><div class="cc-name">BAKKO</div><div class="cc-time">à l'instant</div></div></div>
+    <div class="cc-label">Cashback reçu</div>
+    <div class="cc-amount">+<span id="cash-num">0</span> F</div>
+    <div class="cc-note">Ex. : 5 000 F d'achats</div>
+  </div>
+  <div id="cash-chips">
+    <span id="cash-c1" class="chip"><b>→</b> Forfait internet</span>
+    <span id="cash-c2" class="chip"><b>→</b> Mixx by Yas</span>
+    <span id="cash-c3" class="chip"><b>→</b> Flooz</span>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  // inondation de couleur depuis le bas
+  tl.fromTo("#cash-ground", { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.35, ease: "power2.inOut" }, 0);
+  tl.fromTo("#cash-step", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 0.25);
+  tl.fromTo("#cash-title .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.09, ease: "power2.out" }, 0.3);
+  tl.fromTo("#cash-card", { y: 260, opacity: 0, scale: 0.92 }, { y: 0, opacity: 1, scale: 1, duration: 0.6, ease: "expo.out" }, 0.6);
+  const n = { v: 0 };
+  tl.fromTo(n, { v: 0 }, { v: 200, duration: 0.9, ease: "power3.out",
+      onUpdate: () => { document.querySelector("#cash-num").textContent = Math.round(n.v); } }, 0.95);
+  tl.fromTo("#cash-card .cc-amount", { scale: 1 }, { scale: 1.08, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, 1.85);
+  tl.fromTo("#cash-r1", { scale: 0.2, opacity: 0.9 }, { scale: 1.6, opacity: 0, duration: 1.1, ease: "power2.out" }, 1.85);
+  tl.fromTo("#cash-r2", { scale: 0.2, opacity: 0.9 }, { scale: 1.6, opacity: 0, duration: 1.1, ease: "power2.out" }, 2.05);
+  tl.fromTo(["#cash-c1", "#cash-c2", "#cash-c3"], { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.12, ease: "back.out(1.5)" }, 2.4);
+  window.__timelines["cash"] = tl;
+</script>
+</template>

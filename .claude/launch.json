@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bakko-app",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "bakko-app", "run", "dev"],
+      "port": 5180
+    },
+    {
+      "name": "site-bakko-apercu",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/Users/DG/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/side-session-notes/local_c3154c3b-fede-4a84-8be4-e780722cbbfb/site-inscriptions/serveur-apercu.cjs", "5191"],
+      "port": 5191
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .abs { position:absolute; }
+  .full { position:absolute; left:0; top:0; width:1920px; height:1080px; }
+  .kicker { position:absolute; left:140px; font-size:44px; font-weight:600; color:#64748B; letter-spacing:-.01em; white-space:nowrap; }
+  .big { position:absolute; left:140px; font-size:168px; font-weight:900; letter-spacing:-.045em; line-height:.95; white-space:nowrap; }
+  .mid { position:absolute; left:140px; font-size:56px; font-weight:700; letter-spacing:-.02em; white-space:nowrap; }
+  .bill { position:absolute; width:420px; height:210px; filter: drop-shadow(0 22px 30px rgba(15,23,42,.28)); }
+  .tile { position:absolute; background:#fff; border-radius:64px; display:flex; align-items:center; justify-content:center;
+           box-shadow:0 24px 50px rgba(15,23,42,.22); }
+  .receipt { position:absolute; width:470px; background:linear-gradient(180deg,#FFFFFF 0%,#F6F6F2 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:44px 40px 70px; filter: drop-shadow(0 24px 34px rgba(15,23,42,.22)); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:40px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:28px; color:#6B7280; margin-top:6px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:26px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:30px; line-height:1.5; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:40px; font-weight:800; }
+</style>
+<div id="root" data-composition-id="s8" data-width="1920" data-height="1080">
+
+  <div id="s8-flood" class="full" style="background:#00D26A"></div>
+  <div id="s8-logo" class="tile" style="left:830px;top:250px;width:260px;height:260px"><img src="assets/img/logo.svg" style="width:220px;height:220px" alt="Bakko"></div>
+  <div id="s8-word" class="abs" style="left:880px;top:210px;font-size:280px;font-weight:900;letter-spacing:-.05em;color:#0F172A;line-height:1">bakko</div>
+  <div id="s8-tag" class="abs" style="left:0;top:590px;width:1920px;text-align:center;font-size:96px;font-weight:900;letter-spacing:-.035em;color:#0F172A">Ton argent revient.</div>
+  <div id="s8-cta" class="abs" style="left:585px;top:770px;width:750px;height:116px;border-radius:30px;background:#0F172A;color:#fff;
+       display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900;box-shadow:0 20px 40px rgba(15,23,42,.25)">Rejoins la liste d'attente</div>
+  <div id="s8-url" class="abs" style="left:0;top:915px;width:1920px;text-align:center;font-size:52px;font-weight:900;letter-spacing:-.02em;color:#0F172A">bakko.win</div>
+
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s8-tag", "#s8-cta", "#s8-url"], { opacity: 0 });
+  tl.fromTo("#s8-flood", { clipPath: "circle(0% at 1440px 540px)" }, { clipPath: "circle(140% at 1440px 540px)", duration: 0.6, ease: "power2.inOut" }, 0);
+  tl.fromTo("#s8-logo", { scale: 0, rotation: -20 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 0.450);
+  tl.to("#s8-logo", { x: -380, duration: 0.45, ease: "power3.inOut" }, 0.800);
+  tl.fromTo("#s8-word", { clipPath: "inset(0% 100% 0% 0%)", x: -200 }, { clipPath: "inset(0% 0% 0% 0%)", x: -140, duration: 0.5, ease: "power3.out" }, 0.900);
+  tl.fromTo("#s8-tag", { opacity: 0, y: 30, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 1.300);
+  tl.fromTo("#s8-cta", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 2.330);
+  tl.fromTo("#s8-url", { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 2.630);
+
+  window.__timelines["s8"] = tl;
+</script>
+</template>

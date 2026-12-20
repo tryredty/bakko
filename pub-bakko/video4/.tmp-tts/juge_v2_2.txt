@@ -1,0 +1,50 @@
+{
+ "transcription": "Même shawarma, deux téléphones, mais un seul te rembourse ! À gauche : deux mille cinq cents francs, je paie, et rien. Même pas merci. À droite : je paie pareil, je scanne, et hop ! Cent cinquante francs qui reviennent direct ! Le barbier ? Plus deux cents ! Le jus ? Plus soixante ! Et à gauche ? Toujours zéro… la tristesse. Fin de journée : zéro contre quatre cent dix francs ! De quoi payer mon forfait internet ! Et merci à vous : les cinq cents places fondateurs sont parties en moins de trois jours ! Les inscriptions continuent sur bakko point win, et il y aura des lots à gagner pour les inscrits ! Alors, team gauche ou team droite ? Dis-le en commentaire !",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "Même shawarma, deux téléphones… mais un seul te rembourse !",
+   "avis": "Excellente accroche, ton vif, intrigue bien posée."
+  },
+  {
+   "ligne": "À gauche : deux mille cinq cents francs, je paie… et rien. Même pas merci.",
+   "avis": "Le contraste est là, le ton est désabusé et plat comme demandé, même si ça pourrait être encore plus caricaturalement blasé."
+  },
+  {
+   "ligne": "À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent direct !",
+   "avis": "Très bon rebond d'énergie, pétillant et souriant, le 'hop !' fonctionne bien."
+  },
+  {
+   "ligne": "Le barbier ? Plus deux cents ! Le jus ? Plus soixante !",
+   "avis": "Rythme punchy, les gains sont mis en valeur avec enthousiasme."
+  },
+  {
+   "ligne": "Et à gauche ? Toujours zéro… la tristesse.",
+   "avis": "Bien contrasté, le soupir sur 'la tristesse' apporte une vraie touche comique."
+  },
+  {
+   "ligne": "Fin de journée : zéro… contre quatre cent dix francs ! De quoi payer mon forfait internet !",
+   "avis": "La comparaison fonctionne très bien, l'argument du forfait internet est percutant et concret."
+  },
+  {
+   "ligne": "Et merci à vous : les cinq cents places fondateurs sont parties en moins de trois jours !",
+   "avis": "Bonne gratitude sincère mêlée à un sentiment d'urgence et d'engouement."
+  },
+  {
+   "ligne": "Les inscriptions continuent sur bakko point win, et il y aura des lots à gagner pour les inscrits !",
+   "avis": "Nom de marque et URL très bien articulés, l'incitation est claire."
+  },
+  {
+   "ligne": "Alors, team gauche ou team droite ? Dis-le en commentaire !",
+   "avis": "Call-to-action dynamique et engageant, parfaitement calibré pour TikTok."
+  }
+ ],
+ "notes": {
+  "energie": 9,
+  "emotion": 8.5,
+  "clarte": 9.5,
+  "naturel": 8.5,
+  "envie_de_s_inscrire": 8.5
+ },
+ "verdict": "Prise impeccable sur le plan textuel : aucun mot avalé ni oublié, 'Bakko' et l'URL sont parfaitement articulés. Le jeu de contraste entre le côté morne à gauche et l'excitation du cashback à droite fonctionne très bien, avec un tempo TikTok vif et engageant."
+}

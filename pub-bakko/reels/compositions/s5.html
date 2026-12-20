@@ -1,0 +1,116 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .abs { position:absolute; }
+  .full { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .kicker { position:absolute; left:140px; font-size:44px; font-weight:600; color:#64748B; letter-spacing:-.01em; white-space:nowrap; }
+  .big { position:absolute; left:140px; font-size:168px; font-weight:900; letter-spacing:-.045em; line-height:.95; white-space:nowrap; }
+  .mid { position:absolute; left:140px; font-size:56px; font-weight:700; letter-spacing:-.02em; white-space:nowrap; }
+  .bill { position:absolute; width:420px; height:210px; filter: drop-shadow(0 22px 30px rgba(15,23,42,.28)); }
+  .tile { position:absolute; background:#fff; border-radius:64px; display:flex; align-items:center; justify-content:center;
+           box-shadow:0 24px 50px rgba(15,23,42,.22); }
+  .receipt { position:absolute; width:470px; background:linear-gradient(180deg,#FFFFFF 0%,#F6F6F2 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:44px 40px 70px; filter: drop-shadow(0 24px 34px rgba(15,23,42,.22)); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:40px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:28px; color:#6B7280; margin-top:6px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:26px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:30px; line-height:1.5; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:40px; font-weight:800; }
+
+  .kicker, .big, .mid { left:150px; }
+  .big { font-size:150px; }
+  .mid { font-size:50px; }
+  .center { left:0; width:1080px; text-align:center; }
+  .receipt { width:360px; padding:30px 30px 52px; }
+  .receipt .hd { font-size:30px; }
+  .receipt .sub { font-size:22px; }
+  .receipt .rule { margin:16px 0; }
+  .receipt .row { font-size:24px; }
+  .receipt .tot { font-size:30px; }
+  .chip { font-size:40px; font-weight:800; letter-spacing:-.02em; padding:12px 26px; border-radius:999px; background:#fff;
+           border:3px solid #E2E8F0; box-shadow:0 10px 24px rgba(15,23,42,.10); white-space:nowrap; }
+  .row2 { display:flex; align-items:center; gap:20px; }
+</style>
+<div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
+
+  <div class="full" style="background:#00D26A"></div>
+  <div id="s5-old" class="full"><div class="big" style="top:330px;font-size:136px">Ton argent</div><div class="big" style="top:462px;font-size:136px">revient.</div></div>
+  <div id="s5-sheet" class="full" style="background:#F8FAFC"></div>
+  <div id="s5-k" class="kicker" style="top:296px;font-size:38px">Ton solde Bakko</div>
+  <div id="s5-n" class="big" style="top:330px;font-size:128px">0&nbsp;F</div>
+  <div id="s5-p0" class="abs" style="left:530px;top:358px;background:#00D26A;color:#0F172A;font-size:32px;font-weight:900;padding:6px 18px;border-radius:999px">+50 F</div><div id="s5-p1" class="abs" style="left:530px;top:358px;background:#00D26A;color:#0F172A;font-size:32px;font-weight:900;padding:6px 18px;border-radius:999px">+70 F</div><div id="s5-p2" class="abs" style="left:530px;top:358px;background:#00D26A;color:#0F172A;font-size:32px;font-weight:900;padding:6px 18px;border-radius:999px">+80 F</div>
+  <div id="s5-track" class="abs" style="left:150px;top:474px;width:730px;height:20px;border-radius:20px;background:#E2E8F0;overflow:hidden">
+    <div id="s5-fill" style="width:100%;height:100%;background:#00D26A;transform-origin:0 50%;transform:scaleX(0)"></div>
+  </div>
+  <div id="s5-m1" class="abs" style="left:350px;top:465px;width:38px;height:38px;border-radius:50%;background:#fff;border:5px solid #CBD5E1"><div id="s5-m1-on" style="position:absolute;inset:-5px;border-radius:50%;background:#00D26A;opacity:0"></div></div><div id="s5-m1-t" class="abs" style="left:239px;width:260px;text-align:center;top:508px;font-size:28px;font-weight:800">200 F</div>
+  <div id="s5-m2" class="abs" style="left:842px;top:465px;width:38px;height:38px;border-radius:50%;background:#fff;border:5px solid #CBD5E1"><div id="s5-m2-on" style="position:absolute;inset:-5px;border-radius:50%;background:#00D26A;opacity:0"></div></div><div id="s5-m2-t" class="abs" style="left:601px;width:279px;text-align:right;top:508px;font-size:28px;font-weight:800">10 000 F</div>
+  <div id="s5-c1" class="abs" style="left:150px;top:540px;width:730px;height:72px;border-radius:22px;background:#fff;
+         border:3px solid #E2E8F0;box-shadow:0 10px 24px rgba(15,23,42,.06);display:flex;align-items:center;gap:10px;padding:0 16px">
+      <div id="s5-c1-on" style="position:absolute;inset:-3px;border-radius:22px;background:#E6FBF0;border:3px solid #00D26A;opacity:0"></div>
+      <div style="position:relative;display:flex;gap:6px"><svg viewBox="0 0 48 48" width="36" height="36"><path d="M6 18c10-9 26-9 36 0M12 25c7-6 17-6 24 0M18 32c4-3 8-3 12 0" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/><circle cx="24" cy="39" r="3.5" fill="#0F172A"/></svg><svg viewBox="0 0 48 48" width="36" height="36"><path d="M14 6l7 9-4 5c2 5 6 9 11 11l5-4 9 7-4 7C24 41 7 24 7 10z" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linejoin="round"/></svg></div>
+      <div style="position:relative;flex:1;font-size:30px;font-weight:800;letter-spacing:-.02em;white-space:nowrap">Forfait internet ou appel</div>
+      <div style="position:relative;width:190px;height:72px">
+        <div id="s5-c1-lock" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:28px;font-weight:700;white-space:nowrap;color:#64748B"><svg viewBox="0 0 48 48" width="28" height="28"><rect x="9" y="21" width="30" height="22" rx="5" fill="none" stroke="#64748B" stroke-width="4.5"/><path d="M16 21v-6a8 8 0 0116 0v6" fill="none" stroke="#64748B" stroke-width="4.5"/></svg><span>dès 200 F</span></div>
+        <div id="s5-c1-ok" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:28px;font-weight:700;white-space:nowrap;color:#0F172A;opacity:0"><svg viewBox="0 0 48 48" width="28" height="28"><circle cx="24" cy="24" r="21" fill="#00D26A"/><path d="M14 24l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Débloqué</span></div>
+      </div>
+    </div>
+  <div id="s5-c2" class="abs" style="left:150px;top:620px;width:730px;height:72px;border-radius:22px;background:#fff;
+         border:3px solid #E2E8F0;box-shadow:0 10px 24px rgba(15,23,42,.06);display:flex;align-items:center;gap:10px;padding:0 16px">
+      <div id="s5-c2-on" style="position:absolute;inset:-3px;border-radius:22px;background:#E6FBF0;border:3px solid #00D26A;opacity:0"></div>
+      <div style="position:relative;display:flex;gap:6px"><svg viewBox="0 0 48 48" width="36" height="36"><rect x="5" y="12" width="38" height="28" rx="6" fill="none" stroke="#0F172A" stroke-width="4.5"/><path d="M31 22h12v10H31a5 5 0 010-10z" fill="none" stroke="#0F172A" stroke-width="4.5"/></svg></div>
+      <div style="position:relative;flex:1;font-size:30px;font-weight:800;letter-spacing:-.02em;white-space:nowrap">Retrait Mixx by Yas ou Flooz</div>
+      <div style="position:relative;width:190px;height:72px">
+        <div id="s5-c2-lock" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:28px;font-weight:700;white-space:nowrap;color:#64748B"><svg viewBox="0 0 48 48" width="28" height="28"><rect x="9" y="21" width="30" height="22" rx="5" fill="none" stroke="#64748B" stroke-width="4.5"/><path d="M16 21v-6a8 8 0 0116 0v6" fill="none" stroke="#64748B" stroke-width="4.5"/></svg><span>dès 10 000 F</span></div>
+        <div id="s5-c2-ok" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:28px;font-weight:700;white-space:nowrap;color:#0F172A;opacity:0"><svg viewBox="0 0 48 48" width="28" height="28"><circle cx="24" cy="24" r="21" fill="#00D26A"/><path d="M14 24l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Débloqué</span></div>
+      </div>
+    </div>
+
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s5-k", "#s5-n", "#s5-track", "#s5-m1", "#s5-m2", "#s5-m1-t", "#s5-m2-t", "#s5-c1", "#s5-c2", "#s5-p0", "#s5-p1", "#s5-p2"], { opacity: 0 });
+  tl.to("#s5-old", { opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 0);
+  tl.fromTo("#s5-sheet", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "power3.inOut" }, 0.05);
+  tl.fromTo("#s5-k", { opacity: 0, y: 20, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.300);
+  tl.fromTo("#s5-n", { opacity: 0, y: 24, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.360);
+  tl.fromTo("#s5-track", { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.450);
+  tl.fromTo("#s5-m1", { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.480);
+  tl.fromTo("#s5-m2", { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.510);
+  tl.fromTo("#s5-m1-t", { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.540);
+  tl.fromTo("#s5-m2-t", { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.570);
+  tl.fromTo("#s5-c1", { opacity: 0, y: 24, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.600);
+  tl.fromTo("#s5-c2", { opacity: 0, y: 24, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.700);
+  const s5v = { v: 0 };
+  const s5n = document.getElementById("s5-n"), s5f = document.getElementById("s5-fill");
+  function s5draw() {
+    const v = s5v.v, r = v <= 200 ? Math.round(v) : Math.round(v / 50) * 50;
+    s5n.textContent = (r >= 1000 ? Math.floor(r / 1000) + " " + String(r % 1000).padStart(3, "0") : String(r)) + " F";
+    s5f.style.transform = "scaleX(" + (v <= 200 ? 0.3 * v / 200 : 0.3 + 0.7 * (v - 200) / 9800).toFixed(4) + ")";
+  }
+  s5draw();
+  tl.to(s5v, { v: 50, duration: 0.35, ease: "power2.out", onUpdate: s5draw }, 0.750);
+  tl.fromTo("#s5-p0", { opacity: 0, y: 20, scale: 0.7 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, 0.700);
+  tl.to("#s5-p0", { opacity: 0, y: -40, duration: 0.3, ease: "power2.in" }, 1.200);
+  tl.to(s5v, { v: 120, duration: 0.35, ease: "power2.out", onUpdate: s5draw }, 1.631);
+  tl.fromTo("#s5-p1", { opacity: 0, y: 20, scale: 0.7 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, 1.581);
+  tl.to("#s5-p1", { opacity: 0, y: -40, duration: 0.3, ease: "power2.in" }, 2.081);
+  tl.to(s5v, { v: 200, duration: 0.35, ease: "power2.out", onUpdate: s5draw }, 2.512);
+  tl.fromTo("#s5-p2", { opacity: 0, y: 20, scale: 0.7 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, 2.462);
+  tl.to("#s5-p2", { opacity: 0, y: -40, duration: 0.3, ease: "power2.in" }, 2.962);
+  tl.fromTo("#s5-m1-on", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 2.842);
+  tl.fromTo("#s5-m1", { scale: 1 }, { scale: 1.5, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1 }, 2.842);
+  tl.fromTo("#s5-c1-on", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 2.892);
+  tl.to("#s5-c1-lock", { opacity: 0, duration: 0.12 }, 2.892);
+  tl.fromTo("#s5-c1-ok", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 2.942);
+  tl.fromTo("#s5-c1", { scale: 1 }, { scale: 1.04, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 2.892);
+  tl.to(s5v, { v: 10000, duration: 0.7, ease: "power2.inOut", onUpdate: s5draw }, 5.922);
+  tl.fromTo("#s5-m2-on", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 6.642);
+  tl.fromTo("#s5-m2", { scale: 1 }, { scale: 1.5, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1 }, 6.642);
+  tl.fromTo("#s5-c2-on", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 6.692);
+  tl.to("#s5-c2-lock", { opacity: 0, duration: 0.12 }, 6.692);
+  tl.fromTo("#s5-c2-ok", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 6.742);
+  tl.fromTo("#s5-c2", { scale: 1 }, { scale: 1.04, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 6.692);
+
+  window.__timelines["s5"] = tl;
+</script>
+</template>

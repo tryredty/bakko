@@ -1,0 +1,79 @@
+{
+ "transcription": "Woézo, mon frère ! Tu sais combien t'as dépensé cette année ? Euh… pas beaucoup ? Presque un million ! Hein ?! Un million ?! Zém, shawarma, crédit : deux mille cinq cents par jour… fois trois cent soixante-cinq ! Neuf cent mille ?! Et j'ai récupéré combien ? Zéro. Aïe aïe aïe… tout ça parti ! Et si une partie te revenait ? Comment ça ? Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient ! Faut déposer de l'argent ? Jamais ! Et c'est gratuit : bakko point win ! Haha ! Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire ! Haha ! Akpé !",
+ "problemes": [
+  "Prononciation de « Woézo » : prononcé trop vite comme « Ouèzo » au lieu de bien détacher les syllabes « Wo-é-zo ».",
+  "Accentuation et authenticité locale : les deux voix ont un accent français standard très posé/scolaire, sans la cadence ni l'accent togolais/loméen attendu pour cibler les jeunes de Lomé.",
+  "Rythme de la ligne 05 : découpage trop saccadé et lent sur « Zém, shawarma, crédit... », ce qui casse la dynamique TikTok.",
+  "Prononciation de « Akpé » : Ama prononce « Ak-pé » avec une légère hésitation/pause artificielle après un rire forcé."
+ ],
+ "lignes": [
+  {
+   "ligne": "l01 Ama : Woézo, mon frère ! Tu sais combien t'as dépensé cette année ?",
+   "avis": "Ton enjoué mais un peu trop propret et publicitaire. « Woézo » manque d'ancrage local."
+  },
+  {
+   "ligne": "l02 Kossi : Euh… pas beaucoup ?",
+   "avis": "Bonne hésitation, naturel et bien calé."
+  },
+  {
+   "ligne": "l03 Ama : Presque un million !",
+   "avis": "Bien envoyé, sourire audible, punchy."
+  },
+  {
+   "ligne": "l04 Kossi : Hein ?! Un million ?!",
+   "avis": "Très bonne surprise, voix qui monte bien, timing réactif."
+  },
+  {
+   "ligne": "l05 Ama : Zém, shawarma, crédit : deux mille cinq cents par jour… fois trois cent soixante-cinq !",
+   "avis": "Trop haché et trop lent. Les pauses entre les mots cassent le groove du calcul rapide."
+  },
+  {
+   "ligne": "l06 Kossi : Neuf cent mille ?! Et j'ai récupéré combien ?",
+   "avis": "L'étonnement et l'inquiétude passent bien, bonne intention de jeu."
+  },
+  {
+   "ligne": "l07 Ama : Zéro.",
+   "avis": "Bien sec et deadpan, fonctionne très bien."
+  },
+  {
+   "ligne": "l08 Kossi : Aïe aïe aïe… tout ça, parti !",
+   "avis": "Expressif et théâtral juste ce qu'il faut."
+  },
+  {
+   "ligne": "l09 Ama : Et si une partie te revenait ?",
+   "avis": "Intrigant et doux, l'intention est là."
+  },
+  {
+   "ligne": "l10 Kossi : Comment ça ?",
+   "avis": "Court et efficace, bonne relance."
+  },
+  {
+   "ligne": "l11 Ama : Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient !",
+   "avis": "Enthousiasme présent, nom de marque « Bakko » bien articulé et clair."
+  },
+  {
+   "ligne": "l12 Kossi : Faut déposer de l'argent ?",
+   "avis": "Soupçonneux et spontané, bon ton de consommateur méfiant."
+  },
+  {
+   "ligne": "l13 Ama : Jamais ! Et c'est gratuit : bakko point win !",
+   "avis": "« Ja-mais » un peu trop découpé, mais le call-to-action et « bakko point win » sont impeccablement clairs."
+  },
+  {
+   "ligne": "l14 Kossi : Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire !",
+   "avis": "Rire d'intro un peu forcé, mais très bonne adresse face caméra pour TikTok."
+  },
+  {
+   "ligne": "l15 Ama : Akpé !",
+   "avis": "Chaleureux avec le rire, mais « Akpé » sonne un peu plaqué/européanisé."
+  }
+ ],
+ "notes": {
+  "energie": 7.5,
+  "emotion": 7,
+  "clarte": 9,
+  "naturel": 6,
+  "envie_de_s_inscrire": 7.5
+ },
+ "verdict": "La prise est propre, bien articulée et l'alternance homme/femme fonctionne parfaitement avec un bon respect du script. Cependant, pour une pub TikTok ciblant la jeunesse de Lomé, l'ensemble sonne trop voix-off française institutionnelle : le rythme de l'énumération (ligne 05) est trop ralenti et l'accent local fait défaut sur les termes éwés et l'intonation générale. À resserrer au montage ou à réenregistrer avec des comédiens maîtrisant les codes et l'accent de Lomé."
+}

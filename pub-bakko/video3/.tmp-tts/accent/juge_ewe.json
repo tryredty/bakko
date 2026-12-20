@@ -1,0 +1,50 @@
+{
+  "W": [
+    {
+      "extrait": "W0",
+      "transcription": "Woézo mon frère ! Tu sais combien t'as dépensé cette année ?",
+      "prononciation": 7,
+      "energie": 9,
+      "defauts": "Le 'zo' est un peu trop fermé par rapport au 'zɔ' ouvert togolais, mais l'intonation est très vivante et percutante pour un format court."
+    },
+    {
+      "extrait": "W1",
+      "transcription": "Woézo mon frère, tu sais combien t'as dépensé cette année ?",
+      "prononciation": 6,
+      "energie": 7,
+      "defauts": "Attaque un peu précipitée sur 'Woézo' qui sonne légèrement écrasé ('wézo') ; manque un peu de coffre et d'assise fraternelle."
+    },
+    {
+      "extrait": "W2",
+      "transcription": "Woézo mon frère... Tu sais combien t'as dépensé cette année ?",
+      "prononciation": 7,
+      "energie": 6,
+      "defauts": "Rupture de rythme après 'frère' avec une reprise plus basse ; énergie descendante moins adaptée à l'accroche TikTok."
+    }
+  ],
+  "A": [
+    {
+      "extrait": "A0",
+      "transcription": "Akpé.",
+      "prononciation": 5,
+      "energie": 3,
+      "defauts": "Ton trop éteint et hésitant, le 'kp' est articulé mollement et manque de la tonicité chaleureuse d'un au revoir loméen."
+    },
+    {
+      "extrait": "A1",
+      "transcription": "[Rire] Akpé !",
+      "prononciation": 7,
+      "energie": 9,
+      "defauts": "Le petit rire spontané apporte de la sympathie mais le son de déglutition/gloussement initial peut parasiter un call-to-action net."
+    },
+    {
+      "extrait": "A2",
+      "transcription": "Akpé !",
+      "prononciation": 8,
+      "energie": 8,
+      "defauts": "Le 'kp' reste légèrement décomposé à la française (k-pé), mais le claquant et la franchise de la note finale sont très propres."
+    }
+  ],
+  "meilleur_W": "W0",
+  "meilleur_A": "A2"
+}

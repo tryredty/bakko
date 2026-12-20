@@ -1,0 +1,45 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#00D26A; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .hl { background:#00D26A; padding:0 .12em; border-radius:.12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:34px 34px 46px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:34px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:24px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:18px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:28px; line-height:1.55; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:34px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="s8" data-width="1080" data-height="1920">
+<div id="s8-stage" class="stage">
+
+  <div id="s8-t" class="t" style="top:300px;font-size:156px">500 places</div>
+  <div id="s8-s" class="k" style="top:456px;font-size:60px;color:#064E2B">seulement.</div>
+  <div id="s8-bar" class="abs" style="left:130px;top:580px;width:756px;height:64px;border-radius:32px;background:rgba(255,255,255,.55);overflow:hidden">
+    <div id="s8-fill" style="width:100%;height:100%;background:#0F172A;border-radius:32px"></div></div>
+  <div id="s8-half" class="abs" data-layout-ignore style="left:504px;top:566px;width:6px;height:92px;border-radius:3px;background:#fff"></div>
+  <div id="s8-l" class="t" style="top:690px;font-size:92px">Plus de la moitié</div>
+  <div id="s8-l2" class="t" style="top:784px;font-size:92px">déjà prises.</div>
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s8-l", "#s8-l2"], { opacity: 0 });
+  tl.fromTo("#s8-t", { opacity: 0, scale: 1.6, rotation: 0 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.12, ease: "power4.in" }, 0.000);
+  gsap.set("#s8-fill", { transformOrigin: "0% 50%", scaleX: 0 });
+  tl.to("#s8-fill", { scaleX: 0.556, duration: 0.9, ease: "power2.out" }, 0.15);
+  tl.fromTo("#s8-l", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 0.460);
+  tl.fromTo("#s8-l2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 0.910);
+
+  window.__timelines["s8"] = tl;
+</script>
+</template>

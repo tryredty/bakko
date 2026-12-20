@@ -1,0 +1,79 @@
+{
+ "transcription": "Woézo mon frère ! Tu sais combien t'as dépensé cette année ? Euh… pas beaucoup ? Presque un million ! Hein ?! Un million ?! Zém, shawarma, crédit : deux mille cinq cents par jour fois trois cent soixante-cinq ! Neuf cent mille ?! Et j'ai récupéré combien ? Zéro. Ah aïe aïe aïe tout ça parti ! Et si une partie te revenait ? Comment ça ? Avec Bakko ! Tu paies comme d'habitude, même en espèces, et une partie te revient ! Faut déposer de l'argent ? Jamais ! Et c'est gratuit : bakko point win ! Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire ! Akpé !",
+ "problemes": [
+  "l01 : « Woézo » est prononcé un peu vite et sonne comme « Wézo » / « Ouaiszo » au lieu de bien détacher « Wo-é-zo ».",
+  "l08 : Kossi ajoute un « Ah » initial (« Ah aïe aïe aïe » au lieu de « Aïe aïe aïe »).",
+  "l14 : Rires et souffle ajoutés (« Pff... Je m'inscris direct »), très naturels mais modifient légèrement l'attaque du texte.",
+  "l15 : « Akpé » est prononcé de manière un peu trop douce/descendante, manquant de punch et de projection pour un call-to-action de fin TikTok."
+ ],
+ "lignes": [
+  {
+   "ligne": "l01",
+   "avis": "Ton complice et taquin réussi, mais l'attaque sur 'Woézo' manque un peu de rondeur togolaise."
+  },
+  {
+   "ligne": "l02",
+   "avis": "Parfaitement dans le ton, hésitation très naturelle et crédible."
+  },
+  {
+   "ligne": "l03",
+   "avis": "Bonne jubilation, percutant avec le sourire perceptible."
+  },
+  {
+   "ligne": "l04",
+   "avis": "Excellente réaction de choc, voix qui monte bien, coupure nette."
+  },
+  {
+   "ligne": "l05",
+   "avis": "Énumération claire et rythmée, bonne montée en puissance sur le calcul."
+  },
+  {
+   "ligne": "l06",
+   "avis": "Très bon mélange de stupeur et d'inquiétude sur le montant."
+  },
+  {
+   "ligne": "l07",
+   "avis": "Silence préalable bien respecté, réponse sèche et sans appel parfaite."
+  },
+  {
+   "ligne": "l08",
+   "avis": "Excellente lamentation mi-figue mi-raisin, très expressive et drôle."
+  },
+  {
+   "ligne": "l09",
+   "avis": "Belle transition vers un ton plus confidentiel et mystérieux."
+  },
+  {
+   "ligne": "l10",
+   "avis": "Intrigué et réactif, enchaînement direct."
+  },
+  {
+   "ligne": "l11",
+   "avis": "Énergie communicative, 'Bakko' est clair, explication fluide et lumineuse."
+  },
+  {
+   "ligne": "l12",
+   "avis": "Méfiance populaire typique très bien rendue avec une pointe de malice."
+  },
+  {
+   "ligne": "l13",
+   "avis": "Le 'Jamais !' claque très bien et l'URL 'bakko point win' est parfaitement intelligible."
+  },
+  {
+   "ligne": "l14",
+   "avis": "Prestation brillante de Kossi, le rire et l'adresse aux spectateurs sont super dynamiques."
+  },
+  {
+   "ligne": "l15",
+   "avis": "Un peu mou et tombant en fin de vidéo, mériterait un 'Akpé !' plus souriant et claquant."
+  }
+ ],
+ "notes": {
+  "energie": 8.5,
+  "emotion": 9.0,
+  "clarte": 9.0,
+  "naturel": 9.0,
+  "envie_de_s_inscrire": 8.5
+ },
+ "verdict": "Excellente prise globale avec une vraie alchimie entre les deux comédiens et un Kossi particulièrement vivant et drôle. L'alternance homme/femme fonctionne parfaitement. Pour optimiser l'impact TikTok, il faudrait juste resserrer 1 à 2 secondes de micro-pauses (entre l04-l05 et l11-l12), refaire 'Woézo' pour un accent local plus affirmé, et dynamiser le 'Akpé' final."
+}

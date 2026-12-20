@@ -1,0 +1,376 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; }
+  .scr, #sb { position:absolute; left:0; top:0; width:780px; height:1688px; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; }
+  #sb { height:120px; }
+</style>
+<div id="root" data-composition-id="phone3d" data-width="1920" data-height="1080">
+  <canvas id="cap-phone" layoutsubtree content="drawable" width="780" height="1688" data-layout-ignore
+          style="position:absolute;left:0;top:0;width:780px;height:1688px;pointer-events:none;opacity:0">
+      
+      <div class="scr" drawable id="sc-home" style="background:#F8FAFC">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:48px;top:270px;font-size:44px;font-weight:600;color:#64748B">Salut Koffi</div>
+        <div style="position:absolute;left:40px;top:350px;width:700px;height:380px;border-radius:52px;background:#00D26A;padding:48px">
+          <div style="font-size:42px;font-weight:700">Ton cashback</div>
+          <div style="font-size:170px;font-weight:900;letter-spacing:-.05em;line-height:1.1">0 F</div>
+          <div style="font-size:34px;font-weight:600;opacity:.75">Scanne chez un partenaire</div></div>
+        <div style="position:absolute;left:48px;top:800px;font-size:40px;font-weight:800">Partenaires près de toi</div>
+        <div style="position:absolute;left:40px;top:870px;width:700px;height:200px;border-radius:44px;background:#F1F5F9;overflow:hidden"><div id="hx1" style="position:absolute;left:0;top:0;width:700px;height:200px;background:rgba(0,210,106,0)"></div><div style="position:absolute;left:36px;top:46px;width:108px;height:108px;border-radius:30px;background:#E6FBF0"></div><div style="position:absolute;left:176px;top:44px;font-size:52px;font-weight:800">Shawarma</div><div style="position:absolute;left:176px;top:110px;font-size:40px;font-weight:600;color:#64748B">Tokoin · 400 m</div></div>
+        <div style="position:absolute;left:40px;top:1090px;width:700px;height:200px;border-radius:44px;background:#F1F5F9;overflow:hidden"><div id="hx2" style="position:absolute;left:0;top:0;width:700px;height:200px;background:rgba(0,210,106,0)"></div><div style="position:absolute;left:36px;top:46px;width:108px;height:108px;border-radius:30px;background:#E6FBF0"></div><div style="position:absolute;left:176px;top:44px;font-size:52px;font-weight:800">Barbier</div><div style="position:absolute;left:176px;top:110px;font-size:40px;font-weight:600;color:#64748B">Bè · 650 m</div></div>
+        <div style="position:absolute;left:40px;top:1430px;width:700px;height:150px;border-radius:44px;background:#0F172A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900">Scanner un QR</div>
+      </div>
+      <div class="scr" drawable id="sc-scan" style="background:radial-gradient(circle at 30% 30%,#7C5A3A 0%,#3B2A1E 45%,#17110C 100%)">
+        <div style="position:absolute;left:-60px;top:1060px;width:900px;height:700px;background:linear-gradient(180deg,#8B6A44,#5A3F27)"></div>
+        <div style="position:absolute;left:190px;top:400px;width:400px;height:560px;border-radius:34px;background:#00D26A;box-shadow:0 30px 60px rgba(0,0,0,.45);text-align:center;padding-top:44px">
+          <div style="display:inline-block;background:#fff;border-radius:24px;padding:20px;line-height:0"><svg viewBox="-1 -1 23 23" width="250" height="250" fill="#0F172A"><rect x="-1" y="-1" width="23" height="23" fill="#fff"/><rect x="0" y="0" width="7" height="7"/><rect x="1" y="1" width="5" height="5" fill="#fff"/><rect x="2" y="2" width="3" height="3"/><rect x="14" y="0" width="7" height="7"/><rect x="15" y="1" width="5" height="5" fill="#fff"/><rect x="16" y="2" width="3" height="3"/><rect x="0" y="14" width="7" height="7"/><rect x="1" y="15" width="5" height="5" fill="#fff"/><rect x="2" y="16" width="3" height="3"/><rect x="10" y="0" width="1" height="1"/><rect x="12" y="0" width="1" height="1"/><rect x="11" y="1" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="9" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="15" y="8" width="1" height="1"/><rect x="19" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="4" y="9" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="0" y="10" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="15" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="1" y="11" width="1" height="1"/><rect x="2" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="10" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="17" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/></svg></div>
+          <div style="margin-top:26px;font-size:52px;font-weight:900;letter-spacing:-.03em;color:#0F172A">bakko</div>
+          <div style="font-size:30px;font-weight:700;color:#0F172A;opacity:.75">Code : 4821</div></div>
+        <div style="position:absolute;left:150px;top:360px;width:480px;height:640px">
+          <div style="position:absolute;width:90px;height:90px;border:0 solid #fff;left:0;top:0;border-left-width:12px;border-top-width:12px;border-radius:30px 0 0 0"></div>
+          <div style="position:absolute;width:90px;height:90px;border:0 solid #fff;right:0;top:0;border-right-width:12px;border-top-width:12px;border-radius:0 30px 0 0"></div>
+          <div style="position:absolute;width:90px;height:90px;border:0 solid #fff;left:0;bottom:0;border-left-width:12px;border-bottom-width:12px;border-radius:0 0 0 30px"></div>
+          <div style="position:absolute;width:90px;height:90px;border:0 solid #fff;right:0;bottom:0;border-right-width:12px;border-bottom-width:12px;border-radius:0 0 30px 0"></div>
+          <div id="scanline" style="position:absolute;left:30px;top:40px;width:420px;height:10px;border-radius:5px;background:#00D26A;box-shadow:0 0 24px 6px rgba(0,210,106,.6)"></div></div>
+        <div style="position:absolute;left:0;top:1330px;width:780px;height:400px;border-radius:60px 60px 0 0;background:#fff;text-align:center;padding-top:60px">
+          <div style="font-size:52px;font-weight:900">Scanne le QR Bakko</div>
+          <div style="font-size:38px;font-weight:600;color:#64748B;margin-top:14px">ou tape le code à 4 chiffres</div></div>
+      </div>
+      <div class="scr" drawable id="sc-ok" style="background:#fff">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:0;top:330px;width:780px;text-align:center;font-size:42px;font-weight:600;color:#64748B">Montant payé</div>
+        <div style="position:absolute;left:0;top:390px;width:780px;text-align:center;font-size:180px;font-weight:900;letter-spacing:-.05em">1 000 F</div>
+        <div style="position:absolute;left:0;top:600px;width:780px;text-align:center;font-size:40px;font-weight:600;color:#64748B">Shawarma · Tokoin</div>
+        <svg style="position:absolute;left:230px;top:760px" viewBox="0 0 200 200" width="320" height="320">
+          <circle cx="100" cy="100" r="86" fill="none" stroke="#E6FBF0" stroke-width="14"/>
+          <circle id="ring" cx="100" cy="100" r="86" fill="none" stroke="#00D26A" stroke-width="14" stroke-linecap="round" stroke-dasharray="541" stroke-dashoffset="541" transform="rotate(-90 100 100)"/>
+          <path id="tick" d="M62 102 L90 130 L142 74" fill="none" stroke="#00D26A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="130" stroke-dashoffset="130"/></svg>
+        <div id="oktxt" style="position:absolute;left:0;top:1140px;width:780px;text-align:center;font-size:58px;font-weight:900;color:rgba(0,169,87,0)">Validé par le vendeur</div>
+      </div>
+      <div class="scr" drawable id="sc-cash" style="background:#00D26A">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:0;top:520px;width:780px;text-align:center;font-size:50px;font-weight:700">Cashback reçu</div>
+        <div style="position:absolute;left:0;top:590px;width:780px;text-align:center;font-size:250px;font-weight:900;letter-spacing:-.06em">+50 F</div>
+        <div style="position:absolute;left:160px;top:960px;width:460px;height:120px;border-radius:60px;background:rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:800">Solde : 50 F</div>
+      </div>
+      <div class="scr" drawable id="sc-conv" style="background:#fff">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:48px;top:300px;font-size:40px;font-weight:700;color:#64748B">Solde : 200 F</div>
+        <div style="position:absolute;left:44px;top:350px;font-size:130px;font-weight:900;letter-spacing:-.05em">Convertir</div>
+        <div style="position:absolute;left:40px;top:580px;width:700px;height:200px;border-radius:44px;background:#F1F5F9;overflow:hidden"><div id="hr1" style="position:absolute;left:0;top:0;width:700px;height:200px;background:rgba(0,210,106,0)"></div><div style="position:absolute;left:36px;top:46px;width:108px;height:108px;border-radius:30px;background:#E6FBF0"></div><div style="position:absolute;left:176px;top:44px;font-size:52px;font-weight:800">Forfait internet</div><div style="position:absolute;left:176px;top:110px;font-size:40px;font-weight:600;color:#64748B">dès 200 F</div></div>
+        <div style="position:absolute;left:40px;top:810px;width:700px;height:200px;border-radius:44px;background:#F1F5F9;overflow:hidden"><div id="hr2" style="position:absolute;left:0;top:0;width:700px;height:200px;background:rgba(0,210,106,0)"></div><div style="position:absolute;left:36px;top:46px;width:108px;height:108px;border-radius:30px;background:#E6FBF0"></div><div style="position:absolute;left:176px;top:44px;font-size:52px;font-weight:800">Forfait appel</div><div style="position:absolute;left:176px;top:110px;font-size:40px;font-weight:600;color:#64748B">dès 200 F</div></div>
+      </div>
+      <div class="scr" drawable id="sc-wd" style="background:#fff">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:48px;top:300px;font-size:40px;font-weight:700;color:#64748B">Solde : 10 000 F</div>
+        <div style="position:absolute;left:44px;top:350px;font-size:130px;font-weight:900;letter-spacing:-.05em">Retirer</div>
+        <div style="position:absolute;left:40px;top:580px;width:700px;height:200px;border-radius:44px;background:#F1F5F9;overflow:hidden"><div id="hr3" style="position:absolute;left:0;top:0;width:700px;height:200px;background:rgba(0,210,106,0)"></div><div style="position:absolute;left:36px;top:46px;width:108px;height:108px;border-radius:30px;background:#FEF3C7"></div><div style="position:absolute;left:176px;top:44px;font-size:52px;font-weight:800">Mixx by Yas</div><div style="position:absolute;left:176px;top:110px;font-size:40px;font-weight:600;color:#64748B">dès 10 000 F</div></div>
+        <div style="position:absolute;left:40px;top:810px;width:700px;height:200px;border-radius:44px;background:#F1F5F9;overflow:hidden"><div id="hr4" style="position:absolute;left:0;top:0;width:700px;height:200px;background:rgba(0,210,106,0)"></div><div style="position:absolute;left:36px;top:46px;width:108px;height:108px;border-radius:30px;background:#DBEAFE"></div><div style="position:absolute;left:176px;top:44px;font-size:52px;font-weight:800">Flooz</div><div style="position:absolute;left:176px;top:110px;font-size:40px;font-weight:600;color:#64748B">dès 10 000 F</div></div>
+        <div id="wdbtn" style="position:absolute;left:40px;top:1430px;width:700px;height:150px;border-radius:44px;background:#00D26A;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900">Retirer 10 000 F</div>
+      </div>
+      <div class="scr" drawable id="sc-wait" style="background:#fff">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:44px;top:280px;font-size:96px;font-weight:900;letter-spacing:-.045em">Liste d'attente</div>
+        <div style="position:absolute;left:48px;top:400px;font-size:40px;font-weight:600;color:#64748B">Réserve ton Pass VIP gratuit</div>
+        <div style="position:absolute;left:48px;top:470px;background:#FACC15;font-size:36px;font-weight:900;padding:10px 24px;border-radius:18px">+500 F offerts</div>
+        <div style="position:absolute;left:40px;top:600px;font-size:36px;font-weight:700">Ton prénom</div><div style="position:absolute;left:40px;top:654px;width:700px;height:124px;border-radius:32px;border:4px solid #E2E8F0;background:#F8FAFC;display:flex;align-items:center;padding:0 34px;font-size:50px;font-weight:700"><span id="f1"></span><span id="f1-c" style="display:inline-block;width:4px;height:58px;background:#00A957;margin-left:4px;visibility:hidden"></span></div>
+        <div style="position:absolute;left:40px;top:830px;font-size:36px;font-weight:700">Ton numéro WhatsApp</div><div style="position:absolute;left:40px;top:884px;width:700px;height:124px;border-radius:32px;border:4px solid #E2E8F0;background:#F8FAFC;display:flex;align-items:center;padding:0 34px;font-size:50px;font-weight:700"><span style="color:#64748B;margin-right:22px">+228</span><span id="f2"></span><span id="f2-c" style="display:inline-block;width:4px;height:58px;background:#00A957;margin-left:4px;visibility:hidden"></span></div>
+        <div style="position:absolute;left:40px;top:1060px;font-size:36px;font-weight:700">Ton quartier à Lomé</div><div style="position:absolute;left:40px;top:1114px;width:700px;height:124px;border-radius:32px;border:4px solid #E2E8F0;background:#F8FAFC;display:flex;align-items:center;padding:0 34px;font-size:50px;font-weight:700"><span id="f3"></span><span id="f3-c" style="display:inline-block;width:4px;height:58px;background:#00A957;margin-left:4px;visibility:hidden"></span></div>
+        <div id="waitbtn" style="position:absolute;left:40px;top:1400px;width:700px;height:150px;border-radius:44px;background:#00D26A;display:flex;align-items:center;justify-content:center;font-size:50px;font-weight:900">Réserver ma place</div>
+      </div>
+      <div class="scr" drawable id="sc-done" style="background:#F8FAFC">
+        <div style="position:absolute;left:48px;top:150px;display:flex;align-items:center;gap:18px;font-size:56px;font-weight:900;letter-spacing:-.03em"><img src="assets/img/logo.svg" style="width:72px;height:72px" alt="">bakko</div>
+        <div style="position:absolute;left:44px;top:290px;width:700px;font-size:84px;font-weight:900;letter-spacing:-.04em;line-height:1">Ta place est réservée</div>
+        <div style="position:absolute;left:40px;top:520px;width:700px;height:470px;border-radius:48px;color:#fff;overflow:hidden;
+             background:radial-gradient(circle at 85% 15%,rgba(0,210,106,.35) 0%,transparent 45%),radial-gradient(circle at 12% 88%,rgba(250,204,21,.25) 0%,transparent 45%),linear-gradient(135deg,#0F172A 0%,#111C35 55%,#0B2B1E 100%)">
+          <div style="position:absolute;left:44px;top:40px;font-size:48px;font-weight:900">bakko</div>
+          <div style="position:absolute;right:40px;top:44px;background:#00D26A;color:#0F172A;font-size:30px;font-weight:900;padding:8px 20px;border-radius:14px">Pass VIP</div>
+          <div style="position:absolute;left:44px;top:120px;font-size:34px;font-weight:600;color:#A7B4C6">Membre Fondateur · Lomé</div>
+          <div style="position:absolute;left:44px;top:200px;font-size:150px;font-weight:900;letter-spacing:-.04em">#0225</div>
+          <div style="position:absolute;left:44px;top:390px;font-size:38px;font-weight:900;color:#FACC15">+500 FCFA VERROUILLÉS</div></div>
+        <div style="position:absolute;left:48px;top:1050px;width:690px;font-size:40px;font-weight:600;color:#64748B;line-height:1.35">On t'envoie le lien sur WhatsApp le jour du lancement.</div>
+      </div>
+      <div id="sb" drawable style="position:absolute;left:0;top:0;width:780px;height:120px">
+        <div id="sb-time" style="position:absolute;left:84px;top:44px;font-size:36px;font-weight:700;color:#0F172A">9:41</div>
+        <div style="position:absolute;left:265px;top:22px;width:250px;height:74px;border-radius:37px;background:#000"></div>
+        <div id="sb-bat" style="position:absolute;right:80px;top:48px;width:56px;height:28px;border-radius:9px;border:3px solid #0F172A;padding:3px">
+          <div style="width:78%;height:100%;border-radius:4px;background:#0F172A"></div></div></div>
+  </canvas>
+  <canvas id="theater" width="1920" height="1080" style="position:absolute;left:0;top:0;width:1920px;height:1080px"></canvas>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+(function () {
+  var W = 1920, H = 1080, PI = Math.PI;
+  var T = {"enter": 0.25, "scan": 3.15, "valid": 5.092, "cash": 8.022, "spin": 10.34, "r1": 14.612, "r2": 15.172, "wd": 15.532, "btn": 18.452, "exit": 18.692, "back": 21.259, "type": 21.409, "press": 25.345, "out": 31.082};
+  var DUR = 31.982;
+
+  var renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("theater"), antialias: true, alpha: true, preserveDrawingBuffer: true });
+  renderer.setSize(W, H, false);
+  renderer.setPixelRatio(1);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.1;
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.setClearColor(0x000000, 0);
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(30, W / H, 0.1, 100);
+
+  // environnement studio : les bandes claires font briller le métal
+  var eC = document.createElement("canvas"); eC.width = 1024; eC.height = 512;
+  var ec = eC.getContext("2d");
+  var eg = ec.createLinearGradient(0, 0, 0, 512);
+  eg.addColorStop(0, "#ffffff"); eg.addColorStop(0.35, "#d9e2ec"); eg.addColorStop(0.5, "#5b6676"); eg.addColorStop(1, "#1a2230");
+  ec.fillStyle = eg; ec.fillRect(0, 0, 1024, 512);
+  ec.fillStyle = "rgba(255,255,255,0.95)";
+  ec.fillRect(120, 140, 260, 40); ec.fillRect(640, 120, 220, 60); ec.fillRect(420, 300, 500, 18);
+  var eT = new THREE.CanvasTexture(eC); eT.mapping = THREE.EquirectangularReflectionMapping;
+  var pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromEquirectangular(eT).texture; eT.dispose(); pm.dispose();
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.35));
+  var key = new THREE.DirectionalLight(0xffffff, 2.0); key.position.set(-4, 5, 6); scene.add(key);
+  var rim = new THREE.DirectionalLight(0xffffff, 1.4); rim.position.set(5, 2, -3); scene.add(rim);
+  var fill = new THREE.PointLight(0xd9fbe8, 0.8, 20); fill.position.set(2, -2, 5); scene.add(fill);
+
+  // écran : HTML vivant → texture
+  var cap = document.getElementById("cap-phone");
+  var capCtx = cap.getContext("2d");
+  var SCREENS = ["home", "scan", "ok", "cash", "conv", "wd", "wait", "done"];
+  var apiOk = !!capCtx && typeof capCtx.drawElementImage === "function";
+  window.__phoneApiOk = apiOk;
+  var paintReady = false;
+  // Pendant un seek, on attend que le navigateur ait repeint l'écran HTML avant de le copier dans la texture.
+  var seekMode = false, hostEl = null;
+  function onScreen() {
+    if (!hostEl) hostEl = document.getElementById("root").closest("[data-composition-id='phone3d']") || document.getElementById("root");
+    for (var n = cap; n && n.nodeType === 1; n = n.parentElement) {
+      var cs = getComputedStyle(n);
+      if (cs.display === "none" || cs.visibility === "hidden") return false;
+    }
+    return cap.getClientRects().length > 0;
+  }
+  window.addEventListener("hf-seek", function (e) {
+    if (!paintReady || !apiOk || typeof cap.requestPaint !== "function") return;
+    seekMode = true;
+    // la visibilité du clip est mise à jour juste après l'événement : on la lit dans une microtâche
+    e.detail.waitUntil(Promise.resolve().then(function () {
+      if (!onScreen()) { capture(); draw3d(); return; }
+      return new Promise(function (res) {
+        cap.onpaint = function () { cap.onpaint = null; capture(); draw3d(); res(); };
+        cap.requestPaint();
+      });
+    }));
+  });
+  var scr = document.createElement("canvas"); scr.width = 780; scr.height = 1688;
+  var scrCtx = scr.getContext("2d");
+  var tex = new THREE.CanvasTexture(scr);
+  tex.encoding = THREE.sRGBEncoding; tex.minFilter = THREE.LinearFilter; tex.magFilter = THREE.LinearFilter;
+  tex.generateMipmaps = false; tex.anisotropy = 8;
+  function capture() {
+    if (!apiOk || !paintReady) return;
+    try {
+      // chaque écran est dessiné à part : fondu et glissement se font ici, en 2D
+      // verre noir + bordure fine, comme un vrai écran d'iPhone
+      var BZ = 17, SW = 780 - 2 * BZ, SH = 1688 - 2 * BZ, k2 = SW / 780;
+      capCtx.setTransform(1, 0, 0, 1, 0, 0); capCtx.globalAlpha = 1;
+      capCtx.fillStyle = "#050608"; capCtx.fillRect(0, 0, 780, 1688);
+      capCtx.save();
+      capCtx.beginPath(); capCtx.roundRect(BZ, BZ, SW, SH, 92); capCtx.clip();
+      capCtx.fillStyle = "#ffffff"; capCtx.fillRect(BZ, BZ, SW, SH);
+      SCREENS.forEach(function (k) {
+        var o = Math.max(0, Math.min(1, S[k])); if (o <= 0.001) return;
+        capCtx.globalAlpha = o;
+        capCtx.drawElementImage(el("sc-" + k), BZ + (1 - o) * 60, BZ, SW, SH);
+      });
+      capCtx.globalAlpha = 1;
+      capCtx.drawElementImage(el("sb"), BZ, BZ, SW, 120 * k2);
+      // reflet du verre : se déplace avec la rotation du téléphone
+      var off = (S.ry % (2 * PI) - PI) * 900;
+      var g = capCtx.createLinearGradient(off - 200, 0, off + 700, 1688);
+      g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(0.45, "rgba(255,255,255,0.07)");
+      g.addColorStop(0.55, "rgba(255,255,255,0.02)"); g.addColorStop(1, "rgba(255,255,255,0)");
+      capCtx.fillStyle = g; capCtx.fillRect(0, 0, 780, 1688);
+      capCtx.restore();
+      scrCtx.clearRect(0, 0, 780, 1688); scrCtx.drawImage(cap, 0, 0);
+      tex.needsUpdate = true;
+    } catch (e) { window.__phoneErr = String(e); }
+  }
+
+  // ombre portée douce derrière le téléphone
+  var sC = document.createElement("canvas"); sC.width = 256; sC.height = 256;
+  var sx = sC.getContext("2d");
+  var sg = sx.createRadialGradient(128, 128, 10, 128, 128, 128);
+  sg.addColorStop(0, "rgba(15,23,42,0.55)"); sg.addColorStop(1, "rgba(15,23,42,0)");
+  sx.fillStyle = sg; sx.fillRect(0, 0, 256, 256);
+  var shadow = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 3.8), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sC), transparent: true, depthWrite: false, opacity: 0.5 }));
+  scene.add(shadow);
+
+  // pièces d'or 3D
+  var cC = document.createElement("canvas"); cC.width = 256; cC.height = 256;
+  var faceTex = new THREE.CanvasTexture(cC); faceTex.encoding = THREE.sRGBEncoding;
+  function drawCoinFace() {
+    var cx = cC.getContext("2d");
+    var cg = cx.createRadialGradient(110, 100, 10, 128, 128, 128);
+    cg.addColorStop(0, "#FFF3B0"); cg.addColorStop(0.6, "#F5C531"); cg.addColorStop(1, "#C99212");
+    cx.fillStyle = cg; cx.beginPath(); cx.arc(128, 128, 128, 0, 7); cx.fill();
+    cx.strokeStyle = "rgba(140,95,10,0.55)"; cx.lineWidth = 10; cx.beginPath(); cx.arc(128, 128, 104, 0, 7); cx.stroke();
+    cx.fillStyle = "rgba(120,80,5,0.85)"; cx.font = "900 120px Outfit, sans-serif"; cx.textAlign = "center"; cx.textBaseline = "middle"; cx.fillText("F", 128, 136);
+    faceTex.needsUpdate = true;
+  }
+  var goldSide = new THREE.MeshStandardMaterial({ color: 0xE9B526, metalness: 1, roughness: 0.28 });
+  var goldFace = new THREE.MeshStandardMaterial({ map: faceTex, metalness: 0.85, roughness: 0.3 });
+  var coinGeo = new THREE.CylinderGeometry(0.2, 0.2, 0.035, 48);
+  var coins = [], seed = 7;
+  function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  for (var i = 0; i < 18; i++) {
+    var cm = new THREE.Mesh(coinGeo, [goldSide, goldFace, goldFace]);
+    cm.userData = { vx: -0.6 - rnd() * 3.4, vy: 1.6 + rnd() * 2.6, vz: 0.6 + rnd() * 1.8, sx: 2 + rnd() * 6, sy: 1 + rnd() * 5, delay: rnd() * 0.35, s: 0.75 + rnd() * 0.5 };
+    cm.visible = false; scene.add(cm); coins.push(cm);
+  }
+
+  var phone = new THREE.Group(); scene.add(phone);
+  var loader = new THREE.GLTFLoader();
+  var resolveBuild;
+  window.__hf = window.__hf || {};
+  window.__hf.buildReady = window.__hf.buildReady || {};
+  window.__hf.buildReady["phone3d"] = new Promise(function (r) { resolveBuild = r; });
+  function planarUv(mesh) {
+    var g = mesh.geometry; g.computeBoundingBox(); var bb = g.boundingBox; var p = g.attributes.position;
+    var w = bb.max.x - bb.min.x || 1, h = bb.max.y - bb.min.y || 1, uv = new Float32Array(p.count * 2);
+    for (var k = 0; k < p.count; k++) { uv[k * 2] = (p.getX(k) - bb.min.x) / w; uv[k * 2 + 1] = (p.getY(k) - bb.min.y) / h; }
+    g.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
+  }
+  function alignFront(root) {
+    var f = root.getObjectByName("front-glass"), b = root.getObjectByName("rear-window");
+    if (!f || !b) return; root.updateWorldMatrix(true, true);
+    var fp = new THREE.Vector3(), bp = new THREE.Vector3(); f.getWorldPosition(fp); b.getWorldPosition(bp);
+    if (fp.z > bp.z) root.rotation.y += Math.PI;
+  }
+
+  var S = { x: 1.9, y: -5.5, z: 0, rx: 0.35, ry: PI - 0.35, rz: 0.05, sc: 1,
+            home: 1, scan: 0, ok: 0, cash: 0, conv: 0, wd: 0, wait: 0, done: 0,
+            line: 0, ring: 0, tick: 0, okTxt: 0, coinT: 0, r1: 0, r2: 0, btn: 0, wbtn: 0, typed: 0, drift: 0 };
+  var vals = { f1: "Koffi", f2: "90 12 34 56", f3: "Tokoin" };
+
+  function el(id) { return document.getElementById(id); }
+  function render() {
+    var dark = S.scan > 0.5;
+    el("sb-time").style.color = dark ? "#fff" : "#0F172A";
+    el("sb-bat").style.borderColor = dark ? "#fff" : "#0F172A";
+    el("sb-bat").firstElementChild.style.background = dark ? "#fff" : "#0F172A";
+    el("scanline").style.top = (40 + S.line * 540).toFixed(1) + "px";
+    el("ring").setAttribute("stroke-dashoffset", (541 * (1 - S.ring)).toFixed(1));
+    el("tick").setAttribute("stroke-dashoffset", (130 * (1 - S.tick)).toFixed(1));
+    el("oktxt").style.color = "rgba(0,169,87," + S.okTxt.toFixed(3) + ")";
+    el("hr1").style.background = "rgba(0,210,106," + (0.35 * S.r1).toFixed(3) + ")";
+    el("hr2").style.background = "rgba(0,210,106," + (0.35 * S.r2).toFixed(3) + ")";
+    function press(id, v) { var p = Math.sin(Math.PI * Math.min(1, v)); el(id).style.background = p > 0.02 ? "#00A957" : "#00D26A"; el(id).style.boxShadow = p > 0.02 ? "inset 0 8px 18px rgba(15,23,42,.25)" : "none"; }
+    press("wdbtn", S.btn); press("waitbtn", S.wbtn);
+    // saisie du formulaire de la liste d'attente
+    var total = vals.f1.length + vals.f2.length + vals.f3.length, n = Math.round(S.typed * total);
+    var a = Math.min(n, vals.f1.length), b = Math.min(Math.max(n - vals.f1.length, 0), vals.f2.length), c = Math.max(n - vals.f1.length - vals.f2.length, 0);
+    el("f1").textContent = vals.f1.slice(0, a); el("f2").textContent = vals.f2.slice(0, b); el("f3").textContent = vals.f3.slice(0, c);
+    var active = S.typed <= 0 || S.typed >= 1 ? "" : (a < vals.f1.length ? "f1" : (b < vals.f2.length ? "f2" : "f3"));
+    ["f1", "f2", "f3"].forEach(function (f) { el(f + "-c").style.visibility = f === active ? "visible" : "hidden"; });
+    if (!seekMode) { capture(); draw3d(); }
+  }
+  function draw3d() {
+
+    var d = S.drift;
+    phone.position.set(S.x, S.y + Math.sin(d * 0.6) * 0.02, S.z);
+    phone.rotation.set(S.rx + Math.sin(d * 0.5) * 0.01, S.ry + Math.sin(d * 0.4) * 0.015, S.rz);
+    phone.scale.setScalar(S.sc);
+    shadow.position.set(S.x + 0.18, S.y - 0.22, S.z - 0.9);
+    shadow.material.opacity = 0.45 * Math.max(0, 1 - Math.abs(S.y - (0.0)) / 3);
+
+    var tt = S.coinT * 2.0;
+    coins.forEach(function (m) {
+      var u = m.userData, tc = tt - u.delay;
+      if (S.coinT <= 0 || S.coinT >= 1 || tc <= 0) { m.visible = false; return; }
+      m.visible = true;
+      m.position.set(S.x + u.vx * tc, S.y + 0.2 + u.vy * tc - 2.6 * tc * tc, S.z + 0.3 + u.vz * tc);
+      m.rotation.set(PI / 2 + u.sx * tc, u.sy * tc, 0.3);
+      m.scale.setScalar(u.s * Math.min(1, tc * 8));
+    });
+
+    camera.position.set(0, 0.25, 8.2);
+    camera.lookAt(0, 0, 0);
+    renderer.render(scene, camera);
+  }
+
+  // render() après TOUS les tweens de la timeline (sinon l'écran reçoit des valeurs d'un seek en retard)
+  var tl = gsap.timeline({ paused: true, onUpdate: render });
+  tl.to(S, { drift: DUR, duration: DUR, ease: "none" }, 0);
+  // entrée (S3)
+  tl.to(S, { y: 0.0, rx: 0.04, ry: PI - 0.22, rz: 0, duration: 0.9, ease: "power3.out" }, T.enter);
+  // scan
+  tl.to(S, { home: 0, duration: 0.2 }, T.scan); tl.to(S, { scan: 1, duration: 0.25, ease: "power2.out" }, T.scan + 0.05);
+  tl.to(S, { ry: PI - 0.08, z: 0.6, duration: 0.7, ease: "power2.inOut" }, T.scan);
+  tl.to(S, { line: 1, duration: 0.7, ease: "sine.inOut" }, T.scan + 0.35);
+  tl.to(S, { line: 0, duration: 0.6, ease: "sine.inOut" }, T.scan + 1.05);
+  // validé
+  tl.to(S, { scan: 0, duration: 0.15 }, T.valid); tl.to(S, { ok: 1, duration: 0.25, ease: "power2.out" }, T.valid + 0.05);
+  tl.to(S, { ring: 1, duration: 0.8, ease: "power2.inOut" }, T.valid + 0.3);
+  tl.to(S, { tick: 1, duration: 0.3, ease: "power3.out" }, T.valid + 0.95);
+  tl.to(S, { okTxt: 1, duration: 0.25 }, T.valid + 1.05);
+  tl.to(S, { z: 0, ry: PI - 0.15, duration: 0.8, ease: "power2.inOut" }, T.valid + 0.6);
+  // l'argent revient : pièces d'or
+  tl.to(S, { ok: 0, duration: 0.15 }, T.cash); tl.to(S, { cash: 1, duration: 0.2 }, T.cash + 0.02);
+  tl.to(S, { sc: 1.05, duration: 0.12, ease: "power2.out" }, T.cash); tl.to(S, { sc: 1, duration: 0.3, ease: "power2.inOut" }, T.cash + 0.12);
+  tl.fromTo(S, { coinT: 0 }, { coinT: 1, duration: 2.0, ease: "none", immediateRender: false }, T.cash + 0.05);
+  tl.to(S, { ry: PI - 0.3, rx: 0.06, duration: 1.4, ease: "power2.out" }, T.cash + 0.1);
+  // tour complet : on voit le dos (finition métal), puis « Convertir »
+  tl.to(S, { ry: 3 * PI - 0.15, rx: 0.02, duration: 1.15, ease: "power3.inOut" }, T.spin);
+  tl.to(S, { cash: 0, conv: 1, duration: 0.05 }, T.spin + 0.55);
+  tl.to(S, { r1: 1, duration: 0.25 }, T.r1); tl.to(S, { r1: 0, duration: 0.25 }, T.r2); tl.to(S, { r2: 1, duration: 0.25 }, T.r2);
+  // retirer
+  tl.to(S, { conv: 0, duration: 0.15 }, T.wd); tl.to(S, { wd: 1, duration: 0.25, ease: "power2.out" }, T.wd + 0.05);
+  tl.to(S, { ry: 3 * PI - 0.28, duration: 0.8, ease: "power2.inOut" }, T.wd);
+  tl.to(S, { btn: 1, duration: 0.3 }, T.btn);
+  // sortie (S6)
+  tl.to(S, { x: 6.5, ry: 3 * PI - 0.9, rz: -0.15, duration: 0.45, ease: "power3.in" }, T.exit);
+  // retour avec la liste d'attente (S7)
+  tl.set(S, { wd: 0, wait: 1, x: 1.9, y: -5.5, rx: 0.35, ry: 3 * PI - 0.35, rz: 0.05 }, T.back - 0.01);
+  tl.to(S, { y: 0.0, rx: 0.03, ry: 3 * PI - 0.2, rz: 0, duration: 0.9, ease: "power3.out" }, T.back);
+  tl.to(S, { typed: 1, duration: Math.max(1.2, Math.min(3.0, T.press - 0.35 - T.type)), ease: "none" }, T.type);
+  tl.to(S, { wbtn: 1, duration: 0.3 }, T.press);
+  tl.to(S, { wait: 0, duration: 0.15 }, T.press + 0.3); tl.to(S, { done: 1, duration: 0.3, ease: "power2.out" }, T.press + 0.35);
+  tl.to(S, { ry: 3 * PI - 0.1, z: 0.4, duration: 1.2, ease: "power2.inOut" }, T.press + 0.3);
+  // fin : le téléphone part pendant que le vert recouvre l'image
+  tl.to(S, { y: -6.0, rx: 0.4, duration: 0.7, ease: "power3.in" }, T.out);
+
+  document.fonts.ready.then(function () {
+  drawCoinFace();
+  var FINISH = {
+    "iphone-anodised-aluminium": [0x3a3e46, 0.92, 0.3], "iphone-anodised-aluminium-plateau": [0x3a3e46, 0.92, 0.28],
+    "iphone-antenna-band": [0x202328, 0, 0.4], "iphone-ceramic-shield-back": [0x2a2e35, 0, 0.5],
+    "iphone-lens-ring": [0x50545c, 0.9, 0.3]
+  };
+  loader.load("models/iphone.glb", function (gltf) {
+    var m = gltf.scene;
+    var box = new THREE.Box3().setFromObject(m), sz = box.getSize(new THREE.Vector3());
+    m.scale.setScalar(3.4 / sz.y); box.setFromObject(m); m.position.sub(box.getCenter(new THREE.Vector3()));
+    m.traverse(function (c) {
+      if (!c.isMesh) return;
+      if (c.name.indexOf("apple-logo") === 0) { c.visible = false; return; }
+      // finition graphite (le modèle d'origine est orange)
+      var fin = FINISH[c.material && c.material.name];
+      if (fin) { c.material = c.material.clone(); c.material.color.setHex(fin[0]); c.material.metalness = fin[1]; c.material.roughness = fin[2]; }
+      if (c.name.indexOf("front-glass") === 0) {
+        planarUv(c);
+        c.material = new THREE.MeshBasicMaterial({ map: tex, toneMapped: false });
+      }
+    });
+    alignFront(m);
+    phone.add(m);
+    paintReady = true;
+    window.__timelines = window.__timelines || {};
+    window.__timelines["phone3d"] = tl;
+    render();
+    resolveBuild();
+  }, undefined, function (err) { window.__phoneErr = String(err); resolveBuild(); });
+  });
+})();
+</script>
+</template>

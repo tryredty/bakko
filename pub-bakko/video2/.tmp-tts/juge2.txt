@@ -1,0 +1,58 @@
+{
+ "transcription": "C'est quoi le piège ? Bonne question. Le vrai piège ? Je te le montre à la fin. Avec Bakko, tu ne déposes jamais un seul franc. Jamais. Tu paies comme d'habitude, même en espèces. C'est le vendeur qui paie Bakko et Bakko t'en reverse une grande partie. Résultat : plus de deux cents inscrits à Lomé en vingt-quatre heures ! T'es de quel quartier ? Et si tu fais partie des cinq cents premiers, tu reçois cinq cents francs de bonus, débloqués après ton premier achat chez un commerçant partenaire. Alors, le vrai piège ? C'est de dépenser tous les jours, sans jamais rien récupérer. Plus de la moitié des places sont déjà prises. Réserve la tienne, c'est gratuit : bakko point win !",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "C'est quoi le piège ?",
+   "avis": "Bien accrocheur, ton complice et interrogatif réussi."
+  },
+  {
+   "ligne": "Bonne question. Le vrai piège… je te le montre à la fin.",
+   "avis": "Chaleureux et mystérieux, l'effet teaser fonctionne bien."
+  },
+  {
+   "ligne": "Avec Bakko, tu ne déposes jamais un seul franc. Jamais.",
+   "avis": "Le « Jamais » final est bien tranchant et rassurant."
+  },
+  {
+   "ligne": "Tu paies comme d'habitude, même en espèces.",
+   "avis": "Naturel et fluide, ton décontracté."
+  },
+  {
+   "ligne": "C'est le vendeur qui paie Bakko… et Bakko t'en reverse une grande partie.",
+   "avis": "Explication claire avec une bonne inflexion positive sur la fin."
+  },
+  {
+   "ligne": "Résultat : plus de deux cents inscrits à Lomé en vingt-quatre heures ! T'es de quel quartier ?",
+   "avis": "Très bonne énergie, l'enthousiasme est là et la relance « T'es de quel quartier ? » est engageante."
+  },
+  {
+   "ligne": "Et si tu fais partie des cinq cents premiers, tu reçois cinq cents francs de bonus, débloqués après ton premier achat chez un commerçant partenaire.",
+   "avis": "Articulé parfaitement, posé sans casser le flow commercial."
+  },
+  {
+   "ligne": "Alors… le vrai piège ?",
+   "avis": "Ralentissement bien exécuté, crée une vraie attente."
+  },
+  {
+   "ligne": "C'est de dépenser tous les jours… sans jamais rien récupérer.",
+   "avis": "Belle nuance de gravité/frustration, l'argument fait mouche."
+  },
+  {
+   "ligne": "Plus de la moitié des places sont déjà prises.",
+   "avis": "Urgence bien installée, tempo relevé."
+  },
+  {
+   "ligne": "Réserve la tienne, c'est gratuit : bakko point win !",
+   "avis": "Call to action lumineux, dynamique, url parfaitement intelligible."
+  }
+ ],
+ "notes": {
+  "energie": 9,
+  "emotion": 8.5,
+  "clarte": 10,
+  "naturel": 8.5,
+  "envie_de_s_inscrire": 9
+ },
+ "verdict": "Excellente prise. Le script est respecté à la lettre, la diction est chirurgicale et l'arc émotionnel est maîtrisé de bout en bout avec du relief et du dynamisme. La voix a un accent français standard très broadcast qui fonctionne très bien pour du TikTok dynamique, même si une touche d'accent ou d'intonation ouest-africaine aurait pu renforcer encore davantage l'ancrage local à Lomé."
+}

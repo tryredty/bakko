@@ -1,0 +1,79 @@
+{
+ "transcription": "Woézo, mon frère ! Tu sais combien t'as dépensé cette année ? Euh… pas beaucoup ? Presque un million ! Hein ?! Un million ?! Zém, shawarma, crédit, deux mille cinq cents par jour fois trois cent soixante-cinq ! Neuf cent mille ?! Et j'ai récupéré combien ? Zéro. Aïe aïe aïe… tout ça parti ! Et si une partie te revenait ? Comment ça ? Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient ! Faut déposer de l'argent ? Jamais ! Et c'est gratuit : Bakko point win ! Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire ! Akpé !",
+ "problemes": [
+  "l01 : « Woé-zo » est prononcé en deux syllabes (« Wé-zo ») au lieu des trois syllabes bien détachées demandées (« wo-é-zo »).",
+  "l05 : Manque de fluidité. Présence de pauses nettes entre « Zém », « shawarma » et « crédit » alors qu'un seul souffle rapide et accéléré était exigé.",
+  "l08 : Rythme très ralenti et saccadé sur « tout ça… parti », ce qui fait chuter le dynamisme pour un format TikTok.",
+  "l15 : « Akpé » est murmuré/soufflé de manière un peu trop timide et basse en énergie."
+ ],
+ "lignes": [
+  {
+   "ligne": "l01 Ama",
+   "avis": "Ton taquin et complice réussi, mais « Woé-zo » n'est pas assez articulé en trois syllabes distinctes."
+  },
+  {
+   "ligne": "l02 Kossi",
+   "avis": "Bien dans le ton, hésitation naturelle et décontractée."
+  },
+  {
+   "ligne": "l03 Ama",
+   "avis": "Bien percutant et souriant, l'impact du chiffre passe bien."
+  },
+  {
+   "ligne": "l04 Kossi",
+   "avis": "Très bonne surprise, voix qui monte bien dans les aigus, réactivité impeccable."
+  },
+  {
+   "ligne": "l05 Ama",
+   "avis": "Trop haché : l'énumération marque des pauses au lieu d'être débitée d'un seul souffle vif et ascendant."
+  },
+  {
+   "ligne": "l06 Kossi",
+   "avis": "Le choc sur « Neuf cent mille » et l'inquiétude naïve sont parfaitement rendus."
+  },
+  {
+   "ligne": "l07 Ama",
+   "avis": "Impeccable : sec, plat et lourd d'effet comique."
+  },
+  {
+   "ligne": "l08 Kossi",
+   "avis": "Lamentation bien expressive mais trop ralentie, brisant le flow rapide attendu sur TikTok."
+  },
+  {
+   "ligne": "l09 Ama",
+   "avis": "Mystérieux et doux avec une belle intonation complice."
+  },
+  {
+   "ligne": "l10 Kossi",
+   "avis": "Intrigué et bien enchaîné."
+  },
+  {
+   "ligne": "l11 Ama",
+   "avis": "Très bonne énergie sur « Avec Bakko ! », discours clair, commercial et entraînant."
+  },
+  {
+   "ligne": "l12 Kossi",
+   "avis": "Tonalité méfiante/curieuse bien dosée."
+  },
+  {
+   "ligne": "l13 Ama",
+   "avis": "Ferme, enthousiaste, l'URL « bakko point win » est parfaitement intelligible."
+  },
+  {
+   "ligne": "l14 Kossi",
+   "avis": "Excellente relance vers le spectateur, direct et convaincant, sans rire parasite."
+  },
+  {
+   "ligne": "l15 Ama",
+   "avis": "Chaleureux mais un peu trop discret/chuchoté ; mériterait d'être projeté plus clairement."
+  }
+ ],
+ "notes": {
+  "energie": 7.5,
+  "emotion": 8.0,
+  "clarte": 8.5,
+  "naturel": 8.5,
+  "envie_de_s_inscrire": 8.0
+ },
+ "verdict": "Très bonne interprétation d'ensemble avec une belle complémentarité des deux voix, sans aucun accent artificiel ou forcé. Pour une version finale parfaite sur TikTok, il faut retravailler l01 pour bien faire entendre « wo-é-zo » en 3 temps, accélérer l05 sans temps mort entre les dépenses, et resserrer l08 pour garder un tempo percutant jusqu'à la fin."
+}

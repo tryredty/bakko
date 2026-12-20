@@ -1,0 +1,43 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; }
+  #end-ground { position:absolute; inset:0; background:#063D27; }
+  .botwave { position:absolute; left:0; top:1500px; width:1080px; height:260px; }
+  .bottom { position:absolute; left:0; top:1760px; width:1080px; height:160px; background:#0A4F33; }
+  #end-glow { position:absolute; left:-160px; top:160px; width:900px; height:900px; border-radius:50%;
+              background: radial-gradient(circle, rgba(0,210,106,.35), rgba(0,210,106,0) 65%); }
+  #end-logo { position:absolute; left:120px; top:330px; width:200px; height:200px; }
+  #end-name { position:absolute; left:120px; top:560px; color:#fff; font-weight:900; font-size:120px; line-height:1;
+              letter-spacing:-.03em; }
+  #end-name i { color:#00D26A; font-style:normal; }
+  #end-line { position:absolute; left:120px; width:700px; top:720px; color:#E8FFF2; font-weight:600; font-size:44px; line-height:1.25; }
+  #end-line span { display:inline-block; }
+  #end-cta { position:absolute; left:120px; width:660px; top:880px; }
+  #end-btn { display:inline-block; background:#FACC15; color:#063D27; font-weight:900; font-size:52px;
+             padding:22px 50px; border-radius:999px; box-shadow:0 16px 40px rgba(250,204,21,.3); }
+  #end-url { margin-top:34px; color:#fff; font-weight:800; font-size:56px; letter-spacing:.01em; }
+</style>
+<div id="root" data-composition-id="end" data-width="1080" data-height="1920">
+ <div id="end-all" style="position:absolute;inset:0">
+  <div id="end-ground"></div>
+  <div id="end-glow" data-layout-ignore></div>
+  <img id="end-logo" src="assets/logo.svg" alt="BAKKO">
+  <div id="end-name">bakko<i>.</i></div>
+  <div id="end-line"><span class="w">500</span> <span class="w">Pass</span> <span class="w">Fondateurs</span> <span class="w">à</span> <span class="w">Lomé.</span></div>
+  <div id="end-cta"><span id="end-btn">Réserve ta place →</span><div id="end-url">bakko.win</div></div>
+  <svg class="botwave" data-layout-ignore viewBox="0 0 1080 260" preserveAspectRatio="none"><path fill="#00D26A" d="M0 90C240 10 470 0 700 60C860 100 980 90 1080 50V260H0Z"/><path fill="#0A4F33" d="M0 150C250 80 480 80 700 120C870 150 980 140 1080 110V260H0Z"/></svg>
+  <div class="bottom"></div>
+ </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#end-all", { clipPath: "circle(0% at 50% 50%)" }, { clipPath: "circle(130% at 50% 50%)", duration: 0.45, ease: "power2.in" }, 0);
+  tl.fromTo("#end-glow", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.8, ease: "power2.out" }, 0.25);
+  tl.fromTo("#end-logo", { scale: 0.3, opacity: 0, rotation: -12 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.7, ease: "elastic.out(1, 0.6)" }, 0.2);
+  tl.fromTo("#end-name", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 0.4);
+  tl.fromTo("#end-line .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.06, ease: "power2.out" }, 0.5);
+  tl.fromTo("#end-btn", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, 0.7);
+  tl.fromTo("#end-url", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 0.85);
+  window.__timelines["end"] = tl;
+</script>
+</template>

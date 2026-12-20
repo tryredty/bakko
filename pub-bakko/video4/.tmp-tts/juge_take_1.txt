@@ -1,0 +1,46 @@
+{
+ "transcription": "Même shawarma, deux téléphones… mais un seul te rembourse ! À gauche : deux mille cinq cents francs, je paie… et rien. À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent ! Et c'est mon premier achat : mes cinq cents francs de bienvenue se débloquent ! Le barbier ? Plus deux cents. Le jus ? Plus soixante ! Fin de journée : zéro… contre neuf cent dix francs. De quoi payer mon forfait internet ! L'appli arrive bientôt : inscris-toi sur bakko point win, les cinq cents premiers ont cinq cents francs offerts ! Alors, team gauche ou team droite ? Dis-le en commentaire !",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "l01",
+   "avis": "Accroche piquante et dynamique, l'accentuation sur « un seul » fonctionne parfaitement."
+  },
+  {
+   "ligne": "l02",
+   "avis": "Excellente retombée d'énergie sur le « et rien », dépit comique bien rendu."
+  },
+  {
+   "ligne": "l03",
+   "avis": "Montée en suspense réussie et explosion de joie communicative sur « et hop ! »."
+  },
+  {
+   "ligne": "l04",
+   "avis": "Très pétillant, le sourire dans la voix renforce l'enthousiasme du gain."
+  },
+  {
+   "ligne": "l05",
+   "avis": "Rythme rapide, percutant et triomphant, excellente cadence TikTok."
+  },
+  {
+   "ligne": "l06",
+   "avis": "Belle pause avant « neuf cent dix francs », chute légère et satisfaite sur le forfait internet."
+  },
+  {
+   "ligne": "l07",
+   "avis": "Ton incitatif et urgent, l'URL « bakko point win » et les montants sont parfaitement intelligibles."
+  },
+  {
+   "ligne": "l08",
+   "avis": "Appel à l'action complice, souriant et engageant."
+  }
+ ],
+ "notes": {
+  "energie": 9.5,
+  "emotion": 9.5,
+  "clarte": 10,
+  "naturel": 9.5,
+  "envie_de_s_inscrire": 9.5
+ },
+ "verdict": "Prise validée sans réserve. L'interprétation est vivante, ultra naturelle en français standard sans affectation, et le tempo est calibré idéalement pour capter et retenir l'attention sur TikTok."
+}

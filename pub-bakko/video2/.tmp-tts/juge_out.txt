@@ -1,0 +1,61 @@
+{
+ "transcription": "C'est quoi le piège ? Bonne question. Le vrai piège… j'te l'montre à la fin. Avec Bakko, tu n'déposes jamais un seul franc. Jamais. Tu paies comme d'habitude, même en espèces. C'est le vendeur qui paie Bakko… et Bakko t'en reverse une grande partie. Résultat : plus de deux cents inscrits à Lomé en vingt-quatre heures ! T'es d'quel quartier ? Et si tu fais partie des cinq cents premiers, tu reçois cinq cents francs de bonus, débloqués après ton premier achat chez un commerçant partenaire. Alors… le vrai piège ? C'est de dépenser tous les jours… sans jamais rien récupérer. Plus de la moitié des places sont déjà prises. Réserve la tienne, c'est gratuit : bakko point win !",
+ "problemes": [
+  "Contraction orale naturelle de « je te le montre » en « j'te l'montre » (très fluide pour TikTok, aucun problème de compréhension).",
+  "Élision légère de « tu ne déposes » en « tu n'déposes » et de « de quel » en « d'quel » (accentue le naturel parlé, conforme à la cible jeune)."
+ ],
+ "lignes": [
+  {
+   "ligne": "C'est quoi le piège ?",
+   "avis": "Très bien posé, ton complice et sourcil levé bien perceptible."
+  },
+  {
+   "ligne": "Bonne question. Le vrai piège… je te le montre à la fin.",
+   "avis": "Chaleureux sur l'amorce, teasing mystérieux et efficace sur la fin."
+  },
+  {
+   "ligne": "Avec Bakko, tu ne déposes jamais un seul franc. Jamais.",
+   "avis": "Ferme et rassurant ; le second « Jamais » est tranchant comme demandé."
+  },
+  {
+   "ligne": "Tu paies comme d'habitude, même en espèces.",
+   "avis": "Fluide, simple et décontracté, transmission limpide."
+  },
+  {
+   "ligne": "C'est le vendeur qui paie Bakko… et Bakko t'en reverse une grande partie.",
+   "avis": "Clair et souriant, belle relance positive sur « une grande partie »."
+  },
+  {
+   "ligne": "Résultat : plus de deux cents inscrits à Lomé en vingt-quatre heures ! T'es de quel quartier ?",
+   "avis": "Superbe éclat d'énergie et de fierté, question finale fraîche et engageante."
+  },
+  {
+   "ligne": "Et si tu fais partie des cinq cents premiers, tu reçois cinq cents francs de bonus, débloqués après ton premier achat chez un commerçant partenaire.",
+   "avis": "Excellente articulation des chiffres (« cinq cents » bien distincts) et des conditions, tempo parfaitement maîtrisé."
+  },
+  {
+   "ligne": "Alors… le vrai piège ?",
+   "avis": "Ralentissement et tonalité dramatique bien respectés."
+  },
+  {
+   "ligne": "C'est de dépenser tous les jours… sans jamais rien récupérer.",
+   "avis": "Touche de dépit bien dosée, la phrase marque l'esprit sans surjouer."
+  },
+  {
+   "ligne": "Plus de la moitié des places sont déjà prises.",
+   "avis": "L'urgence remonte immédiatement avec tonus."
+  },
+  {
+   "ligne": "Réserve la tienne, c'est gratuit : bakko point win !",
+   "avis": "Appel à l'action lumineux, dynamique et « bakko point win » est parfaitement articulé."
+  }
+ ],
+ "notes": {
+  "energie": 9,
+  "emotion": 9,
+  "clarte": 9.5,
+  "naturel": 9.5,
+  "envie_de_s_inscrire": 9
+ },
+ "verdict": "Excellente prise, prête à être mixée et diffusée. Le ton 'pote intelligente' colle parfaitement aux codes TikTok et à la cible jeune de Lomé, l'arc narratif est respecté à la lettre et la prononciation des noms clés et montants est impeccable."
+}

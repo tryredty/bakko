@@ -1,0 +1,1819 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"R-v1-v\"> has data-start=\"9.761\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#R-v1-v",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"9.761\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"R-v2-v\"> has data-start=\"15.546\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#R-v2-v",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"15.546\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"R-v3-v\"> has data-start=\"16.956\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#R-v3-v",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"16.956\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/shawarma.webp\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 12 matching img entries with the same source/start/duration (src=\"assets/img/piece-bakko.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 354 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video4\\compositions\\film.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 19,
+    "infoCount": 12,
+    "findings": [
+      {
+        "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 467.38,
+          "y": 1356.64,
+          "width": 145.45,
+          "height": 28.56
+        },
+        "time": 5.615,
+        "rect": {
+          "left": 467.38,
+          "top": 1356.64,
+          "right": 612.83,
+          "bottom": 1385.2,
+          "width": 145.45,
+          "height": 28.56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Payer 2 500 F",
+        "message": "<div> \"Payer 2 500 F\" is outside the safe area: TikTok (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.615,
+        "lastSeen": 5.615,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.615
+        ]
+      },
+      {
+        "selector": "#phL-sbl > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -222.84,
+          "y": 372.97,
+          "width": 48.9,
+          "height": 23.6
+        },
+        "time": 9.358,
+        "rect": {
+          "left": -222.84,
+          "top": 372.97,
+          "right": -173.94,
+          "bottom": 396.57,
+          "width": 48.9,
+          "height": 23.6
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "19:24",
+        "message": "<span> \"19:24\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.358,
+        "lastSeen": 28.075,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9.358,
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -235.26,
+          "y": 431.35,
+          "width": 115.09,
+          "height": 31.05
+        },
+        "time": 9.358,
+        "rect": {
+          "left": -235.26,
+          "top": 431.35,
+          "right": -120.17,
+          "bottom": 462.4,
+          "width": 115.09,
+          "height": 31.05
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Paiement",
+        "message": "<div> \"Paiement\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.358,
+        "lastSeen": 9.358,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.358
+        ]
+      },
+      {
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -137.11,
+          "y": 781.59,
+          "width": 228.45,
+          "height": 34.78
+        },
+        "time": 9.358,
+        "rect": {
+          "left": -137.11,
+          "top": 781.59,
+          "right": 91.34,
+          "bottom": 816.37,
+          "width": 228.45,
+          "height": 34.78
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Paiement envoyé",
+        "message": "<div> \"Paiement envoyé\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.358,
+        "lastSeen": 9.358,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.358
+        ]
+      },
+      {
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -151.89,
+          "y": 828.79,
+          "width": 258.02,
+          "height": 81.97
+        },
+        "time": 9.358,
+        "rect": {
+          "left": -151.89,
+          "top": 828.79,
+          "right": 106.13,
+          "bottom": 910.76,
+          "width": 258.02,
+          "height": 81.97
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "−2 500 F",
+        "message": "<div> \"−2 500 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.358,
+        "lastSeen": 9.358,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.358
+        ]
+      },
+      {
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -132,
+          "y": 915.73,
+          "width": 218.24,
+          "height": 26.08
+        },
+        "time": 9.358,
+        "rect": {
+          "left": -132,
+          "top": 915.73,
+          "right": 86.24,
+          "bottom": 941.81,
+          "width": 218.24,
+          "height": 26.08
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Chez Tonton Shawarma",
+        "message": "<div> \"Chez Tonton Shawarma\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.358,
+        "lastSeen": 9.358,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.358
+        ]
+      },
+      {
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -215.39,
+          "y": 1085.88,
+          "width": 98.97,
+          "height": 27.33
+        },
+        "time": 9.358,
+        "rect": {
+          "left": -215.39,
+          "top": 1085.88,
+          "right": -116.42,
+          "bottom": 1113.21,
+          "width": 98.97,
+          "height": 27.33
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Récupéré",
+        "message": "<div> \"Récupéré\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.358,
+        "lastSeen": 9.358,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.358
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -586.25,
+          "y": 598.78,
+          "width": 86.26,
+          "height": 39.35
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -586.25,
+          "top": 598.78,
+          "right": -499.99,
+          "bottom": 638.13,
+          "width": 86.26,
+          "height": 39.35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Paiement",
+        "message": "<div> \"Paiement\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -573.9,
+          "y": 657.5,
+          "width": 82.63,
+          "height": 35.21
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -573.9,
+          "top": 657.5,
+          "right": -491.27,
+          "bottom": 692.71,
+          "width": 82.63,
+          "height": 35.21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Aujourd'hui",
+        "message": "<div> \"Aujourd'hui\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -548.67,
+          "y": 698.44,
+          "width": 163.48,
+          "height": 52.4
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -548.67,
+          "top": 698.44,
+          "right": -385.19,
+          "bottom": 750.84,
+          "width": 163.48,
+          "height": 52.4
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Chez Tonton Shawarma",
+        "message": "<div> \"Chez Tonton Shawarma\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(3) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -331.9,
+          "y": 673.59,
+          "width": 63.59,
+          "height": 31.17
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -331.9,
+          "top": 673.59,
+          "right": -268.31,
+          "bottom": 704.76,
+          "width": 63.59,
+          "height": 31.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "−2 500 F",
+        "message": "<div> \"−2 500 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -534.07,
+          "y": 769.52,
+          "width": 152.1,
+          "height": 49.98
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -534.07,
+          "top": 769.52,
+          "right": -381.97,
+          "bottom": 819.5,
+          "width": 152.1,
+          "height": 49.98
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Fresh Cut Barbershop",
+        "message": "<div> \"Fresh Cut Barbershop\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(4) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -317.3,
+          "y": 742.26,
+          "width": 63.58,
+          "height": 31.17
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -317.3,
+          "top": 742.26,
+          "right": -253.72,
+          "bottom": 773.43,
+          "width": 63.58,
+          "height": 31.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "−2 500 F",
+        "message": "<div> \"−2 500 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(5) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -519.48,
+          "y": 857.51,
+          "width": 61.2,
+          "height": 30.66
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -519.48,
+          "top": 857.51,
+          "right": -458.28,
+          "bottom": 888.17,
+          "width": 61.2,
+          "height": 30.66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Jus & Co",
+        "message": "<div> \"Jus & Co\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(5) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -301.35,
+          "y": 810.93,
+          "width": 62.23,
+          "height": 30.87
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -301.35,
+          "top": 810.93,
+          "right": -239.12,
+          "bottom": 841.8,
+          "width": 62.23,
+          "height": 30.87
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "−1 000 F",
+        "message": "<div> \"−1 000 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -516.64,
+          "y": 929.78,
+          "width": 69.19,
+          "height": 33.2
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -516.64,
+          "top": 929.78,
+          "right": -447.45,
+          "bottom": 962.98,
+          "width": 69.19,
+          "height": 33.2
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Dépensé",
+        "message": "<div> \"Dépensé\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -308.16,
+          "y": 874.33,
+          "width": 97.08,
+          "height": 45.85
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -308.16,
+          "top": 874.33,
+          "right": -211.08,
+          "bottom": 920.18,
+          "width": 97.08,
+          "height": 45.85
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "−6 000 F",
+        "message": "<div> \"−6 000 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(8) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -489.08,
+          "y": 989,
+          "width": 74.66,
+          "height": 34.37
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -489.08,
+          "top": 989,
+          "right": -414.42,
+          "bottom": 1023.37,
+          "width": 74.66,
+          "height": 34.37
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Récupéré",
+        "message": "<div> \"Récupéré\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "selector": "#L-sum > div:nth-of-type(8) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -484.22,
+          "y": 1015.91,
+          "width": 61.21,
+          "height": 55.87
+        },
+        "time": 28.075,
+        "rect": {
+          "left": -484.22,
+          "top": 1015.91,
+          "right": -423.01,
+          "bottom": 1071.78,
+          "width": 61.21,
+          "height": 55.87
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "0 F",
+        "message": "<div> \"0 F\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.075,
+        "lastSeen": 28.075,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.075
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 1.872,
+        "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(5)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 283.39,
+          "top": 1207.1,
+          "right": 388.79,
+          "bottom": 1227.8,
+          "width": 105.4,
+          "height": 20.7
+        },
+        "containerSelector": "#cp1 > span:nth-of-type(1)",
+        "text": "Payer 2 500 F",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.78,
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 283.39,
+          "y": 1207.1,
+          "width": 105.4,
+          "height": 20.7
+        },
+        "firstSeen": 1.872,
+        "lastSeen": 1.872,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.872
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 6.023,
+        "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 327.74,
+          "top": 431.35,
+          "right": 442.83,
+          "bottom": 462.4,
+          "width": 115.09,
+          "height": 31.05
+        },
+        "containerSelector": "#L-done > div:nth-of-type(1) > div:nth-of-type(1)",
+        "text": "Paiement",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 327.74,
+          "y": 431.35,
+          "width": 115.09,
+          "height": 31.05
+        },
+        "firstSeen": 6.023,
+        "lastSeen": 6.023,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.023
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 6.023,
+        "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 407.09,
+          "top": 756.75,
+          "right": 673.15,
+          "bottom": 856.11,
+          "width": 266.06,
+          "height": 99.36
+        },
+        "containerSelector": "#L-done > div:nth-of-type(1) > div:nth-of-type(4)",
+        "text": "2 500 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 407.09,
+          "y": 756.75,
+          "width": 266.06,
+          "height": 99.36
+        },
+        "firstSeen": 6.023,
+        "lastSeen": 6.023,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.023
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 15.622,
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(5)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 239.61,
+          "top": 824.88,
+          "right": 426.58,
+          "bottom": 884.28,
+          "width": 186.97,
+          "height": 59.4
+        },
+        "containerSelector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(4)",
+        "text": "−2 500 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 239.61,
+          "y": 824.88,
+          "width": 186.97,
+          "height": 59.4
+        },
+        "firstSeen": 15.622,
+        "lastSeen": 15.622,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.622
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 15.622,
+        "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(6)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 254.02,
+          "top": 887.88,
+          "right": 412.17,
+          "bottom": 906.78,
+          "width": 158.15,
+          "height": 18.9
+        },
+        "containerSelector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(5)",
+        "text": "Chez Tonton Shawarma",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 254.02,
+          "y": 887.88,
+          "width": 158.15,
+          "height": 18.9
+        },
+        "firstSeen": 15.622,
+        "lastSeen": 15.622,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.622
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.127,
+        "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 182.2,
+          "top": 536.6,
+          "right": 265.6,
+          "bottom": 559.1,
+          "width": 83.4,
+          "height": 22.5
+        },
+        "containerSelector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(1)",
+        "text": "Paiement",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 182.2,
+          "y": 536.6,
+          "width": 83.4,
+          "height": 22.5
+        },
+        "firstSeen": 17.127,
+        "lastSeen": 17.127,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.127
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.127,
+        "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 253.33,
+          "top": 790.4,
+          "right": 418.87,
+          "bottom": 815.6,
+          "width": 165.54,
+          "height": 25.2
+        },
+        "containerSelector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(4)",
+        "text": "Paiement envoyé",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 253.33,
+          "y": 790.4,
+          "width": 165.54,
+          "height": 25.2
+        },
+        "firstSeen": 17.127,
+        "lastSeen": 17.127,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.127
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.127,
+        "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(5)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 242.61,
+          "top": 824.6,
+          "right": 429.59,
+          "bottom": 884,
+          "width": 186.98,
+          "height": 59.4
+        },
+        "containerSelector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(5)",
+        "text": "−2 500 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 242.61,
+          "y": 824.6,
+          "width": 186.98,
+          "height": 59.4
+        },
+        "firstSeen": 17.127,
+        "lastSeen": 17.127,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.127
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.127,
+        "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(6)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 261.96,
+          "top": 887.6,
+          "right": 410.22,
+          "bottom": 906.5,
+          "width": 148.26,
+          "height": 18.9
+        },
+        "containerSelector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(6)",
+        "text": "Fresh Cut Barbershop",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 261.96,
+          "y": 887.6,
+          "width": 148.26,
+          "height": 18.9
+        },
+        "firstSeen": 17.127,
+        "lastSeen": 17.127,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.127
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.127,
+        "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 196.6,
+          "top": 1010.9,
+          "right": 268.32,
+          "bottom": 1030.7,
+          "width": 71.72,
+          "height": 19.8
+        },
+        "containerSelector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1)",
+        "text": "Récupéré",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 196.6,
+          "y": 1010.9,
+          "width": 71.72,
+          "height": 19.8
+        },
+        "firstSeen": 17.127,
+        "lastSeen": 17.127,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.127
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.127,
+        "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 443.9,
+          "top": 1006.4,
+          "right": 475.6,
+          "bottom": 1033.4,
+          "width": 31.7,
+          "height": 27
+        },
+        "containerSelector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2)",
+        "text": "0 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 443.9,
+          "y": 1006.4,
+          "width": 31.7,
+          "height": 27
+        },
+        "firstSeen": 17.127,
+        "lastSeen": 17.127,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.127
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 18.445,
+        "selector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 182.2,
+          "top": 536.6,
+          "right": 265.6,
+          "bottom": 559.1,
+          "width": 83.4,
+          "height": 22.5
+        },
+        "containerSelector": "#L-sum > div:nth-of-type(1)",
+        "text": "Paiement",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 182.2,
+          "y": 536.6,
+          "width": 83.4,
+          "height": 22.5
+        },
+        "firstSeen": 18.445,
+        "lastSeen": 18.445,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.445
+        ]
+      }
+    ],
+    "duration": 33.69,
+    "samples": [
+      1.872,
+      5.615,
+      9.358,
+      13.102,
+      16.845,
+      20.588,
+      24.332,
+      28.075,
+      31.818,
+      33.657
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 31,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 2,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4.49:1; WCAG AA requires 4.5:1.",
+        "text": "Chez Tonton Shawarma",
+        "fg": "rgb(71,85,105)",
+        "bg": "rgb(192,200,211)",
+        "ratio": 4.49,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(70,84,104)",
+        "large": false,
+        "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": -265.072021484375,
+          "y": 915.7279052734375,
+          "width": 484.37994384765625,
+          "height": 26.08203125
+        },
+        "time": 9.358,
+        "times": [
+          9.358
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.872,
+      9.358,
+      16.845,
+      24.332,
+      31.818
+    ],
+    "checked": 39,
+    "passed": 38
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Chez Tonton Shawarma\" (3 words) is on screen 0.10 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Chez Tonton Shawarma",
+        "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 238.56,
+          "y": 1473.12,
+          "width": 184.63,
+          "height": 37.700000000000045
+        },
+        "time": 1.201,
+        "words": 3,
+        "seconds": 0.102,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 0.873,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.998,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.123,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.248,
+            "opacity": 1,
+            "heightPx": 38
+          },
+          {
+            "time": 1.373,
+            "opacity": 1,
+            "heightPx": 23
+          },
+          {
+            "time": 1.497,
+            "opacity": 1,
+            "heightPx": 22
+          },
+          {
+            "time": 1.622,
+            "opacity": 1,
+            "heightPx": 21
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 39 text elements stay under it for 0.5 s or more, the smallest \"Tokoin, Lomé\" at 13 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Tokoin, Lomé",
+        "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 240.91,
+          "y": 1507.98,
+          "width": 79.8,
+          "height": 23.45
+        },
+        "time": 1.248,
+        "times": [
+          1.248,
+          1.248,
+          1.248,
+          1.248,
+          1.248,
+          1.248,
+          1.373,
+          5.865,
+          5.865,
+          5.865,
+          5.865,
+          9.982,
+          15.597,
+          15.597,
+          15.597,
+          15.597,
+          15.597,
+          15.722,
+          15.722,
+          16.97,
+          16.97,
+          16.97,
+          16.97,
+          16.97,
+          18.093,
+          18.342,
+          18.342,
+          18.342,
+          22.834,
+          22.834,
+          24.082,
+          29.073,
+          29.073,
+          29.073,
+          29.073,
+          29.073,
+          29.073,
+          29.073,
+          29.073
+        ],
+        "fontPx": 12.6,
+        "floorPx": 28,
+        "seconds": 4.866,
+        "elements": [
+          {
+            "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Tokoin, Lomé",
+            "fontPx": 12.6,
+            "time": 1.248,
+            "seconds": 4.866
+          },
+          {
+            "selector": "#phL-sbl > span:nth-of-type(1)",
+            "text": "19:24",
+            "fontPx": 13.5,
+            "time": 1.248,
+            "seconds": 6.488
+          },
+          {
+            "selector": "#phR-sbl > span:nth-of-type(1)",
+            "text": "19:24",
+            "fontPx": 13.5,
+            "time": 1.248,
+            "seconds": 7.986
+          },
+          {
+            "selector": "#phR-sbd > span:nth-of-type(1)",
+            "text": "19:24",
+            "fontPx": 13.5,
+            "time": 24.082,
+            "seconds": 9.608
+          },
+          {
+            "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Montant",
+            "fontPx": 14.4,
+            "time": 1.248,
+            "seconds": 4.866
+          },
+          {
+            "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(6)",
+            "text": "Chez Tonton Shawarma",
+            "fontPx": 14.4,
+            "time": 5.865,
+            "seconds": 9.982
+          },
+          {
+            "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(6)",
+            "text": "Fresh Cut Barbershop",
+            "fontPx": 14.4,
+            "time": 15.597,
+            "seconds": 1.623
+          },
+          {
+            "selector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(6)",
+            "text": "Jus & Co",
+            "fontPx": 14.4,
+            "time": 16.97,
+            "seconds": 1.622
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "−2 500 F",
+            "fontPx": 14.4,
+            "time": 18.342,
+            "seconds": 5.865
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(4) > div:nth-of-type(2)",
+            "text": "−2 500 F",
+            "fontPx": 14.4,
+            "time": 18.342,
+            "seconds": 5.865
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "−1 000 F",
+            "fontPx": 14.4,
+            "time": 18.342,
+            "seconds": 5.865
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(2)",
+            "text": "Aujourd'hui",
+            "fontPx": 14.4,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Chez Tonton Shawarma",
+            "fontPx": 14.4,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "Fresh Cut Barbershop",
+            "fontPx": 14.4,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "Jus & Co",
+            "fontPx": 14.4,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1)",
+            "text": "Récupéré",
+            "fontPx": 15.3,
+            "time": 5.865,
+            "seconds": 1.871
+          },
+          {
+            "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1)",
+            "text": "Récupéré",
+            "fontPx": 15.3,
+            "time": 15.597,
+            "seconds": 1.623
+          },
+          {
+            "selector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(1)",
+            "text": "Récupéré",
+            "fontPx": 15.3,
+            "time": 16.97,
+            "seconds": 1.622
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(6)",
+            "text": "Dépensé",
+            "fontPx": 15.3,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(8) > div:nth-of-type(1)",
+            "text": "Récupéré",
+            "fontPx": 15.3,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#R-toast > div:nth-of-type(4)",
+            "text": "500 F · payé avec tes gains",
+            "fontPx": 16.15,
+            "time": 22.834,
+            "seconds": 1.248
+          },
+          {
+            "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Chez Tonton Shawarma",
+            "fontPx": 16.2,
+            "time": 1.248,
+            "seconds": 4.866
+          },
+          {
+            "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(5)",
+            "text": "Payer 2 500 F",
+            "fontPx": 16.2,
+            "time": 1.373,
+            "seconds": 4.741
+          },
+          {
+            "selector": "#L-pay > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Paiement",
+            "fontPx": 18,
+            "time": 1.248,
+            "seconds": 4.866
+          },
+          {
+            "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Paiement",
+            "fontPx": 18,
+            "time": 5.865,
+            "seconds": 1.871
+          },
+          {
+            "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Paiement",
+            "fontPx": 18,
+            "time": 15.597,
+            "seconds": 1.623
+          },
+          {
+            "selector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Paiement",
+            "fontPx": 18,
+            "time": 16.97,
+            "seconds": 1.622
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(1)",
+            "text": "Paiement",
+            "fontPx": 18,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#R-toast > div:nth-of-type(3)",
+            "text": "Forfait internet activé",
+            "fontPx": 18.46,
+            "time": 22.834,
+            "seconds": 1.248
+          },
+          {
+            "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Paiement envoyé",
+            "fontPx": 19.8,
+            "time": 5.865,
+            "seconds": 9.982
+          },
+          {
+            "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Paiement envoyé",
+            "fontPx": 19.8,
+            "time": 15.597,
+            "seconds": 1.623
+          },
+          {
+            "selector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "Paiement envoyé",
+            "fontPx": 19.8,
+            "time": 16.97,
+            "seconds": 1.622
+          },
+          {
+            "selector": "#L-done > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2)",
+            "text": "0 F",
+            "fontPx": 21.6,
+            "time": 9.982,
+            "seconds": 5.865
+          },
+          {
+            "selector": "#L-barb > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2)",
+            "text": "0 F",
+            "fontPx": 21.6,
+            "time": 15.597,
+            "seconds": 1.623
+          },
+          {
+            "selector": "#L-jus > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2)",
+            "text": "0 F",
+            "fontPx": 21.6,
+            "time": 16.97,
+            "seconds": 1.622
+          },
+          {
+            "selector": "#L-sum > div:nth-of-type(7)",
+            "text": "−6 000 F",
+            "fontPx": 21.6,
+            "time": 29.073,
+            "seconds": 4.617
+          },
+          {
+            "selector": "#note",
+            "text": "Aperçu de l'app · boutiques, taux et montants d'exemple",
+            "fontPx": 23.47,
+            "time": 15.722,
+            "seconds": 6.114
+          },
+          {
+            "selector": "#pillR > div:nth-of-type(1)",
+            "text": "Avec Bakko",
+            "fontPx": 23.95,
+            "time": 18.093,
+            "seconds": 3.743
+          },
+          {
+            "selector": "#pillL > div:nth-of-type(1)",
+            "text": "Sans Bakko",
+            "fontPx": 26,
+            "time": 15.722,
+            "seconds": 6.114
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Chez Tonton Shawarma\" (3 words) is on screen 0.10 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Chez Tonton Shawarma",
+        "selector": "#R-found > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 400.49,
+          "y": 846.01,
+          "width": 279.3399999999999,
+          "height": 30.850000000000023
+        },
+        "time": 9.6,
+        "words": 3,
+        "seconds": 0.102,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 9.234,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.358,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.608,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 9.733,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 9.857,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.982,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Chez Tonton Shawarma\" (3 words) is on screen 0.30 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Chez Tonton Shawarma",
+        "selector": "#L-sum > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 664.37,
+          "width": 64.69,
+          "height": 35.799999999999955
+        },
+        "time": 23.872,
+        "words": 3,
+        "seconds": 0.296,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 23.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.708,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.957,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 24.082,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 24.207,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.456,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Fresh Cut Barbershop\" (3 words) is on screen 0.27 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Fresh Cut Barbershop",
+        "selector": "#L-sum > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/film.html",
+        "bbox": {
+          "x": 0,
+          "y": 755.08,
+          "width": 54.79,
+          "height": 34.98000000000002
+        },
+        "time": 23.903,
+        "words": 3,
+        "seconds": 0.265,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 23.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.708,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.957,
+            "opacity": 1,
+            "heightPx": 35
+          },
+          {
+            "time": 24.082,
+            "opacity": 1,
+            "heightPx": 32
+          },
+          {
+            "time": 24.207,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.456,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 270
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

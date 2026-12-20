@@ -1,0 +1,32 @@
+[
+  {
+    "id": "w0",
+    "text": "Alors,",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "id": "w1",
+    "text": "le",
+    "start": 0.56,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "vrai",
+    "start": 0.72,
+    "end": 1.04
+  },
+  {
+    "id": "w3",
+    "text": "piège",
+    "start": 1.04,
+    "end": 1.44
+  },
+  {
+    "id": "w4",
+    "text": "?",
+    "start": 1.44,
+    "end": 1.52
+  }
+]

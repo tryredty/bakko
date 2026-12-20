@@ -1,0 +1,467 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 7 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\compositions\\phone3d.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 372 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\compositions\\phone3d.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s5-a2\" for opacity, filter between 3.75s and 3.79s.",
+        "selector": "#s5-a2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\compositions\\s5.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 10
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 45.38,
+    "samples": [
+      2.521,
+      7.563,
+      12.606,
+      17.648,
+      22.69,
+      27.732,
+      32.774,
+      37.817,
+      42.859,
+      45.347
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.521,
+      12.606,
+      22.69,
+      32.774,
+      42.859
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"bakko\" (1 word) is on screen 0.34 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "bakko",
+        "selector": "#s2-word",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 684.93,
+          "y": 370,
+          "width": 62.129999999999995,
+          "height": 280
+        },
+        "time": 8.968,
+        "words": 1,
+        "seconds": 0.335,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 8.602,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.727,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.852,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.976,
+            "opacity": 1,
+            "heightPx": 280
+          },
+          {
+            "time": 9.101,
+            "opacity": 1,
+            "heightPx": 280
+          },
+          {
+            "time": 9.226,
+            "opacity": 1,
+            "heightPx": 280
+          },
+          {
+            "time": 9.35,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.475,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.6,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"le QR Bakko posé à la caisse\" (7 words) is on screen 1.60 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "le QR Bakko posé à la caisse",
+        "selector": "#s3-s2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 140,
+          "y": 525.54,
+          "width": 540.05,
+          "height": 55
+        },
+        "time": 13.34,
+        "words": 7,
+        "seconds": 1.597,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 12.966,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.09,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.215,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.34,
+            "opacity": 0.72,
+            "heightPx": 55
+          },
+          {
+            "time": 13.464,
+            "opacity": 0.97,
+            "heightPx": 55
+          },
+          {
+            "time": 13.589,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 13.714,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.462,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.586,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.711,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.836,
+            "opacity": 0.98,
+            "heightPx": 55
+          },
+          {
+            "time": 14.96,
+            "opacity": 0.15,
+            "heightPx": 55
+          },
+          {
+            "time": 15.085,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.21,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"par le vendeur, en 2 secondes\" (6 words) is on screen 1.20 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "par le vendeur, en 2 secondes",
+        "selector": "#s3-s3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 140,
+          "y": 520.71,
+          "width": 563.8,
+          "height": 55
+        },
+        "time": 15.101,
+        "words": 6,
+        "seconds": 1.2,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 14.836,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.96,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.085,
+            "opacity": 0.4,
+            "heightPx": 55
+          },
+          {
+            "time": 15.21,
+            "opacity": 0.96,
+            "heightPx": 55
+          },
+          {
+            "time": 15.334,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 15.459,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 15.584,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 15.833,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 15.958,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.082,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.207,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.456,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.581,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Forfait appel\" (2 words) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Forfait appel",
+        "selector": "#s5-a2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 218,
+          "y": 701.73,
+          "width": 323.52,
+          "height": 71
+        },
+        "time": 22.869,
+        "words": 2,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 22.565,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.69,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.815,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.939,
+            "opacity": 0.93,
+            "heightPx": 71
+          },
+          {
+            "time": 23.064,
+            "opacity": 1,
+            "heightPx": 71
+          },
+          {
+            "time": 23.189,
+            "opacity": 0.95,
+            "heightPx": 71
+          },
+          {
+            "time": 23.313,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.438,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.563,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 364
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

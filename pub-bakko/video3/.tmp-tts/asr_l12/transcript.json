@@ -1,0 +1,32 @@
+[
+  {
+    "id": "w0",
+    "text": "Faut",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "déposer",
+    "start": 0.32,
+    "end": 0.64
+  },
+  {
+    "id": "w2",
+    "text": "de",
+    "start": 0.72,
+    "end": 0.8
+  },
+  {
+    "id": "w3",
+    "text": "l'argent",
+    "start": 0.8,
+    "end": 1.04
+  },
+  {
+    "id": "w4",
+    "text": "?",
+    "start": 1.04,
+    "end": 1.12
+  }
+]

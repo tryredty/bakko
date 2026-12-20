@@ -1,0 +1,68 @@
+[
+  {
+    "id": "w0",
+    "text": "Ouais,",
+    "start": 0.08,
+    "end": 0.8
+  },
+  {
+    "id": "w1",
+    "text": "mon",
+    "start": 0.8,
+    "end": 0.96
+  },
+  {
+    "id": "w2",
+    "text": "frère.",
+    "start": 0.96,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "Tu",
+    "start": 1.36,
+    "end": 1.52
+  },
+  {
+    "id": "w4",
+    "text": "sais",
+    "start": 1.52,
+    "end": 1.76
+  },
+  {
+    "id": "w5",
+    "text": "combien",
+    "start": 1.76,
+    "end": 2
+  },
+  {
+    "id": "w6",
+    "text": "t'as",
+    "start": 2,
+    "end": 2.24
+  },
+  {
+    "id": "w7",
+    "text": "dépensé",
+    "start": 2.32,
+    "end": 2.72
+  },
+  {
+    "id": "w8",
+    "text": "cette",
+    "start": 2.72,
+    "end": 2.88
+  },
+  {
+    "id": "w9",
+    "text": "année",
+    "start": 2.88,
+    "end": 3.04
+  },
+  {
+    "id": "w10",
+    "text": "?",
+    "start": 3.04,
+    "end": 3.12
+  }
+]

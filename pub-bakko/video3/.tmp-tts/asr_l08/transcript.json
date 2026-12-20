@@ -1,0 +1,44 @@
+[
+  {
+    "id": "w0",
+    "text": "Aïe",
+    "start": 0.16,
+    "end": 0.64
+  },
+  {
+    "id": "w1",
+    "text": "aïe",
+    "start": 0.72,
+    "end": 0.88
+  },
+  {
+    "id": "w2",
+    "text": "aïe,",
+    "start": 0.96,
+    "end": 1.36
+  },
+  {
+    "id": "w3",
+    "text": "tout",
+    "start": 1.36,
+    "end": 1.6
+  },
+  {
+    "id": "w4",
+    "text": "ça",
+    "start": 1.6,
+    "end": 1.76
+  },
+  {
+    "id": "w5",
+    "text": "parti",
+    "start": 1.92,
+    "end": 2.16
+  },
+  {
+    "id": "w6",
+    "text": "!",
+    "start": 2.48,
+    "end": 2.72
+  }
+]

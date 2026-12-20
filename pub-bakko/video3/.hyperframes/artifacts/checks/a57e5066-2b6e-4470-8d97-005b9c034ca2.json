@@ -1,0 +1,329 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/piece-500.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#p2-n",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p2.html",
+        "bbox": {
+          "x": 121.83,
+          "y": -1237.02,
+          "width": 619.9,
+          "height": 251.04
+        },
+        "time": 17.64,
+        "rect": {
+          "left": 121.83,
+          "top": -1237.02,
+          "right": 741.73,
+          "bottom": -985.98,
+          "width": 619.9,
+          "height": 251.04
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "912 500 F",
+        "message": "<div> \"912 500 F\" is outside the safe area: TikTok (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.64,
+        "lastSeen": 17.64,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.64
+        ]
+      },
+      {
+        "selector": "#p2-nl",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p2.html",
+        "bbox": {
+          "x": 127.17,
+          "y": -1046.21,
+          "width": 345.66,
+          "height": 115.42
+        },
+        "time": 17.64,
+        "rect": {
+          "left": 127.17,
+          "top": -1046.21,
+          "right": 472.83,
+          "bottom": -930.79,
+          "width": 345.66,
+          "height": 115.42
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "partis en un an.",
+        "message": "<div> \"partis en un an.\" is outside the safe area: TikTok (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.64,
+        "lastSeen": 17.64,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.64
+        ]
+      },
+      {
+        "selector": "#p2-r",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p2.html",
+        "bbox": {
+          "x": 124.93,
+          "y": -934.9,
+          "width": 289.84,
+          "height": 145.8
+        },
+        "time": 17.64,
+        "rect": {
+          "left": 124.93,
+          "top": -934.9,
+          "right": 414.77,
+          "bottom": -789.1,
+          "width": 289.84,
+          "height": 145.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Récupéré :",
+        "message": "<div> \"Récupéré :\" is outside the safe area: TikTok (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.64,
+        "lastSeen": 17.64,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.64
+        ]
+      },
+      {
+        "selector": "#p2-z",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p2.html",
+        "bbox": {
+          "x": 125.71,
+          "y": -891.37,
+          "width": 339.54,
+          "height": 335.75
+        },
+        "time": 17.64,
+        "rect": {
+          "left": 125.71,
+          "top": -891.37,
+          "right": 465.25,
+          "bottom": -555.62,
+          "width": 339.54,
+          "height": 335.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "0 F",
+        "message": "<div> \"0 F\" is outside the safe area: TikTok (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.64,
+        "lastSeen": 17.64,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.64
+        ]
+      }
+    ],
+    "duration": 35.28,
+    "samples": [
+      1.96,
+      5.88,
+      9.8,
+      13.72,
+      17.64,
+      21.56,
+      25.48,
+      29.4,
+      33.32,
+      35.247
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.96,
+      9.8,
+      17.64,
+      25.48,
+      33.32
+    ],
+    "checked": 21,
+    "passed": 21
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 283
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

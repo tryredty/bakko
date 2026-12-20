@@ -1,0 +1,753 @@
+{
+ "tts_provider": "gemini",
+ "model": "gemini-3.8-flash-lite-tts",
+ "voice": "Sulafat",
+ "single_take": true,
+ "gaps": {
+  "l01": 0.35,
+  "l02": 0.0,
+  "l03": 0.0,
+  "l04": 0.0,
+  "l05": 0.0,
+  "l06": 0.0,
+  "l07": 0.0,
+  "l08": 0.0,
+  "l09": 0.0,
+  "l10": 0.0,
+  "l11": 0.0,
+  "l12": 0.0,
+  "l13": 0.0,
+  "l14": 0.0
+ },
+ "voices": [
+  {
+   "id": "l01",
+   "path": "assets/voice/l01.wav",
+   "words": [
+    {
+     "text": "À",
+     "start": 0.103,
+     "end": 0.312
+    },
+    {
+     "text": "Lomé,",
+     "start": 0.312,
+     "end": 0.944
+    },
+    {
+     "text": "chaque",
+     "start": 0.944,
+     "end": 1.284
+    },
+    {
+     "text": "jour,",
+     "start": 1.284,
+     "end": 1.526
+    },
+    {
+     "text": "tu",
+     "start": 1.526,
+     "end": 1.672
+    },
+    {
+     "text": "dépenses.",
+     "start": 1.672,
+     "end": 2.161
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "path": "assets/voice/l02.wav",
+   "words": [
+    {
+     "text": "Un",
+     "start": 0.054,
+     "end": 0.2
+    },
+    {
+     "text": "shawarma.",
+     "start": 0.2,
+     "end": 0.638
+    },
+    {
+     "text": "Une",
+     "start": 0.638,
+     "end": 0.832
+    },
+    {
+     "text": "coupe",
+     "start": 0.832,
+     "end": 1.124
+    },
+    {
+     "text": "chez",
+     "start": 1.124,
+     "end": 1.367
+    },
+    {
+     "text": "le",
+     "start": 1.367,
+     "end": 1.513
+    },
+    {
+     "text": "barbier.",
+     "start": 1.513,
+     "end": 1.902
+    },
+    {
+     "text": "Des",
+     "start": 1.902,
+     "end": 2.097
+    },
+    {
+     "text": "baskets.",
+     "start": 2.097,
+     "end": 3.126
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "path": "assets/voice/l03.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0.052,
+     "end": 0.181
+    },
+    {
+     "text": "cet",
+     "start": 0.181,
+     "end": 0.353
+    },
+    {
+     "text": "argent…",
+     "start": 0.353,
+     "end": 0.907
+    },
+    {
+     "text": "il",
+     "start": 0.907,
+     "end": 1.074
+    },
+    {
+     "text": "part.",
+     "start": 1.074,
+     "end": 1.502
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "path": "assets/voice/l04.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0.15,
+     "end": 0.293
+    },
+    {
+     "text": "s'il",
+     "start": 0.293,
+     "end": 0.484
+    },
+    {
+     "text": "revenait",
+     "start": 0.484,
+     "end": 1.066
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "path": "assets/voice/l05.wav",
+   "words": [
+    {
+     "text": "Voici",
+     "start": 0.151,
+     "end": 0.575
+    },
+    {
+     "text": "Bakko",
+     "start": 0.575,
+     "end": 1.277
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "path": "assets/voice/l06.wav",
+   "words": [
+    {
+     "text": "Tu",
+     "start": 0.279,
+     "end": 0.383
+    },
+    {
+     "text": "paies",
+     "start": 0.383,
+     "end": 0.591
+    },
+    {
+     "text": "comme",
+     "start": 0.591,
+     "end": 0.799
+    },
+    {
+     "text": "d'habitude",
+     "start": 0.799,
+     "end": 1.414
+    },
+    {
+     "text": "en",
+     "start": 1.414,
+     "end": 1.489
+    },
+    {
+     "text": "espèces,",
+     "start": 1.489,
+     "end": 1.762
+    },
+    {
+     "text": "Mixx",
+     "start": 1.762,
+     "end": 2.146
+    },
+    {
+     "text": "ou",
+     "start": 2.146,
+     "end": 2.376
+    },
+    {
+     "text": "Flooz.",
+     "start": 2.376,
+     "end": 3.186
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "path": "assets/voice/l07.wav",
+   "words": [
+    {
+     "text": "Tu",
+     "start": 0.104,
+     "end": 0.26
+    },
+    {
+     "text": "scannes",
+     "start": 0.26,
+     "end": 0.677
+    },
+    {
+     "text": "le",
+     "start": 0.677,
+     "end": 0.834
+    },
+    {
+     "text": "QR",
+     "start": 0.834,
+     "end": 0.99
+    },
+    {
+     "text": "Bakko",
+     "start": 0.99,
+     "end": 1.303
+    },
+    {
+     "text": "à",
+     "start": 1.303,
+     "end": 1.407
+    },
+    {
+     "text": "la",
+     "start": 1.407,
+     "end": 1.563
+    },
+    {
+     "text": "caisse.",
+     "start": 1.563,
+     "end": 2.076
+    },
+    {
+     "text": "Le",
+     "start": 2.076,
+     "end": 2.223
+    },
+    {
+     "text": "vendeur",
+     "start": 2.223,
+     "end": 2.614
+    },
+    {
+     "text": "valide",
+     "start": 2.614,
+     "end": 2.956
+    },
+    {
+     "text": "en",
+     "start": 2.956,
+     "end": 3.103
+    },
+    {
+     "text": "deux",
+     "start": 3.103,
+     "end": 3.348
+    },
+    {
+     "text": "secondes.",
+     "start": 3.348,
+     "end": 3.906
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "path": "assets/voice/l08.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0.118,
+     "end": 0.225
+    },
+    {
+     "text": "une",
+     "start": 0.225,
+     "end": 0.367
+    },
+    {
+     "text": "partie",
+     "start": 0.367,
+     "end": 0.617
+    },
+    {
+     "text": "de",
+     "start": 0.617,
+     "end": 0.833
+    },
+    {
+     "text": "ton",
+     "start": 0.833,
+     "end": 1.052
+    },
+    {
+     "text": "argent",
+     "start": 1.052,
+     "end": 1.435
+    },
+    {
+     "text": "revient",
+     "start": 1.435,
+     "end": 1.874
+    },
+    {
+     "text": "sur",
+     "start": 1.874,
+     "end": 2.093
+    },
+    {
+     "text": "ton",
+     "start": 2.093,
+     "end": 2.312
+    },
+    {
+     "text": "téléphone",
+     "start": 2.312,
+     "end": 3.041
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "path": "assets/voice/l09.wav",
+   "words": [
+    {
+     "text": "Dès",
+     "start": 0.181,
+     "end": 0.391
+    },
+    {
+     "text": "deux",
+     "start": 0.391,
+     "end": 0.653
+    },
+    {
+     "text": "cents",
+     "start": 0.653,
+     "end": 0.967
+    },
+    {
+     "text": "francs,",
+     "start": 0.967,
+     "end": 1.561
+    },
+    {
+     "text": "transforme-le",
+     "start": 1.561,
+     "end": 2.149
+    },
+    {
+     "text": "en",
+     "start": 2.149,
+     "end": 2.285
+    },
+    {
+     "text": "forfait",
+     "start": 2.285,
+     "end": 2.646
+    },
+    {
+     "text": "internet",
+     "start": 2.646,
+     "end": 3.053
+    },
+    {
+     "text": "ou",
+     "start": 3.053,
+     "end": 3.189
+    },
+    {
+     "text": "appel.",
+     "start": 3.189,
+     "end": 3.548
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "path": "assets/voice/l10.wav",
+   "words": [
+    {
+     "text": "Dès",
+     "start": 0.087,
+     "end": 0.299
+    },
+    {
+     "text": "deux",
+     "start": 0.299,
+     "end": 0.565
+    },
+    {
+     "text": "mille,",
+     "start": 0.565,
+     "end": 0.883
+    },
+    {
+     "text": "retire-le",
+     "start": 0.883,
+     "end": 1.361
+    },
+    {
+     "text": "sur",
+     "start": 1.361,
+     "end": 1.574
+    },
+    {
+     "text": "Mixx",
+     "start": 1.574,
+     "end": 1.839
+    },
+    {
+     "text": "ou",
+     "start": 1.839,
+     "end": 1.999
+    },
+    {
+     "text": "Flooz.",
+     "start": 1.999,
+     "end": 2.52
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "path": "assets/voice/l11.wav",
+   "words": [
+    {
+     "text": "C'est",
+     "start": 0.203,
+     "end": 0.448
+    },
+    {
+     "text": "gratuit.",
+     "start": 0.448,
+     "end": 1.162
+    },
+    {
+     "text": "Et",
+     "start": 1.162,
+     "end": 1.306
+    },
+    {
+     "text": "ça",
+     "start": 1.306,
+     "end": 1.449
+    },
+    {
+     "text": "marche",
+     "start": 1.449,
+     "end": 1.785
+    },
+    {
+     "text": "même",
+     "start": 1.785,
+     "end": 2.025
+    },
+    {
+     "text": "en",
+     "start": 2.025,
+     "end": 2.169
+    },
+    {
+     "text": "espèces",
+     "start": 2.169,
+     "end": 3.124
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "path": "assets/voice/l12.wav",
+   "words": [
+    {
+     "text": "L'appli",
+     "start": 0.054,
+     "end": 0.381
+    },
+    {
+     "text": "arrive",
+     "start": 0.381,
+     "end": 0.708
+    },
+    {
+     "text": "bientôt",
+     "start": 0.708,
+     "end": 1.082
+    },
+    {
+     "text": "à",
+     "start": 1.082,
+     "end": 1.175
+    },
+    {
+     "text": "Lomé,",
+     "start": 1.175,
+     "end": 1.706
+    },
+    {
+     "text": "mais",
+     "start": 1.706,
+     "end": 1.874
+    },
+    {
+     "text": "il",
+     "start": 1.874,
+     "end": 1.975
+    },
+    {
+     "text": "n'y",
+     "start": 1.975,
+     "end": 2.076
+    },
+    {
+     "text": "a",
+     "start": 2.076,
+     "end": 2.143
+    },
+    {
+     "text": "que",
+     "start": 2.143,
+     "end": 2.278
+    },
+    {
+     "text": "cinq",
+     "start": 2.278,
+     "end": 2.446
+    },
+    {
+     "text": "cents",
+     "start": 2.446,
+     "end": 2.648
+    },
+    {
+     "text": "places",
+     "start": 2.648,
+     "end": 2.883
+    },
+    {
+     "text": "pour",
+     "start": 2.883,
+     "end": 3.051
+    },
+    {
+     "text": "le",
+     "start": 3.051,
+     "end": 3.152
+    },
+    {
+     "text": "lancement.",
+     "start": 3.152,
+     "end": 4.036
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "path": "assets/voice/l13.wav",
+   "words": [
+    {
+     "text": "Inscris-toi",
+     "start": 0.069,
+     "end": 0.524
+    },
+    {
+     "text": "sur",
+     "start": 0.524,
+     "end": 0.69
+    },
+    {
+     "text": "la",
+     "start": 0.69,
+     "end": 0.814
+    },
+    {
+     "text": "liste",
+     "start": 0.814,
+     "end": 1.062
+    },
+    {
+     "text": "d'attente",
+     "start": 1.062,
+     "end": 1.66
+    },
+    {
+     "text": "tu",
+     "start": 1.66,
+     "end": 1.776
+    },
+    {
+     "text": "reçois",
+     "start": 1.776,
+     "end": 2.048
+    },
+    {
+     "text": "cinq",
+     "start": 2.048,
+     "end": 2.242
+    },
+    {
+     "text": "cents",
+     "start": 2.242,
+     "end": 2.474
+    },
+    {
+     "text": "francs",
+     "start": 2.474,
+     "end": 2.746
+    },
+    {
+     "text": "de",
+     "start": 2.746,
+     "end": 2.862
+    },
+    {
+     "text": "bonus",
+     "start": 2.862,
+     "end": 3.095
+    },
+    {
+     "text": "de",
+     "start": 3.095,
+     "end": 3.211
+    },
+    {
+     "text": "départ,",
+     "start": 3.211,
+     "end": 3.722
+    },
+    {
+     "text": "débloqués",
+     "start": 3.722,
+     "end": 4.146
+    },
+    {
+     "text": "dès",
+     "start": 4.146,
+     "end": 4.316
+    },
+    {
+     "text": "ton",
+     "start": 4.316,
+     "end": 4.485
+    },
+    {
+     "text": "premier",
+     "start": 4.485,
+     "end": 4.825
+    },
+    {
+     "text": "achat.",
+     "start": 4.825,
+     "end": 5.751
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "path": "assets/voice/l14.wav",
+   "words": [
+    {
+     "text": "Bakko.",
+     "start": 0.043,
+     "end": 0.878
+    },
+    {
+     "text": "Ton",
+     "start": 0.878,
+     "end": 1.076
+    },
+    {
+     "text": "argent",
+     "start": 1.076,
+     "end": 1.423
+    },
+    {
+     "text": "revient.",
+     "start": 1.423,
+     "end": 2.127
+    },
+    {
+     "text": "Inscris-toi",
+     "start": 2.127,
+     "end": 2.635
+    },
+    {
+     "text": "vite",
+     "start": 2.635,
+     "end": 2.865
+    },
+    {
+     "text": "sur",
+     "start": 2.865,
+     "end": 3.05
+    },
+    {
+     "text": "bakko",
+     "start": 3.05,
+     "end": 3.698
+    },
+    {
+     "text": "point",
+     "start": 3.698,
+     "end": 3.993
+    },
+    {
+     "text": "win",
+     "start": 3.993,
+     "end": 4.19
+    }
+   ]
+  }
+ ]
+}

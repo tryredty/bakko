@@ -1,0 +1,23 @@
+{
+  "provider": "gemini",
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Sulafat",
+  "lang": "fr",
+  "style": "Voix off de publicité tech, en français, accent neutre. Chaleureuse, souriante, naturelle comme si tu parlais à un ami. Rythme posé, phrases bien articulées, aucun ton commercial forcé.",
+  "lines": [
+    { "id": "g01", "text": "À Lomé, chaque jour, tu dépenses." },
+    { "id": "g02", "text": "Le shawarma. La coupe chez le barbier. Les baskets." },
+    { "id": "g03", "text": "Et cet argent… il part.", "style": "Plus bas, un brin de regret, pause avant « il part »." },
+    { "id": "g04", "text": "Et s'il revenait ?", "style": "Intrigué, presque complice, question légère." },
+    { "id": "g05", "text": "Voici Bakko.", "style": "Révélation, sourire dans la voix, assuré." },
+    { "id": "g06", "text": "Tu paies comme d'habitude : en espèces, Mixx ou Flooz." },
+    { "id": "g07", "text": "Tu scannes le QR Bakko à la caisse. Le vendeur valide en deux secondes." },
+    { "id": "g08", "text": "Et une partie de ton argent revient sur ton téléphone.", "style": "Satisfaction, sourire, appuie légèrement sur « revient »." },
+    { "id": "g09", "text": "Dès deux cents francs, transforme-le en forfait internet ou appel." },
+    { "id": "g10", "text": "Dès deux mille, retire-le sur Mixx ou Flooz." },
+    { "id": "g11", "text": "C'est gratuit. Et ça marche même en espèces." },
+    { "id": "g12", "text": "L'application arrive bientôt. Inscris-toi sur la liste d'attente : seulement cinq cents places, avec cinq cents francs offerts au lancement.", "style": "Enthousiaste mais posé, sentiment d'exclusivité, bien détacher « cinq cents places »." },
+    { "id": "g13", "text": "Bakko. Ton argent revient. Inscris-toi sur bakko point win.", "style": "Signature de marque, confiant et chaleureux, finir sur un sourire." }
+  ],
+  "bgm": { "mode": "none" }
+}

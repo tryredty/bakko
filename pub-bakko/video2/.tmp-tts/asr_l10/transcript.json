@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w0",
+    "text": "Plus",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "de",
+    "start": 0.32,
+    "end": 0.48
+  },
+  {
+    "id": "w2",
+    "text": "la",
+    "start": 0.48,
+    "end": 0.56
+  },
+  {
+    "id": "w3",
+    "text": "moitié",
+    "start": 0.56,
+    "end": 0.88
+  },
+  {
+    "id": "w4",
+    "text": "des",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "id": "w5",
+    "text": "places",
+    "start": 1.04,
+    "end": 1.28
+  },
+  {
+    "id": "w6",
+    "text": "sont",
+    "start": 1.28,
+    "end": 1.44
+  },
+  {
+    "id": "w7",
+    "text": "déjà",
+    "start": 1.44,
+    "end": 1.68
+  },
+  {
+    "id": "w8",
+    "text": "prises.",
+    "start": 1.68,
+    "end": 1.92
+  }
+]

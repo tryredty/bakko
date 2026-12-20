@@ -1,0 +1,7 @@
+{
+  "1-monument.jpg":     { "message": "argent",      "cadrage_carre": "50% 28%", "cadrage_story": "50% 20%" },
+  "2-shawarma-qr.jpg":  { "message": "scan",        "cadrage_carre": "50% 38%", "cadrage_story": "50% 30%" },
+  "3-amis-campus.jpg":  { "message": "fondateurs",  "cadrage_carre": "50% 32%", "cadrage_story": "50% 25%" },
+  "4-barbier.jpg":      { "message": "coupe",       "cadrage_carre": "50% 30%", "cadrage_story": "50% 22%" },
+  "5-commercante.jpg":  { "message": "commercants", "cadrage_carre": "50% 25%", "cadrage_story": "50% 18%" }
+}

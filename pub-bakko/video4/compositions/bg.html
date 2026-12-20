@@ -1,0 +1,101 @@
+<template>
+<style>
+  @font-face { font-family: 'Plus Jakarta Sans'; src: url('assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');
+               font-weight: 200 800; }
+
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .sticker { position:absolute; font-weight:900; letter-spacing:-.04em; line-height:1; white-space:nowrap; padding:14px 30px 20px;
+              border-radius:26px; box-shadow:0 18px 30px rgba(15,23,42,.24); }
+  .pill { position:absolute; border-radius:999px; font-weight:800; white-space:nowrap; letter-spacing:-.02em; }
+</style>
+<div id="root" data-composition-id="bg" data-width="1080" data-height="1920">
+<div id="bg-stage" class="stage" data-layout-allow-overflow>
+
+  <div id="bg-col" class="abs" style="left:0;top:0;width:1080px;height:1920px;background:#F8FAFC"></div>
+  <div id="bg-l" class="abs" style="left:0;top:0;width:540px;height:1920px;background:#E2E6EC"></div>
+  <div id="bg-r" class="abs" style="left:540px;top:0;width:540px;height:1920px;background:#DDF7E8"></div>
+  <div id="bg-green" class="abs" data-layout-allow-overflow style="left:-756px;top:-618px;width:3000px;height:3000px;border-radius:50%;background:#00D26A"></div>
+  <div id="bg-dots" class="abs" style="left:-160px;top:-160px;width:1400px;height:2240px;
+       background-image:radial-gradient(circle, rgba(15,23,42,.09) 0 5px, transparent 6px);background-size:64px 64px"></div>
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#bg-l", "#bg-r"], { opacity: 0 });
+  gsap.set("#bg-green", { scale: 0 });
+  tl.to(["#bg-l", "#bg-r"], { opacity: 1, duration: 0.3, ease: "power2.out" }, 1.496);
+  tl.to("#bg-green", { scale: 1, duration: 0.45, ease: "expo.out" }, 22.306);
+  tl.to("#bg-green", { opacity: 0, duration: 0.3, ease: "power2.inOut" }, 34.009);
+  gsap.set("#bg-dots", { x: 0, y: 0, scale: 1 });
+  tl.to("#bg-dots", { x: -64, y: -64, duration: 39.03, ease: "none" }, 0);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 0.493);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 1.029);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 1.564);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 2.100);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 2.636);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 3.172);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 3.707);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 4.243);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 4.779);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 5.314);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 5.850);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 6.386);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 11.412);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 11.948);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 12.483);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 13.019);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 13.555);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 14.091);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 14.626);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 15.162);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 15.698);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 16.233);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 16.769);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 17.305);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 17.841);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 18.376);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 18.912);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 19.448);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 19.983);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 20.519);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 21.055);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 21.591);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 22.126);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 22.662);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 23.198);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 23.733);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 24.269);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 24.805);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 25.341);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 25.876);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 26.412);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 26.948);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 27.483);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 28.019);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 28.555);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 29.091);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 29.626);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 30.162);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 30.698);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 31.233);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 31.769);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 32.305);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 32.841);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 33.376);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 33.912);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 34.448);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 34.983);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 35.519);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 36.055);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 36.591);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 37.126);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 37.662);
+  tl.fromTo("#bg-dots", { scale: 1.04 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 38.198);
+  tl.fromTo("#bg-dots", { scale: 1.018 }, { scale: 1, duration: 0.455, ease: "power2.out", immediateRender: false }, 38.733);
+
+  window.__timelines["bg"] = tl;
+</script>
+</template>

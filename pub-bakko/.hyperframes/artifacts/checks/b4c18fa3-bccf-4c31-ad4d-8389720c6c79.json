@@ -1,0 +1,1688 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\compositions\\s4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 3 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\compositions\\s5.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\compositions\\s8.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 6,
+    "warningCount": 0,
+    "infoCount": 18,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 20.589,
+        "selector": "#s3-ph-cam > div:nth-of-type(5)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1275.17,
+          "top": 730,
+          "right": 1584.83,
+          "bottom": 763,
+          "width": 309.66,
+          "height": 33
+        },
+        "containerSelector": "#s3-ph-oktxt",
+        "text": "ou tape le code à 4 chiffres",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 1275.17,
+          "y": 730,
+          "width": 309.66,
+          "height": 33
+        },
+        "firstSeen": 20.589,
+        "lastSeen": 21.606,
+        "occurrences": 5,
+        "heldMs": 1017.000000000003,
+        "times": [
+          20.589,
+          20.844,
+          21.098,
+          21.352,
+          21.606
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 23.131,
+        "selector": "#s4-ph-ok > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1292.74,
+          "top": 347.46,
+          "right": 1567.26,
+          "bottom": 458.38,
+          "width": 274.52,
+          "height": 110.92
+        },
+        "containerSelector": "#s4-ph-cash > div:nth-of-type(2)",
+        "text": "1 000 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 1292.74,
+          "y": 347.46,
+          "width": 274.52,
+          "height": 110.92
+        },
+        "firstSeen": 23.131,
+        "lastSeen": 24.911,
+        "occurrences": 8,
+        "heldMs": 1780.0000000000011,
+        "times": [
+          23.131,
+          23.385,
+          23.64,
+          23.894,
+          24.148,
+          24.402,
+          24.656,
+          24.911
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 23.385,
+        "selector": "#s4-ph-ok > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1318,
+          "top": 197,
+          "right": 1403.52,
+          "bottom": 235,
+          "width": 85.52,
+          "height": 38
+        },
+        "containerSelector": "#s4-ph-cash > div:nth-of-type(1)",
+        "text": "bakko",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 1318,
+          "y": 197,
+          "width": 85.52,
+          "height": 38
+        },
+        "firstSeen": 23.385,
+        "lastSeen": 24.911,
+        "occurrences": 7,
+        "heldMs": 1525.9999999999998,
+        "times": [
+          23.385,
+          23.64,
+          23.894,
+          24.148,
+          24.402,
+          24.656,
+          24.911
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1318,
+          "top": 197,
+          "right": 1403.52,
+          "bottom": 235,
+          "width": 85.52,
+          "height": 38
+        },
+        "containerSelector": "#s5-ph-conv > div:nth-of-type(1)",
+        "text": "bakko",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1318,
+          "y": 197,
+          "width": 85.52,
+          "height": 38
+        },
+        "firstSeen": 25.927,
+        "lastSeen": 31.774,
+        "occurrences": 25,
+        "heldMs": 5847.000000000001,
+        "times": [
+          25.927,
+          26.182,
+          26.436,
+          26.69,
+          26.944,
+          27.198,
+          27.453,
+          27.707,
+          27.806,
+          27.961,
+          28.215,
+          28.469,
+          28.723,
+          28.978,
+          29.232,
+          29.486,
+          29.74,
+          29.994,
+          30.249,
+          30.503,
+          30.757,
+          31.011,
+          31.265,
+          31.52,
+          31.774
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1329.17,
+          "top": 374,
+          "right": 1530.81,
+          "bottom": 412,
+          "width": 201.64,
+          "height": 38
+        },
+        "containerSelector": "#s5-ph-conv > div:nth-of-type(3)",
+        "text": "Cashback reçu",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1329.17,
+          "y": 374,
+          "width": 201.64,
+          "height": 38
+        },
+        "firstSeen": 25.927,
+        "lastSeen": 31.774,
+        "occurrences": 25,
+        "heldMs": 5847.000000000001,
+        "times": [
+          25.927,
+          26.182,
+          26.436,
+          26.69,
+          26.944,
+          27.198,
+          27.453,
+          27.707,
+          27.806,
+          27.961,
+          28.215,
+          28.469,
+          28.723,
+          28.978,
+          29.232,
+          29.486,
+          29.74,
+          29.994,
+          30.249,
+          30.503,
+          30.757,
+          31.011,
+          31.265,
+          31.52,
+          31.774
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1287.55,
+          "top": 424,
+          "right": 1572.44,
+          "bottom": 575,
+          "width": 284.89,
+          "height": 151
+        },
+        "containerSelector": "#s5-ph-r1 > div:nth-of-type(1) > div:nth-of-type(1)",
+        "text": "+50 F",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1287.55,
+          "y": 424,
+          "width": 284.89,
+          "height": 151
+        },
+        "firstSeen": 25.927,
+        "lastSeen": 31.774,
+        "occurrences": 25,
+        "heldMs": 5847.000000000001,
+        "times": [
+          25.927,
+          26.182,
+          26.436,
+          26.69,
+          26.944,
+          27.198,
+          27.453,
+          27.707,
+          27.806,
+          27.961,
+          28.215,
+          28.469,
+          28.723,
+          28.978,
+          29.232,
+          29.486,
+          29.74,
+          29.994,
+          30.249,
+          30.503,
+          30.757,
+          31.011,
+          31.265,
+          31.52,
+          31.774
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.528,
+        "selector": "#s1-p1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1079.41,
+          "top": 1020.82,
+          "right": 1780.59,
+          "bottom": 1982.45,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "containerSelector": "#s1-panel",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1079.41,
+          "top": 59.18,
+          "right": 1780.59,
+          "bottom": 1020.82,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "overflow": {
+          "bottom": 961.63
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 1079.41,
+          "y": 1020.82,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "firstSeen": 2.528,
+        "lastSeen": 2.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.528
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.528,
+        "selector": "#s1-p2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1079.41,
+          "top": 1020.82,
+          "right": 1780.59,
+          "bottom": 1982.45,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "containerSelector": "#s1-panel",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1079.41,
+          "top": 59.18,
+          "right": 1780.59,
+          "bottom": 1020.82,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "overflow": {
+          "bottom": 961.63
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 1079.41,
+          "y": 1020.82,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "firstSeen": 2.528,
+        "lastSeen": 2.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.528
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.528,
+        "selector": "#s1-p3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1079.41,
+          "top": 1020.82,
+          "right": 1780.59,
+          "bottom": 1982.45,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "containerSelector": "#s1-panel",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1079.41,
+          "top": 59.18,
+          "right": 1780.59,
+          "bottom": 1020.82,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "overflow": {
+          "bottom": 961.63
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 1079.41,
+          "y": 1020.82,
+          "width": 701.19,
+          "height": 961.63
+        },
+        "firstSeen": 2.528,
+        "lastSeen": 2.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.528
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 9.405,
+        "selector": "#s1-hero > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1744.44,
+          "top": 0,
+          "right": 1876.05,
+          "bottom": 47.44,
+          "width": 131.61,
+          "height": 47.44
+        },
+        "containerSelector": "#s1-hero > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "text": "1000",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 1744.44,
+          "y": 0,
+          "width": 131.61,
+          "height": 47.44
+        },
+        "firstSeen": 9.405,
+        "lastSeen": 9.405,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.405
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 12.639,
+        "selector": "#s2-word",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 693.28,
+          "top": 333,
+          "right": 1449.28,
+          "bottom": 686,
+          "width": 756,
+          "height": 353
+        },
+        "containerSelector": "#s2-logo",
+        "text": "bakko",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.11,
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 693.28,
+          "y": 333,
+          "width": 756,
+          "height": 353
+        },
+        "firstSeen": 12.639,
+        "lastSeen": 12.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.639
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 17.694,
+        "selector": "#s3-ph-cam > div:nth-of-type(4)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1293.64,
+          "top": 1684,
+          "right": 1566.34,
+          "bottom": 1722,
+          "width": 272.7,
+          "height": 38
+        },
+        "containerSelector": "#root",
+        "text": "Scanne le QR Bakko",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 642
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 1293.64,
+          "y": 1684,
+          "width": 272.7,
+          "height": 38
+        },
+        "firstSeen": 17.694,
+        "lastSeen": 17.694,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.694
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 17.694,
+        "selector": "#s3-ph-cam > div:nth-of-type(5)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1275.17,
+          "top": 1730,
+          "right": 1584.83,
+          "bottom": 1763,
+          "width": 309.66,
+          "height": 33
+        },
+        "containerSelector": "#root",
+        "text": "ou tape le code à 4 chiffres",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 683
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 1275.17,
+          "y": 1730,
+          "width": 309.66,
+          "height": 33
+        },
+        "firstSeen": 17.694,
+        "lastSeen": 17.694,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.694
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 17.694,
+        "selector": "#s3-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 677.49,
+          "top": -476.9,
+          "right": 1928.88,
+          "bottom": 1239.3,
+          "width": 1251.39,
+          "height": 1716.19
+        },
+        "containerSelector": "#s3-panel",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1080,
+          "top": 60,
+          "right": 1780,
+          "bottom": 1020,
+          "width": 700,
+          "height": 960
+        },
+        "overflow": {
+          "left": 402.51,
+          "right": 148.88,
+          "top": 536.9,
+          "bottom": 219.3
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 677.49,
+          "y": -476.9,
+          "width": 1251.39,
+          "height": 1716.19
+        },
+        "firstSeen": 17.694,
+        "lastSeen": 17.694,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.694
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 22.75,
+        "selector": "#s4-bill > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -222.75,
+          "top": -134.98,
+          "right": -29.64,
+          "bottom": 13.18,
+          "width": 193.11,
+          "height": 148.16
+        },
+        "containerSelector": "#root",
+        "text": "1000",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 222.75,
+          "top": 134.98
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": -222.75,
+          "y": -134.98,
+          "width": 193.11,
+          "height": 148.16
+        },
+        "firstSeen": 22.75,
+        "lastSeen": 22.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.75
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 22.75,
+        "selector": "#s4-bill > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -187.41,
+          "top": -24.99,
+          "right": -94.29,
+          "bottom": 39.14,
+          "width": 93.12,
+          "height": 64.13
+        },
+        "containerSelector": "#root",
+        "text": "FCFA",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 187.41,
+          "top": 24.99
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": -187.41,
+          "y": -24.99,
+          "width": 93.12,
+          "height": 64.13
+        },
+        "firstSeen": 22.75,
+        "lastSeen": 22.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.75
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 22.75,
+        "selector": "#s4-bill > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 6.65,
+          "top": -129.04,
+          "right": 55.53,
+          "bottom": -63.85,
+          "width": 48.88,
+          "height": 65.19
+        },
+        "containerSelector": "#root",
+        "text": "F",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 129.04
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 6.65,
+          "y": -129.04,
+          "width": 48.88,
+          "height": 65.19
+        },
+        "firstSeen": 22.75,
+        "lastSeen": 22.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.75
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 22.75,
+        "selector": "#s4-bill",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -257.78,
+          "top": -213.76,
+          "right": 148.64,
+          "bottom": 94.01,
+          "width": 406.41,
+          "height": 307.78
+        },
+        "containerSelector": "#s4 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 257.78,
+          "top": 213.76
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": -257.78,
+          "y": -213.76,
+          "width": 406.41,
+          "height": 307.78
+        },
+        "firstSeen": 22.75,
+        "lastSeen": 22.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.75
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 22.75,
+        "selector": "#s4-bill",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -257.78,
+          "top": -213.76,
+          "right": 148.64,
+          "bottom": 94.01,
+          "width": 406.41,
+          "height": 307.78
+        },
+        "containerSelector": "#s4 > div:nth-of-type(1)",
+        "text": "1000 FCFA F",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": -257.78,
+          "y": -213.76,
+          "width": 406.41,
+          "height": 307.78
+        },
+        "firstSeen": 22.75,
+        "lastSeen": 22.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.75
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 22.75,
+        "selector": "#s4-bill > svg:nth-of-type(1)",
+        "message": "SVG graphic extends outside the composition canvas.",
+        "rect": {
+          "left": -255.13,
+          "top": -211.12,
+          "right": 145.99,
+          "bottom": 91.37,
+          "width": 401.12,
+          "height": 302.49
+        },
+        "containerSelector": "#root",
+        "text": "1000 FCFA F",
+        "fixHint": "Move or resize the SVG inward, or mark intentional off-canvas art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 255.13,
+          "top": 211.12
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": -255.13,
+          "y": -211.12,
+          "width": 401.12,
+          "height": 302.49
+        },
+        "firstSeen": 22.75,
+        "lastSeen": 22.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.75
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1318,
+          "top": 197,
+          "right": 1403.52,
+          "bottom": 235,
+          "width": 85.52,
+          "height": 38
+        },
+        "containerSelector": "#s5-ph-conv",
+        "text": "bakko",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1318,
+          "y": 197,
+          "width": 85.52,
+          "height": 38
+        },
+        "firstSeen": 27.806,
+        "lastSeen": 27.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.806
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1329.17,
+          "top": 374,
+          "right": 1530.81,
+          "bottom": 412,
+          "width": 201.64,
+          "height": 38
+        },
+        "containerSelector": "#s5-ph-conv",
+        "text": "Cashback reçu",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1329.17,
+          "y": 374,
+          "width": 201.64,
+          "height": 38
+        },
+        "firstSeen": 27.806,
+        "lastSeen": 27.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.806
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1287.55,
+          "top": 424,
+          "right": 1572.44,
+          "bottom": 575,
+          "width": 284.89,
+          "height": 151
+        },
+        "containerSelector": "#s5-ph-r1",
+        "text": "+50 F",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1287.55,
+          "y": 424,
+          "width": 284.89,
+          "height": 151
+        },
+        "firstSeen": 27.806,
+        "lastSeen": 27.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.806
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 27.806,
+        "selector": "#s5-ph-cash > div:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1350.41,
+          "top": 793,
+          "right": 1509.58,
+          "bottom": 831,
+          "width": 159.17,
+          "height": 38
+        },
+        "containerSelector": "#s5-ph-conv",
+        "text": "Solde : 50 F",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1350.41,
+          "y": 793,
+          "width": 159.17,
+          "height": 38
+        },
+        "firstSeen": 27.806,
+        "lastSeen": 27.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.806
+        ]
+      }
+    ],
+    "duration": 45.5,
+    "samples": [
+      2.528,
+      7.583,
+      12.639,
+      17.694,
+      22.75,
+      27.806,
+      32.861,
+      37.917,
+      42.972,
+      45.467
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 24,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.01:1; WCAG AA requires 3:1.",
+        "text": "bakko",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(0,210,106)",
+        "ratio": 2.01,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,98)",
+        "large": true,
+        "selector": "#s2-word",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 693.2756958007812,
+          "y": 370,
+          "width": 755.9999389648438,
+          "height": 280
+        },
+        "time": 12.639,
+        "times": [
+          12.639
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.01:1; WCAG AA requires 3:1.",
+        "text": "100 % gratuit.",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(0,210,106)",
+        "ratio": 2.01,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,98)",
+        "large": true,
+        "selector": "#s6-t1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6.html",
+        "bbox": {
+          "x": 140,
+          "y": 250,
+          "width": 868.8125,
+          "height": 142.5
+        },
+        "time": 32.861,
+        "times": [
+          32.861
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.01:1; WCAG AA requires 3:1.",
+        "text": "bakko",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(0,210,106)",
+        "ratio": 2.01,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,98)",
+        "large": true,
+        "selector": "#s8-word",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s8.html",
+        "bbox": {
+          "x": 740,
+          "y": 210,
+          "width": 756,
+          "height": 280
+        },
+        "time": 42.972,
+        "times": [
+          42.972
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.01:1; WCAG AA requires 3:1.",
+        "text": "bakko.win",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(0,210,106)",
+        "ratio": 2.01,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,98)",
+        "large": true,
+        "selector": "#s8-url",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s8.html",
+        "bbox": {
+          "x": 0,
+          "y": 925.0927734375,
+          "width": 1920,
+          "height": 50
+        },
+        "time": 42.972,
+        "times": [
+          42.972
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.528,
+      12.639,
+      22.75,
+      32.861,
+      42.972
+    ],
+    "checked": 16,
+    "passed": 12
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"FCFA\" at 21 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "FCFA",
+        "selector": "#s1-b1 > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 148.73,
+          "y": 766.23,
+          "width": 87.98,
+          "height": 38.91
+        },
+        "time": 3.625,
+        "times": [
+          1.5,
+          3.625,
+          5.25,
+          7.125
+        ],
+        "fontPx": 20.5,
+        "floorPx": 28,
+        "seconds": 1,
+        "elements": [
+          {
+            "selector": "#s1-b1 > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "FCFA",
+            "fontPx": 20.5,
+            "time": 3.625,
+            "seconds": 1
+          },
+          {
+            "selector": "#s1-b2 > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "FCFA",
+            "fontPx": 20.5,
+            "time": 5.25,
+            "seconds": 1
+          },
+          {
+            "selector": "#s1-b3 > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "FCFA",
+            "fontPx": 20.5,
+            "time": 7.125,
+            "seconds": 1
+          },
+          {
+            "selector": "#s1-b0 > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "FCFA",
+            "fontPx": 21.76,
+            "time": 1.5,
+            "seconds": 1
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"ou tape le code à 4 chiffres\" renders at 26 px for 3.88 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ou tape le code à 4 chiffres",
+        "selector": "#s3-ph-cam > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 1275.17,
+          "y": 845.79,
+          "width": 309.66,
+          "height": 33
+        },
+        "time": 18,
+        "times": [
+          18
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 3.875,
+        "elements": [
+          {
+            "selector": "#s3-ph-cam > div:nth-of-type(5)",
+            "text": "ou tape le code à 4 chiffres",
+            "fontPx": 26,
+            "time": 18,
+            "seconds": 3.875
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"1000\" (1 word) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "1000",
+        "selector": "#s4-bill > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 234.87,
+          "y": 52.83,
+          "width": 148.39,
+          "height": 100.60000000000001
+        },
+        "time": 22.773,
+        "words": 1,
+        "seconds": 0.297,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 22.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.875,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 23,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 23.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.375,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"FCFA\" (1 word) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "FCFA",
+        "selector": "#s4-bill > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 253.26,
+          "y": 133.33,
+          "width": 72.75999999999999,
+          "height": 41.96000000000001
+        },
+        "time": 22.805,
+        "words": 1,
+        "seconds": 0.133,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 22.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.875,
+            "opacity": 1,
+            "heightPx": 42
+          },
+          {
+            "time": 23,
+            "opacity": 1,
+            "heightPx": 15
+          },
+          {
+            "time": 23.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"F\" (1 word) is on screen 0.16 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "F",
+        "selector": "#s4-bill > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 419.22,
+          "y": 68.86,
+          "width": 32.94999999999999,
+          "height": 50.28
+        },
+        "time": 22.836,
+        "words": 1,
+        "seconds": 0.164,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 22.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.875,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 23,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 23.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"dès 200 F\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "dès 200 F",
+        "selector": "#s5-ph-r1 > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 1356,
+          "y": 515.5,
+          "width": 105.94,
+          "height": 30
+        },
+        "time": 25.75,
+        "times": [
+          25.75,
+          25.75,
+          25.875,
+          29.25,
+          29.25,
+          29.375
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 3.625,
+        "elements": [
+          {
+            "selector": "#s5-ph-r1 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "dès 200 F",
+            "fontPx": 24,
+            "time": 25.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s5-ph-r2 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "dès 200 F",
+            "fontPx": 24,
+            "time": 25.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s5-ph-r3 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "dès 2 000 F",
+            "fontPx": 24,
+            "time": 29.25,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s5-ph-r4 > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "dès 2 000 F",
+            "fontPx": 24,
+            "time": 29.25,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s5-ph-conv > div:nth-of-type(2)",
+            "text": "Ton solde",
+            "fontPx": 26,
+            "time": 25.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s5-ph-wd > div:nth-of-type(2)",
+            "text": "Ton solde",
+            "fontPx": 26,
+            "time": 29.375,
+            "seconds": 2.5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"FCFA\" renders at 16 px for 1.38 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "FCFA",
+        "selector": "#s6-bill > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6.html",
+        "bbox": {
+          "x": 240.24,
+          "y": 883.68,
+          "width": 56.54,
+          "height": 29.22
+        },
+        "time": 34.125,
+        "times": [
+          34.125
+        ],
+        "fontPx": 16.31,
+        "floorPx": 28,
+        "seconds": 1.375,
+        "elements": [
+          {
+            "selector": "#s6-bill > svg:nth-of-type(1) > text:nth-of-type(2)",
+            "text": "FCFA",
+            "fontPx": 16.31,
+            "time": 34.125,
+            "seconds": 1.375
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"Membre Fondateur • Lomé\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Membre Fondateur • Lomé",
+        "selector": "#s7-card > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s7.html",
+        "bbox": {
+          "x": 1275.71,
+          "y": 369.89,
+          "width": 226.56,
+          "height": 43.09
+        },
+        "time": 36,
+        "times": [
+          36,
+          36,
+          36,
+          36
+        ],
+        "fontPx": 21.74,
+        "floorPx": 28,
+        "seconds": 4,
+        "elements": [
+          {
+            "selector": "#s7-card > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Membre Fondateur • Lomé",
+            "fontPx": 21.74,
+            "time": 36,
+            "seconds": 4
+          },
+          {
+            "selector": "#s7-card > div:nth-of-type(6)",
+            "text": "Lomé, Togo • Lancement 2026",
+            "fontPx": 21.74,
+            "time": 36,
+            "seconds": 4
+          },
+          {
+            "selector": "#s7-card > div:nth-of-type(2)",
+            "text": "Pass VIP Actif",
+            "fontPx": 23.55,
+            "time": 36,
+            "seconds": 4
+          },
+          {
+            "selector": "#s7-card > div:nth-of-type(3)",
+            "text": "Numéro de Membre",
+            "fontPx": 23.55,
+            "time": 36,
+            "seconds": 4
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 364
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "w0",
+    "text": "Et",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "si",
+    "start": 0.32,
+    "end": 0.48
+  },
+  {
+    "id": "w2",
+    "text": "tu",
+    "start": 0.48,
+    "end": 0.72
+  },
+  {
+    "id": "w3",
+    "text": "fais",
+    "start": 0.72,
+    "end": 0.88
+  },
+  {
+    "id": "w4",
+    "text": "partie",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "id": "w5",
+    "text": "des",
+    "start": 1.04,
+    "end": 1.2
+  },
+  {
+    "id": "w6",
+    "text": "500",
+    "start": 1.2,
+    "end": 1.76
+  },
+  {
+    "id": "w7",
+    "text": "premiers,",
+    "start": 1.76,
+    "end": 2.24
+  },
+  {
+    "id": "w8",
+    "text": "tu",
+    "start": 2.32,
+    "end": 2.48
+  },
+  {
+    "id": "w9",
+    "text": "reçois",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "id": "w10",
+    "text": "500",
+    "start": 2.88,
+    "end": 3.28
+  },
+  {
+    "id": "w11",
+    "text": "francs",
+    "start": 3.28,
+    "end": 3.6
+  },
+  {
+    "id": "w12",
+    "text": "de",
+    "start": 3.6,
+    "end": 3.68
+  },
+  {
+    "id": "w13",
+    "text": "bonus,",
+    "start": 3.68,
+    "end": 4.24
+  },
+  {
+    "id": "w14",
+    "text": "débloqué",
+    "start": 4.24,
+    "end": 4.8
+  },
+  {
+    "id": "w15",
+    "text": "après",
+    "start": 4.8,
+    "end": 5.04
+  },
+  {
+    "id": "w16",
+    "text": "ton",
+    "start": 5.04,
+    "end": 5.2
+  },
+  {
+    "id": "w17",
+    "text": "premier",
+    "start": 5.2,
+    "end": 5.52
+  },
+  {
+    "id": "w18",
+    "text": "achat",
+    "start": 5.52,
+    "end": 5.92
+  },
+  {
+    "id": "w19",
+    "text": "chez",
+    "start": 5.92,
+    "end": 6.08
+  },
+  {
+    "id": "w20",
+    "text": "un",
+    "start": 6.08,
+    "end": 6.24
+  },
+  {
+    "id": "w21",
+    "text": "commerçant",
+    "start": 6.24,
+    "end": 6.8
+  },
+  {
+    "id": "w22",
+    "text": "partenaire.",
+    "start": 6.8,
+    "end": 7.36
+  }
+]

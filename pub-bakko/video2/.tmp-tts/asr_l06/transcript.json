@@ -1,0 +1,92 @@
+[
+  {
+    "id": "w0",
+    "text": "Résultat,",
+    "start": 0,
+    "end": 0.72
+  },
+  {
+    "id": "w1",
+    "text": "plus",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "id": "w2",
+    "text": "de",
+    "start": 1.12,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "200",
+    "start": 1.28,
+    "end": 1.76
+  },
+  {
+    "id": "w4",
+    "text": "inscrits",
+    "start": 1.76,
+    "end": 2.16
+  },
+  {
+    "id": "w5",
+    "text": "à",
+    "start": 2.16,
+    "end": 2.24
+  },
+  {
+    "id": "w6",
+    "text": "Lomé",
+    "start": 2.24,
+    "end": 2.8
+  },
+  {
+    "id": "w7",
+    "text": "en",
+    "start": 2.8,
+    "end": 2.96
+  },
+  {
+    "id": "w8",
+    "text": "24",
+    "start": 2.96,
+    "end": 3.28
+  },
+  {
+    "id": "w9",
+    "text": "heures.",
+    "start": 3.28,
+    "end": 3.6
+  },
+  {
+    "id": "w10",
+    "text": "T'es",
+    "start": 3.6,
+    "end": 3.84
+  },
+  {
+    "id": "w11",
+    "text": "de",
+    "start": 3.84,
+    "end": 3.92
+  },
+  {
+    "id": "w12",
+    "text": "quel",
+    "start": 3.92,
+    "end": 4
+  },
+  {
+    "id": "w13",
+    "text": "quartier",
+    "start": 4.16,
+    "end": 4.4
+  },
+  {
+    "id": "w14",
+    "text": "?",
+    "start": 4.4,
+    "end": 4.48
+  }
+]

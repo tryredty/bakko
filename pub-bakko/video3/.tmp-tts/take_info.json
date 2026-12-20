@@ -1,0 +1,21 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia+Puck",
+ "lines": [
+  "Woé-zo, mon frère ! Tu sais combien t'as dépensé cette année ?",
+  "Euh… pas beaucoup ?",
+  "Presque un million !",
+  "Hein ?! Un million ?!",
+  "Zém, shawarma, crédit, deux mille cinq cents par jour, fois trois cent soixante-cinq !",
+  "Neuf cent mille ?! Et j'ai récupéré combien ?",
+  "Zéro.",
+  "Aïe aïe aïe… tout ça, parti !",
+  "Et si une partie te revenait ?",
+  "Comment ça ?",
+  "Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient !",
+  "Faut déposer de l'argent ?",
+  "Jamais ! Et c'est gratuit : bakko point win !",
+  "Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire !",
+  "Akpé !"
+ ]
+}

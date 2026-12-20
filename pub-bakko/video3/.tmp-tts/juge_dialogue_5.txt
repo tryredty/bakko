@@ -1,0 +1,99 @@
+{
+ "transcription": "Woézo, mon frère ! Tu sais combien t'as dépensé cette année ? Euh, pas beaucoup ? Presque un million ! Hein ?! Un million ?! Zém, shawarma, crédit, deux mille cinq cents par jour, fois trois cent soixante-cinq ! Neuf cent mille ?! Et j'ai récupéré combien ? Zéro. Oh là là… tout ça, parti ! Et si une partie te revenait ? Comment ça ? Avec Bakko ! Tu paies comme d'habitude, même en espèces… et une partie te revient ! Faut déposer de l'argent ? Jamais ! Et c'est gratuit : bakko point win ! Je m'inscris direct ! Et toi, tu dépenses combien par jour ? Dis-le en commentaire ! Akpé !",
+ "problemes": [
+  {
+   "ligne": "l01",
+   "mot_attendu": "Woé-zo",
+   "mot_entendu": "Wézo",
+   "commentaire": "Prononcé en deux syllabes (« Wé-zo ») au lieu des trois syllabes distinctes demandées (« Wo-é-zo »)."
+  },
+  {
+   "ligne": "l05",
+   "mot_attendu": "Zém, shawarma, crédit, deux mille cinq cents par jour, fois trois cent soixante-cinq !",
+   "mot_entendu": "Zém, shawarma, crédit, deux mille cinq cents par jour, fois trois cent soixante-cinq !",
+   "commentaire": "Le débit est haché avec des pauses nettes entre chaque élément, au lieu d'une énumération fluide et accélérée en un seul souffle."
+  },
+  {
+   "ligne": "l08",
+   "mot_attendu": "Aïe aïe aïe",
+   "mot_entendu": "Oh là là",
+   "commentaire": "Le comédien a dit « Oh là là » au lieu de « Aïe aïe aïe »."
+  },
+  {
+   "ligne": "l15",
+   "mot_attendu": "Akpé !",
+   "mot_entendu": "[soupir/rire] Akpé !",
+   "commentaire": "Présence d'un soupir/expiration appuyée juste avant « Akpé », ce qui était proscrit dans les consignes."
+  }
+ ],
+ "lignes": [
+  {
+   "ligne": "l01",
+   "avis": "L'accroche est vivante et complice, mais « Woé-zo » manque de majesté et de décomposition syllabique."
+  },
+  {
+   "ligne": "l02",
+   "avis": "Très bon jeu, spontané, hésitant et naturel."
+  },
+  {
+   "ligne": "l03",
+   "avis": "Bonne projection, percutante et souriante."
+  },
+  {
+   "ligne": "l04",
+   "avis": "Excellente réaction de choc, timing parfait."
+  },
+  {
+   "ligne": "l05",
+   "avis": "Trop haché et mécanique ; il manque l'accélération progressive et l'effet boule de neige en un seul souffle."
+  },
+  {
+   "ligne": "l06",
+   "avis": "Très bien joué, le passage de la stupeur à l'inquiétude passe parfaitement."
+  },
+  {
+   "ligne": "l07",
+   "avis": "Impeccable, sec et sans appel."
+  },
+  {
+   "ligne": "l08",
+   "avis": "Bonne lamentation expressive, dommage pour l'erreur de texte (« Oh là là » au lieu de « Aïe aïe aïe »)."
+  },
+  {
+   "ligne": "l09",
+   "avis": "Intonation douce et mystérieuse bien respectée."
+  },
+  {
+   "ligne": "l10",
+   "avis": "Rapide et sincèrement intrigué."
+  },
+  {
+   "ligne": "l11",
+   "avis": "Lumineux, clair et enthousiaste sur le nom de marque et les explications."
+  },
+  {
+   "ligne": "l12",
+   "avis": "Tonalité méfiante et taquine bien dosée."
+  },
+  {
+   "ligne": "l13",
+   "avis": "Ferme, joyeux et l'URL est bien articulée."
+  },
+  {
+   "ligne": "l14",
+   "avis": "Très bon call-to-action TikTok : dynamique, accrocheur et complice avec le viewer."
+  },
+  {
+   "ligne": "l15",
+   "avis": "La prononciation de « Akpé » est correcte mais le souffle/soupir parasite l'effet chaleureux et net demandé."
+  }
+ ],
+ "notes": {
+  "energie": 8.5,
+  "emotion": 8.0,
+  "clarte": 9.0,
+  "naturel": 8.5,
+  "envie_de_s_inscrire": 8.0
+ },
+ "verdict": "Prise de très bon niveau, punchy et bien adaptée au format TikTok, sans accents forcés ou caricaturaux. Cependant, deux corrections indispensables nécessitent une reprise partielle : le mot éwé « Woé-zo » qui est tronqué en deux syllabes, le texte modifié en l08 (« Oh là là » au lieu de « Aïe aïe aïe »), et idéalement lisser le débit de l05 qui ralentit inutilement l'énergie."
+}

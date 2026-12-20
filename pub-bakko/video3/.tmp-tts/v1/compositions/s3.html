@@ -1,0 +1,55 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .hl { background:#00D26A; padding:0 .12em; border-radius:.12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:34px 34px 46px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:34px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:24px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:18px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:28px; line-height:1.55; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:34px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+<div id="s3-stage" class="stage">
+
+  <div id="s3-flood" class="abs" data-layout-ignore style="left:-760px;top:-400px;width:2600px;height:2600px;border-radius:50%;background:#00D26A"></div>
+  <div id="s3-q" class="t" style="top:300px;font-size:112px"><span id="s3-w0">Et</span> <span id="s3-w1">si</span> <span id="s3-w2">une</span> <span id="s3-w3">partie</span></div>
+  <div id="s3-rv" class="t" style="top:420px;font-size:176px">revenait&nbsp;?</div>
+  <img id="s3-b0" class="abs" data-layout-ignore src="assets/img/billets/billet-10000.png" alt="Billet de 10000 F CFA" style="left:190px;top:760px;width:150px;height:299px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="s3-b1" class="abs" data-layout-ignore src="assets/img/billets/billet-5000.png" alt="Billet de 5000 F CFA" style="left:330px;top:740px;width:150px;height:299px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="s3-b2" class="abs" data-layout-ignore src="assets/img/billets/billet-10000.png" alt="Billet de 10000 F CFA" style="left:470px;top:760px;width:150px;height:299px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="s3-b3" class="abs" data-layout-ignore src="assets/img/billets/billet-1000.png" alt="Billet de 1000 F CFA" style="left:210px;top:1010px;width:330px;height:170px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="s3-b4" class="abs" data-layout-ignore src="assets/img/billets/billet-1000.png" alt="Billet de 1000 F CFA" style="left:470px;top:990px;width:330px;height:170px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))">
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s3-rv", "#s3-w0", "#s3-w1", "#s3-w2", "#s3-w3"], { opacity: 0 });
+  gsap.set("#s3-flood", { scale: 0 });
+  tl.fromTo("#s3-w0", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.16, ease: "power3.out" }, 0.000);
+  tl.fromTo("#s3-w1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.16, ease: "power3.out" }, 0.200);
+  tl.fromTo("#s3-w2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.16, ease: "power3.out" }, 0.360);
+  tl.fromTo("#s3-w3", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.16, ease: "power3.out" }, 0.520);
+  tl.fromTo("#s3-b0", { x: -900, y: 700, rotation: 186, opacity: 1 }, { x: 0, y: 0, rotation: -14, duration: 0.830, ease: "power2.inOut" }, 0.05);
+  tl.fromTo("#s3-b1", { x: 900, y: 820, rotation: -194, opacity: 1 }, { x: 0, y: 0, rotation: 6, duration: 0.830, ease: "power2.inOut" }, 0.05);
+  tl.fromTo("#s3-b2", { x: -900, y: 940, rotation: 218, opacity: 1 }, { x: 0, y: 0, rotation: 18, duration: 0.830, ease: "power2.inOut" }, 0.05);
+  tl.fromTo("#s3-b3", { x: 900, y: 1060, rotation: -208, opacity: 1 }, { x: 0, y: 0, rotation: -8, duration: 0.830, ease: "power2.inOut" }, 0.05);
+  tl.fromTo("#s3-b4", { x: -900, y: 1180, rotation: 209, opacity: 1 }, { x: 0, y: 0, rotation: 9, duration: 0.830, ease: "power2.inOut" }, 0.05);
+  tl.to("#s3-flood", { scale: 1, duration: 0.32, ease: "expo.out" }, 0.860);
+  tl.fromTo("#s3-rv", { opacity: 0, scale: 1.8, rotation: 0 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.1, ease: "power4.in" }, 0.780);
+  tl.to("#s3-stage", { keyframes: [{ x: 16.0, y: 6.4, duration: 0.050, ease: "sine.inOut" }, { x: -12.8, y: 6.4, duration: 0.050, ease: "sine.inOut" }, { x: 8.8, y: 3.5, duration: 0.050, ease: "sine.inOut" }, { x: -5.6, y: 2.8, duration: 0.050, ease: "sine.inOut" }, { x: 2.4, y: 1.0, duration: 0.050, ease: "sine.inOut" }, { x: 0.0, y: 0.0, duration: 0.050, ease: "sine.inOut" }] }, 0.880);
+  tl.to("#s3-b0", { y: -26, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 0.900);
+  tl.to("#s3-b1", { y: -26, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 0.930);
+  tl.to("#s3-b2", { y: -26, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 0.960);
+  tl.to("#s3-b3", { y: -26, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 0.990);
+  tl.to("#s3-b4", { y: -26, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 1.020);
+
+  window.__timelines["s3"] = tl;
+</script>
+</template>

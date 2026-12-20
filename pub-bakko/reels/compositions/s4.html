@@ -1,0 +1,56 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#F8FAFC; }
+  .abs { position:absolute; }
+  .full { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .kicker { position:absolute; left:140px; font-size:44px; font-weight:600; color:#64748B; letter-spacing:-.01em; white-space:nowrap; }
+  .big { position:absolute; left:140px; font-size:168px; font-weight:900; letter-spacing:-.045em; line-height:.95; white-space:nowrap; }
+  .mid { position:absolute; left:140px; font-size:56px; font-weight:700; letter-spacing:-.02em; white-space:nowrap; }
+  .bill { position:absolute; width:420px; height:210px; filter: drop-shadow(0 22px 30px rgba(15,23,42,.28)); }
+  .tile { position:absolute; background:#fff; border-radius:64px; display:flex; align-items:center; justify-content:center;
+           box-shadow:0 24px 50px rgba(15,23,42,.22); }
+  .receipt { position:absolute; width:470px; background:linear-gradient(180deg,#FFFFFF 0%,#F6F6F2 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:44px 40px 70px; filter: drop-shadow(0 24px 34px rgba(15,23,42,.22)); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:40px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:28px; color:#6B7280; margin-top:6px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:26px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:30px; line-height:1.5; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:40px; font-weight:800; }
+
+  .kicker, .big, .mid { left:150px; }
+  .big { font-size:150px; }
+  .mid { font-size:50px; }
+  .center { left:0; width:1080px; text-align:center; }
+  .receipt { width:360px; padding:30px 30px 52px; }
+  .receipt .hd { font-size:30px; }
+  .receipt .sub { font-size:22px; }
+  .receipt .rule { margin:16px 0; }
+  .receipt .row { font-size:24px; }
+  .receipt .tot { font-size:30px; }
+  .chip { font-size:40px; font-weight:800; letter-spacing:-.02em; padding:12px 26px; border-radius:999px; background:#fff;
+           border:3px solid #E2E8F0; box-shadow:0 10px 24px rgba(15,23,42,.10); white-space:nowrap; }
+  .row2 { display:flex; align-items:center; gap:20px; }
+</style>
+<div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+
+  <div class="full" style="background:#F8FAFC"></div>
+  <div id="s4-flood" class="full" style="background:#00D26A"></div>
+  <div id="s4-h1" class="big" style="top:330px;font-size:136px">Ton argent</div>
+  <div id="s4-h2" class="big" style="top:462px;font-size:136px">revient.</div>
+  <div id="s4-note" class="abs" style="left:150px;top:640px;font-size:30px;font-weight:600;color:#0F172A;opacity:.7">montant d'exemple</div>
+  <div id="s4-bill" class="bill" data-layout-ignore style="left:-500px;top:-300px;"><img src="assets/img/billets/billet-1000.png" alt="Billet de 1 000 F CFA" style="width:100%;height:100%;object-fit:contain"></div>
+
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s4-h1", "#s4-h2", "#s4-note"], { opacity: 0 });
+  tl.fromTo("#s4-flood", { clipPath: "circle(0% at 540px 1130px)" }, { clipPath: "circle(140% at 540px 1130px)", duration: 0.5, ease: "power2.inOut" }, 0.05);
+  tl.fromTo("#s4-bill", { x: 0, y: 0, rotation: -30, scale: 1.2, filter: "blur(10px)" }, { x: 830, y: 1325, rotation: 8, scale: 0.2, filter: "blur(0px)", duration: 0.95, ease: "power3.in" }, 0.35);
+  tl.set("#s4-bill", { opacity: 0 }, 1.3);
+  tl.fromTo("#s4-h1", { opacity: 0, x: -30, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 1.620);
+  tl.fromTo("#s4-h2", { opacity: 0, x: -30, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 1.870);
+  tl.fromTo("#s4-note", { opacity: 0, x: -30, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.25, ease: "power3.out" }, 1.500);
+
+  window.__timelines["s4"] = tl;
+</script>
+</template>

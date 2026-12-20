@@ -1,0 +1,542 @@
+{
+ "tts_provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "single_take": true,
+ "gaps": {
+  "l01": 0.35,
+  "l02": 0.0,
+  "l03": 0.0,
+  "l04": 0.0,
+  "l05": 0.0,
+  "l06": 0.0,
+  "l07": 0.0,
+  "l08": 0.0,
+  "l09": 0.0,
+  "l10": 0.0,
+  "l11": 0.0
+ },
+ "voices": [
+  {
+   "id": "l01",
+   "path": "assets/voice/l01.wav",
+   "words": [
+    {
+     "text": "C'est",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "quoi",
+     "start": 0.16,
+     "end": 0.32
+    },
+    {
+     "text": "le",
+     "start": 0.32,
+     "end": 0.4
+    },
+    {
+     "text": "piège",
+     "start": 0.4,
+     "end": 0.785
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "path": "assets/voice/l02.wav",
+   "words": [
+    {
+     "text": "T'as",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "raison",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "text": "de",
+     "start": 0.48,
+     "end": 0.56
+    },
+    {
+     "text": "te",
+     "start": 0.56,
+     "end": 0.8
+    },
+    {
+     "text": "méfier.",
+     "start": 0.8,
+     "end": 1.275
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "path": "assets/voice/l03.wav",
+   "words": [
+    {
+     "text": "Avec",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "Bakko,",
+     "start": 0.24,
+     "end": 0.96
+    },
+    {
+     "text": "tu",
+     "start": 0.96,
+     "end": 1.12
+    },
+    {
+     "text": "ne",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "text": "déposes",
+     "start": 1.28,
+     "end": 1.84
+    },
+    {
+     "text": "jamais",
+     "start": 1.84,
+     "end": 2.24
+    },
+    {
+     "text": "un",
+     "start": 2.24,
+     "end": 2.4
+    },
+    {
+     "text": "seul",
+     "start": 2.4,
+     "end": 2.64
+    },
+    {
+     "text": "franc.",
+     "start": 2.64,
+     "end": 3.2
+    },
+    {
+     "text": "Jamais.",
+     "start": 3.2,
+     "end": 3.87
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "path": "assets/voice/l04.wav",
+   "words": [
+    {
+     "text": "Tu",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "paies",
+     "start": 0.32,
+     "end": 0.64
+    },
+    {
+     "text": "comme",
+     "start": 0.64,
+     "end": 0.8
+    },
+    {
+     "text": "d'habitude,",
+     "start": 0.8,
+     "end": 1.36
+    },
+    {
+     "text": "au",
+     "start": 1.36,
+     "end": 1.6
+    },
+    {
+     "text": "même",
+     "start": 1.6,
+     "end": 1.76
+    },
+    {
+     "text": "prix,",
+     "start": 1.76,
+     "end": 2.16
+    },
+    {
+     "text": "même",
+     "start": 2.16,
+     "end": 2.4
+    },
+    {
+     "text": "en",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "espèces.",
+     "start": 2.56,
+     "end": 3.072
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "path": "assets/voice/l05.wav",
+   "words": [
+    {
+     "text": "C'est",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "le",
+     "start": 0.32,
+     "end": 0.4
+    },
+    {
+     "text": "vendeur",
+     "start": 0.4,
+     "end": 0.88
+    },
+    {
+     "text": "qui",
+     "start": 0.88,
+     "end": 1.04
+    },
+    {
+     "text": "paie",
+     "start": 1.04,
+     "end": 1.36
+    },
+    {
+     "text": "Bakko,",
+     "start": 1.36,
+     "end": 1.92
+    },
+    {
+     "text": "pour",
+     "start": 1.92,
+     "end": 2.08
+    },
+    {
+     "text": "t'avoir",
+     "start": 2.08,
+     "end": 2.4
+    },
+    {
+     "text": "comme",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "client.",
+     "start": 2.56,
+     "end": 3.118
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "path": "assets/voice/l06.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "Bakko",
+     "start": 0.16,
+     "end": 0.72
+    },
+    {
+     "text": "t'en",
+     "start": 0.72,
+     "end": 0.88
+    },
+    {
+     "text": "reverse",
+     "start": 0.88,
+     "end": 1.28
+    },
+    {
+     "text": "une",
+     "start": 1.28,
+     "end": 1.44
+    },
+    {
+     "text": "grande",
+     "start": 1.44,
+     "end": 1.6
+    },
+    {
+     "text": "partie,",
+     "start": 1.6,
+     "end": 2
+    },
+    {
+     "text": "direct",
+     "start": 2,
+     "end": 2.32
+    },
+    {
+     "text": "sur",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "text": "ton",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "text": "téléphone",
+     "start": 2.64,
+     "end": 3.175
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "path": "assets/voice/l07.wav",
+   "words": [
+    {
+     "text": "Le",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "vrai",
+     "start": 0.24,
+     "end": 0.4
+    },
+    {
+     "text": "piège",
+     "start": 0.4,
+     "end": 0.928
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "path": "assets/voice/l08.wav",
+   "words": [
+    {
+     "text": "C'est",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "de",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "text": "dépenser",
+     "start": 0.48,
+     "end": 1.04
+    },
+    {
+     "text": "tous",
+     "start": 1.04,
+     "end": 1.2
+    },
+    {
+     "text": "les",
+     "start": 1.2,
+     "end": 1.28
+    },
+    {
+     "text": "jours…",
+     "start": 1.28,
+     "end": 1.6
+    },
+    {
+     "text": "sans",
+     "start": 1.6,
+     "end": 1.84
+    },
+    {
+     "text": "jamais",
+     "start": 1.84,
+     "end": 2.08
+    },
+    {
+     "text": "rien",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "text": "récupérer.",
+     "start": 2.32,
+     "end": 2.937
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "path": "assets/voice/l09.wav",
+   "words": [
+    {
+     "text": "Déjà",
+     "start": 0,
+     "end": 0.4
+    },
+    {
+     "text": "plus",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "text": "de",
+     "start": 0.56,
+     "end": 0.72
+    },
+    {
+     "text": "deux",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "text": "cents",
+     "start": 0.96,
+     "end": 1.2
+    },
+    {
+     "text": "inscrits",
+     "start": 1.2,
+     "end": 1.6
+    },
+    {
+     "text": "à",
+     "start": 1.6,
+     "end": 1.68
+    },
+    {
+     "text": "Lomé",
+     "start": 1.68,
+     "end": 2.24
+    },
+    {
+     "text": "T'es",
+     "start": 2.24,
+     "end": 2.4
+    },
+    {
+     "text": "de",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "quel",
+     "start": 2.56,
+     "end": 2.8
+    },
+    {
+     "text": "quartier",
+     "start": 2.8,
+     "end": 3.217
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "path": "assets/voice/l10.wav",
+   "words": [
+    {
+     "text": "Cinq",
+     "start": 0,
+     "end": 0.28
+    },
+    {
+     "text": "cents",
+     "start": 0.28,
+     "end": 0.56
+    },
+    {
+     "text": "places",
+     "start": 0.56,
+     "end": 0.8
+    },
+    {
+     "text": "seulement,",
+     "start": 0.8,
+     "end": 1.2
+    },
+    {
+     "text": "et",
+     "start": 1.2,
+     "end": 1.28
+    },
+    {
+     "text": "cinq",
+     "start": 1.28,
+     "end": 1.52
+    },
+    {
+     "text": "cents",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "text": "francs",
+     "start": 1.76,
+     "end": 2
+    },
+    {
+     "text": "offerts",
+     "start": 2,
+     "end": 2.425
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "path": "assets/voice/l11.wav",
+   "words": [
+    {
+     "text": "Réserve",
+     "start": 0,
+     "end": 0.4
+    },
+    {
+     "text": "ta",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "text": "place",
+     "start": 0.56,
+     "end": 0.72
+    },
+    {
+     "text": "sur",
+     "start": 0.72,
+     "end": 0.8
+    },
+    {
+     "text": "bakko",
+     "start": 0.8,
+     "end": 1.2
+    },
+    {
+     "text": "point",
+     "start": 1.2,
+     "end": 1.36
+    },
+    {
+     "text": "win",
+     "start": 1.36,
+     "end": 1.607
+    }
+   ]
+  }
+ ]
+}

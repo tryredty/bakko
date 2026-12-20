@@ -1,0 +1,634 @@
+{
+ "tts_provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "single_take": true,
+ "gaps": {
+  "l01": 0.35,
+  "l02": 0.0,
+  "l03": 0.0,
+  "l04": 0.0,
+  "l05": 0.0,
+  "l06": 0.0,
+  "l07": 0.0,
+  "l08": 0.0,
+  "l09": 0.0
+ },
+ "voices": [
+  {
+   "id": "l01",
+   "path": "assets/voice/l01.wav",
+   "words": [
+    {
+     "text": "Même",
+     "start": 0.0,
+     "end": 0.224
+    },
+    {
+     "text": "shawarma,",
+     "start": 0.224,
+     "end": 1.196
+    },
+    {
+     "text": "deux",
+     "start": 1.196,
+     "end": 1.421
+    },
+    {
+     "text": "téléphones…",
+     "start": 1.421,
+     "end": 2.093
+    },
+    {
+     "text": "mais",
+     "start": 2.093,
+     "end": 2.318
+    },
+    {
+     "text": "un",
+     "start": 2.318,
+     "end": 2.542
+    },
+    {
+     "text": "seul",
+     "start": 2.542,
+     "end": 2.916
+    },
+    {
+     "text": "te",
+     "start": 2.916,
+     "end": 3.065
+    },
+    {
+     "text": "rembourse",
+     "start": 3.065,
+     "end": 3.806
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "path": "assets/voice/l02.wav",
+   "words": [
+    {
+     "text": "À",
+     "start": 0.0,
+     "end": 0.15
+    },
+    {
+     "text": "gauche",
+     "start": 0.15,
+     "end": 0.598
+    },
+    {
+     "text": "deux",
+     "start": 0.598,
+     "end": 0.804
+    },
+    {
+     "text": "mille",
+     "start": 0.804,
+     "end": 1.009
+    },
+    {
+     "text": "cinq",
+     "start": 1.009,
+     "end": 1.215
+    },
+    {
+     "text": "cents",
+     "start": 1.215,
+     "end": 1.421
+    },
+    {
+     "text": "francs,",
+     "start": 1.421,
+     "end": 1.869
+    },
+    {
+     "text": "je",
+     "start": 1.869,
+     "end": 2.093
+    },
+    {
+     "text": "paie…",
+     "start": 2.093,
+     "end": 2.692
+    },
+    {
+     "text": "et",
+     "start": 2.692,
+     "end": 2.991
+    },
+    {
+     "text": "rien.",
+     "start": 2.991,
+     "end": 3.589
+    },
+    {
+     "text": "Même",
+     "start": 3.589,
+     "end": 3.813
+    },
+    {
+     "text": "pas",
+     "start": 3.813,
+     "end": 4.037
+    },
+    {
+     "text": "merci.",
+     "start": 4.037,
+     "end": 4.656
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "path": "assets/voice/l03.wav",
+   "words": [
+    {
+     "text": "À",
+     "start": 0.0,
+     "end": 0.299
+    },
+    {
+     "text": "droite",
+     "start": 0.299,
+     "end": 0.673
+    },
+    {
+     "text": "je",
+     "start": 0.673,
+     "end": 0.822
+    },
+    {
+     "text": "paie",
+     "start": 0.822,
+     "end": 1.196
+    },
+    {
+     "text": "pareil,",
+     "start": 1.196,
+     "end": 1.72
+    },
+    {
+     "text": "je",
+     "start": 1.72,
+     "end": 1.869
+    },
+    {
+     "text": "scanne…",
+     "start": 1.869,
+     "end": 2.393
+    },
+    {
+     "text": "et",
+     "start": 2.393,
+     "end": 2.692
+    },
+    {
+     "text": "hop",
+     "start": 2.692,
+     "end": 3.215
+    },
+    {
+     "text": "Cent",
+     "start": 3.215,
+     "end": 3.477
+    },
+    {
+     "text": "cinquante",
+     "start": 3.477,
+     "end": 3.738
+    },
+    {
+     "text": "francs",
+     "start": 3.738,
+     "end": 4.037
+    },
+    {
+     "text": "qui",
+     "start": 4.037,
+     "end": 4.187
+    },
+    {
+     "text": "reviennent",
+     "start": 4.187,
+     "end": 4.6
+    },
+    {
+     "text": "direct",
+     "start": 4.6,
+     "end": 5.013
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "path": "assets/voice/l04.wav",
+   "words": [
+    {
+     "text": "Le",
+     "start": 0.0,
+     "end": 0.224
+    },
+    {
+     "text": "barbier",
+     "start": 0.224,
+     "end": 0.822
+    },
+    {
+     "text": "Plus",
+     "start": 0.822,
+     "end": 1.047
+    },
+    {
+     "text": "deux",
+     "start": 1.047,
+     "end": 1.271
+    },
+    {
+     "text": "cents",
+     "start": 1.271,
+     "end": 1.495
+    },
+    {
+     "text": "Le",
+     "start": 1.495,
+     "end": 1.645
+    },
+    {
+     "text": "jus",
+     "start": 1.645,
+     "end": 2.093
+    },
+    {
+     "text": "Plus",
+     "start": 2.093,
+     "end": 2.318
+    },
+    {
+     "text": "soixante",
+     "start": 2.318,
+     "end": 2.799
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "path": "assets/voice/l05.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0.0,
+     "end": 0.224
+    },
+    {
+     "text": "à",
+     "start": 0.224,
+     "end": 0.374
+    },
+    {
+     "text": "gauche",
+     "start": 0.374,
+     "end": 0.897
+    },
+    {
+     "text": "Toujours",
+     "start": 0.897,
+     "end": 1.346
+    },
+    {
+     "text": "zéro…",
+     "start": 1.346,
+     "end": 1.944
+    },
+    {
+     "text": "la",
+     "start": 1.944,
+     "end": 2.168
+    },
+    {
+     "text": "tristesse.",
+     "start": 2.168,
+     "end": 3.035
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "path": "assets/voice/l06.wav",
+   "words": [
+    {
+     "text": "Fin",
+     "start": 0.15,
+     "end": 0.598
+    },
+    {
+     "text": "de",
+     "start": 0.598,
+     "end": 0.673
+    },
+    {
+     "text": "journée",
+     "start": 0.673,
+     "end": 1.346
+    },
+    {
+     "text": "zéro…",
+     "start": 1.346,
+     "end": 2.019
+    },
+    {
+     "text": "contre",
+     "start": 2.019,
+     "end": 2.467
+    },
+    {
+     "text": "quatre",
+     "start": 2.467,
+     "end": 2.717
+    },
+    {
+     "text": "cent",
+     "start": 2.717,
+     "end": 2.965
+    },
+    {
+     "text": "dix",
+     "start": 2.965,
+     "end": 3.215
+    },
+    {
+     "text": "francs",
+     "start": 3.215,
+     "end": 3.664
+    },
+    {
+     "text": "De",
+     "start": 3.664,
+     "end": 3.813
+    },
+    {
+     "text": "quoi",
+     "start": 3.813,
+     "end": 4.037
+    },
+    {
+     "text": "payer",
+     "start": 4.037,
+     "end": 4.262
+    },
+    {
+     "text": "mon",
+     "start": 4.262,
+     "end": 4.411
+    },
+    {
+     "text": "forfait",
+     "start": 4.411,
+     "end": 4.86
+    },
+    {
+     "text": "internet",
+     "start": 4.86,
+     "end": 5.565
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "path": "assets/voice/l07.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0.0,
+     "end": 0.299
+    },
+    {
+     "text": "merci",
+     "start": 0.299,
+     "end": 0.673
+    },
+    {
+     "text": "à",
+     "start": 0.673,
+     "end": 0.748
+    },
+    {
+     "text": "vous",
+     "start": 0.748,
+     "end": 1.121
+    },
+    {
+     "text": "les",
+     "start": 1.121,
+     "end": 1.271
+    },
+    {
+     "text": "cinq",
+     "start": 1.271,
+     "end": 1.533
+    },
+    {
+     "text": "cents",
+     "start": 1.533,
+     "end": 1.794
+    },
+    {
+     "text": "places",
+     "start": 1.794,
+     "end": 2.019
+    },
+    {
+     "text": "fondateurs",
+     "start": 2.019,
+     "end": 2.393
+    },
+    {
+     "text": "sont",
+     "start": 2.393,
+     "end": 2.542
+    },
+    {
+     "text": "parties",
+     "start": 2.542,
+     "end": 2.841
+    },
+    {
+     "text": "en",
+     "start": 2.841,
+     "end": 2.916
+    },
+    {
+     "text": "moins",
+     "start": 2.916,
+     "end": 3.14
+    },
+    {
+     "text": "de",
+     "start": 3.14,
+     "end": 3.327
+    },
+    {
+     "text": "trois",
+     "start": 3.327,
+     "end": 3.514
+    },
+    {
+     "text": "jours",
+     "start": 3.514,
+     "end": 3.914
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "path": "assets/voice/l08.wav",
+   "words": [
+    {
+     "text": "Les",
+     "start": 0.0,
+     "end": 0.299
+    },
+    {
+     "text": "inscriptions",
+     "start": 0.299,
+     "end": 0.748
+    },
+    {
+     "text": "continuent",
+     "start": 0.748,
+     "end": 1.047
+    },
+    {
+     "text": "sur",
+     "start": 1.047,
+     "end": 1.196
+    },
+    {
+     "text": "bakko",
+     "start": 1.196,
+     "end": 1.545
+    },
+    {
+     "text": "point",
+     "start": 1.545,
+     "end": 1.894
+    },
+    {
+     "text": "win,",
+     "start": 1.894,
+     "end": 2.243
+    },
+    {
+     "text": "et",
+     "start": 2.318,
+     "end": 2.393
+    },
+    {
+     "text": "il",
+     "start": 2.393,
+     "end": 2.467
+    },
+    {
+     "text": "y",
+     "start": 2.467,
+     "end": 2.542
+    },
+    {
+     "text": "aura",
+     "start": 2.542,
+     "end": 2.692
+    },
+    {
+     "text": "des",
+     "start": 2.692,
+     "end": 2.841
+    },
+    {
+     "text": "lots",
+     "start": 2.841,
+     "end": 3.215
+    },
+    {
+     "text": "à",
+     "start": 3.215,
+     "end": 3.29
+    },
+    {
+     "text": "gagner",
+     "start": 3.29,
+     "end": 3.589
+    },
+    {
+     "text": "pour",
+     "start": 3.589,
+     "end": 3.664
+    },
+    {
+     "text": "les",
+     "start": 3.664,
+     "end": 3.813
+    },
+    {
+     "text": "inscrits",
+     "start": 3.813,
+     "end": 4.367
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "path": "assets/voice/l09.wav",
+   "words": [
+    {
+     "text": "Alors,",
+     "start": 0.0,
+     "end": 0.449
+    },
+    {
+     "text": "team",
+     "start": 0.449,
+     "end": 0.822
+    },
+    {
+     "text": "gauche",
+     "start": 0.822,
+     "end": 1.121
+    },
+    {
+     "text": "ou",
+     "start": 1.121,
+     "end": 1.271
+    },
+    {
+     "text": "team",
+     "start": 1.271,
+     "end": 1.57
+    },
+    {
+     "text": "droite",
+     "start": 1.57,
+     "end": 2.019
+    },
+    {
+     "text": "Dis-le",
+     "start": 2.019,
+     "end": 2.542
+    },
+    {
+     "text": "en",
+     "start": 2.542,
+     "end": 2.617
+    },
+    {
+     "text": "commentaire",
+     "start": 2.617,
+     "end": 3.012
+    }
+   ]
+  }
+ ],
+ "tempo": 1.07
+}

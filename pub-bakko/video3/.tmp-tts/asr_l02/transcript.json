@@ -1,0 +1,26 @@
+[
+  {
+    "id": "w0",
+    "text": "Euh...",
+    "start": 0,
+    "end": 0.8
+  },
+  {
+    "id": "w1",
+    "text": "Pas",
+    "start": 0.96,
+    "end": 1.28
+  },
+  {
+    "id": "w2",
+    "text": "beaucoup",
+    "start": 1.28,
+    "end": 1.6
+  },
+  {
+    "id": "w3",
+    "text": "?",
+    "start": 1.68,
+    "end": 1.84
+  }
+]

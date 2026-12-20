@@ -1,0 +1,580 @@
+{
+ "tts_provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia+Puck",
+ "single_take": true,
+ "gaps": {
+  "l01": 0.35,
+  "l02": 0.0,
+  "l03": 0.0,
+  "l04": 0.0,
+  "l05": 0.0,
+  "l06": 0.0,
+  "l07": 0.0,
+  "l08": 0.0,
+  "l09": 0.0,
+  "l10": 0.0,
+  "l11": 0.0,
+  "l12": 0.0,
+  "l13": 0.0,
+  "l14": 0.0,
+  "l15": 0.0
+ },
+ "voices": [
+  {
+   "id": "l01",
+   "path": "assets/voice/l01.wav",
+   "words": [
+    {
+     "text": "Woé-zo,",
+     "start": 0.0,
+     "end": 0.8
+    },
+    {
+     "text": "mon",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "text": "frère",
+     "start": 0.96,
+     "end": 1.36
+    },
+    {
+     "text": "Tu",
+     "start": 1.36,
+     "end": 1.52
+    },
+    {
+     "text": "sais",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "text": "combien",
+     "start": 1.76,
+     "end": 2
+    },
+    {
+     "text": "t'as",
+     "start": 2,
+     "end": 2.32
+    },
+    {
+     "text": "dépensé",
+     "start": 2.32,
+     "end": 2.72
+    },
+    {
+     "text": "cette",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "text": "année",
+     "start": 2.88,
+     "end": 3.415
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "path": "assets/voice/l02.wav",
+   "words": [
+    {
+     "text": "Euh…",
+     "start": 0,
+     "end": 0.96
+    },
+    {
+     "text": "pas",
+     "start": 0.96,
+     "end": 1.28
+    },
+    {
+     "text": "beaucoup",
+     "start": 1.28,
+     "end": 1.927
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "path": "assets/voice/l03.wav",
+   "words": [
+    {
+     "text": "Presque",
+     "start": 0.08,
+     "end": 0.56
+    },
+    {
+     "text": "un",
+     "start": 0.56,
+     "end": 0.8
+    },
+    {
+     "text": "million",
+     "start": 0.8,
+     "end": 1.599
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "path": "assets/voice/l04.wav",
+   "words": [
+    {
+     "text": "Hein",
+     "start": 0,
+     "end": 0.48
+    },
+    {
+     "text": "Un",
+     "start": 0.48,
+     "end": 0.72
+    },
+    {
+     "text": "million",
+     "start": 0.72,
+     "end": 1.318
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "path": "assets/voice/l05.wav",
+   "words": [
+    {
+     "text": "Zém,",
+     "start": 0.08,
+     "end": 0.72
+    },
+    {
+     "text": "shawarma,",
+     "start": 0.72,
+     "end": 1.76
+    },
+    {
+     "text": "crédit,",
+     "start": 1.76,
+     "end": 2.48
+    },
+    {
+     "text": "deux",
+     "start": 2.48,
+     "end": 2.7
+    },
+    {
+     "text": "mille",
+     "start": 2.7,
+     "end": 2.92
+    },
+    {
+     "text": "cinq",
+     "start": 2.92,
+     "end": 3.14
+    },
+    {
+     "text": "cents",
+     "start": 3.14,
+     "end": 3.36
+    },
+    {
+     "text": "par",
+     "start": 3.36,
+     "end": 3.52
+    },
+    {
+     "text": "jour,",
+     "start": 3.52,
+     "end": 3.76
+    },
+    {
+     "text": "fois",
+     "start": 3.76,
+     "end": 4
+    },
+    {
+     "text": "trois",
+     "start": 4,
+     "end": 4.489
+    },
+    {
+     "text": "cent",
+     "start": 4.489,
+     "end": 4.979
+    },
+    {
+     "text": "soixante-cinq",
+     "start": 4.979,
+     "end": 5.468
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "path": "assets/voice/l06.wav",
+   "words": [
+    {
+     "text": "Neuf",
+     "start": 0.08,
+     "end": 0.667
+    },
+    {
+     "text": "cent",
+     "start": 0.667,
+     "end": 1.253
+    },
+    {
+     "text": "mille",
+     "start": 1.253,
+     "end": 1.84
+    },
+    {
+     "text": "Et",
+     "start": 1.84,
+     "end": 2
+    },
+    {
+     "text": "j'ai",
+     "start": 2,
+     "end": 2.32
+    },
+    {
+     "text": "récupéré",
+     "start": 2.32,
+     "end": 2.8
+    },
+    {
+     "text": "combien",
+     "start": 2.8,
+     "end": 3.225
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "path": "assets/voice/l07.wav",
+   "words": [
+    {
+     "text": "Zéro.",
+     "start": 0.08,
+     "end": 0.557
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "path": "assets/voice/l08.wav",
+   "words": [
+    {
+     "text": "Aïe",
+     "start": 0.16,
+     "end": 0.72
+    },
+    {
+     "text": "aïe",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "text": "aïe…",
+     "start": 0.96,
+     "end": 1.36
+    },
+    {
+     "text": "tout",
+     "start": 1.36,
+     "end": 1.6
+    },
+    {
+     "text": "ça,",
+     "start": 1.6,
+     "end": 1.92
+    },
+    {
+     "text": "parti",
+     "start": 1.92,
+     "end": 2.966
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "path": "assets/voice/l09.wav",
+   "words": [
+    {
+     "text": "Et",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "si",
+     "start": 0.32,
+     "end": 0.64
+    },
+    {
+     "text": "une",
+     "start": 0.64,
+     "end": 0.88
+    },
+    {
+     "text": "partie",
+     "start": 0.88,
+     "end": 1.2
+    },
+    {
+     "text": "te",
+     "start": 1.2,
+     "end": 1.36
+    },
+    {
+     "text": "revenait",
+     "start": 1.36,
+     "end": 1.966
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "path": "assets/voice/l10.wav",
+   "words": [
+    {
+     "text": "Comment",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "ça",
+     "start": 0.32,
+     "end": 0.709
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "path": "assets/voice/l11.wav",
+   "words": [
+    {
+     "text": "Avec",
+     "start": 0.24,
+     "end": 0.64
+    },
+    {
+     "text": "Bakko",
+     "start": 0.64,
+     "end": 1.6
+    },
+    {
+     "text": "Tu",
+     "start": 1.6,
+     "end": 1.76
+    },
+    {
+     "text": "paies",
+     "start": 1.76,
+     "end": 2.08
+    },
+    {
+     "text": "comme",
+     "start": 2.08,
+     "end": 2.24
+    },
+    {
+     "text": "d'habitude,",
+     "start": 2.24,
+     "end": 2.88
+    },
+    {
+     "text": "même",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "text": "en",
+     "start": 3.12,
+     "end": 3.36
+    },
+    {
+     "text": "espèces…",
+     "start": 3.36,
+     "end": 3.92
+    },
+    {
+     "text": "et",
+     "start": 3.92,
+     "end": 4.16
+    },
+    {
+     "text": "une",
+     "start": 4.16,
+     "end": 4.4
+    },
+    {
+     "text": "partie",
+     "start": 4.4,
+     "end": 4.8
+    },
+    {
+     "text": "te",
+     "start": 4.8,
+     "end": 4.96
+    },
+    {
+     "text": "revient",
+     "start": 4.96,
+     "end": 5.564
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "path": "assets/voice/l12.wav",
+   "words": [
+    {
+     "text": "Faut",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "déposer",
+     "start": 0.32,
+     "end": 0.72
+    },
+    {
+     "text": "de",
+     "start": 0.72,
+     "end": 0.8
+    },
+    {
+     "text": "l'argent",
+     "start": 0.8,
+     "end": 1.226
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "path": "assets/voice/l13.wav",
+   "words": [
+    {
+     "text": "Jamais",
+     "start": 0,
+     "end": 0.88
+    },
+    {
+     "text": "Et",
+     "start": 0.88,
+     "end": 1.04
+    },
+    {
+     "text": "c'est",
+     "start": 1.04,
+     "end": 1.2
+    },
+    {
+     "text": "gratuit",
+     "start": 1.2,
+     "end": 1.76
+    },
+    {
+     "text": "bakko",
+     "start": 1.76,
+     "end": 2.24
+    },
+    {
+     "text": "point",
+     "start": 2.24,
+     "end": 2.48
+    },
+    {
+     "text": "win",
+     "start": 2.48,
+     "end": 2.963
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "path": "assets/voice/l14.wav",
+   "words": [
+    {
+     "text": "Je",
+     "start": 0,
+     "end": 0.48
+    },
+    {
+     "text": "m'inscris",
+     "start": 0.48,
+     "end": 1.36
+    },
+    {
+     "text": "direct",
+     "start": 1.36,
+     "end": 2.24
+    },
+    {
+     "text": "Et",
+     "start": 2.24,
+     "end": 2.4
+    },
+    {
+     "text": "toi,",
+     "start": 2.4,
+     "end": 2.64
+    },
+    {
+     "text": "tu",
+     "start": 2.64,
+     "end": 2.8
+    },
+    {
+     "text": "dépenses",
+     "start": 2.8,
+     "end": 3.12
+    },
+    {
+     "text": "combien",
+     "start": 3.12,
+     "end": 3.44
+    },
+    {
+     "text": "par",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "text": "jour",
+     "start": 3.52,
+     "end": 3.84
+    },
+    {
+     "text": "Dis-le",
+     "start": 3.84,
+     "end": 4.24
+    },
+    {
+     "text": "en",
+     "start": 4.24,
+     "end": 4.32
+    },
+    {
+     "text": "commentaire",
+     "start": 4.32,
+     "end": 4.826
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "path": "assets/voice/l15.wav",
+   "words": [
+    {
+     "text": "Akpé",
+     "start": 0.08,
+     "end": 0.954
+    }
+   ]
+  }
+ ]
+}

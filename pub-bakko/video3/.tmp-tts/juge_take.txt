@@ -1,0 +1,50 @@
+{
+ "transcription": "Cette année, t'as dépensé presque un million. Et t'as récupéré ? Zéro. Zém, shawarma, crédit : deux mille cinq cents par jour. Fois trois cent soixante-cinq : plus de neuf cent mille francs. Tout ça… parti. Et si une partie revenait ? Avec Bakko, tu paies comme d'habitude, même en espèces… et une partie te revient. Jamais de dépôt. C'est gratuit : bakko point win ! Et toi, tu dépenses combien par jour ?",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "Cette année, t'as dépensé presque un million…",
+   "avis": "Bonne accroche, ton complice et posé, interpelle bien l'auditeur."
+  },
+  {
+   "ligne": "…et t'as récupéré : zéro.",
+   "avis": "Belle rupture de ton, le « zéro » tombe de manière percutante et sarcastique comme voulu."
+  },
+  {
+   "ligne": "Zém, shawarma, crédit : deux mille cinq cents par jour.",
+   "avis": "Énumération claire et rythmée, prononciation propre du mot local zém."
+  },
+  {
+   "ligne": "Fois trois cent soixante-cinq : plus de neuf cent mille francs.",
+   "avis": "L'accentuation sur le montant final fonctionne bien, effet choc présent."
+  },
+  {
+   "ligne": "Tout ça… parti.",
+   "avis": "Bonne nuance de déception/résignation, le silence avant « parti » est bien géré."
+  },
+  {
+   "ligne": "Et si une partie revenait ?",
+   "avis": "Intonation d'espoir et de curiosité réussie, relance l'attention."
+  },
+  {
+   "ligne": "Avec Bakko, tu paies comme d'habitude, même en espèces… et une partie te revient.",
+   "avis": "Explication fluide, rassurante et engageante, le nom Bakko est bien mis en avant."
+  },
+  {
+   "ligne": "Jamais de dépôt. C'est gratuit : bakko point win !",
+   "avis": "Dynamique, le call-to-action et l'URL sont limpides et audibles."
+  },
+  {
+   "ligne": "Et toi, tu dépenses combien par jour ?",
+   "avis": "Question finale spontanée et engageante pour booster les commentaires TikTok."
+  }
+ ],
+ "notes": {
+  "energie": 8,
+  "emotion": 8.5,
+  "clarte": 9.5,
+  "naturel": 8,
+  "envie_de_s_inscrire": 8.5
+ },
+ "verdict": "Excellente prise, texte respecté à 100 % au mot près. La diction est irréprochable et les transitions émotionnelles (choc, déception, espoir, solution) sont très bien interprétées. Le rendu fait très pub professionnelle ; pour du pur TikTok Lomé, une touche d'accent ou d'énergie urbaine locale aurait pu renforcer l'immersion, mais la clarté et l'impact commercial sont déjà au rendez-vous pour diffusion."
+}

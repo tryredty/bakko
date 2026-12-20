@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Contrak — Motion</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#07070c;--fg:#f4f4f8;--mut:#8a8aa0;--a:#7c5cff;--b:#22d3ee;--c:#f472b6}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--fg);overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center;background:var(--bg);overflow:hidden}
+.glow{position:absolute;border-radius:50%;filter:blur(140px);opacity:.45;animation:float 12s ease-in-out infinite alternate}
+.g1{width:900px;height:900px;background:var(--a);left:-200px;top:-300px}
+.g2{width:700px;height:700px;background:var(--b);right:-200px;bottom:-250px;animation-delay:-6s;opacity:.3}
+@keyframes float{to{transform:translate(120px,80px) scale(1.15)}}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(circle at center,#000 30%,transparent 75%)}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;pointer-events:none}
+.scene.on{opacity:1}
+.grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* reveal helpers */
+.r{opacity:0;transform:translateY(40px);filter:blur(12px);transition:all .9s cubic-bezier(.2,.8,.2,1)}
+.on .r{opacity:1;transform:none;filter:none}
+.d1{transition-delay:.15s}.d2{transition-delay:.35s}.d3{transition-delay:.6s}.d4{transition-delay:.9s}.d5{transition-delay:1.2s}
+/* S1 logo */
+.logo{display:flex;align-items:center;gap:28px;font-size:140px;font-weight:800;letter-spacing:-5px}
+.mark{width:150px;height:150px;border-radius:38px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;box-shadow:0 30px 90px #7c5cff80;transform:scale(0) rotate(-90deg);transition:transform 1s cubic-bezier(.3,1.6,.5,1)}
+.on .mark{transform:none}
+.mark svg{width:80px}
+.tag{margin-top:36px;font-size:34px;color:var(--mut);letter-spacing:8px;text-transform:uppercase}
+/* S2 headline */
+h1{font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1;text-align:center}
+.pill{padding:14px 30px;border:1px solid #ffffff25;border-radius:99px;font-size:28px;color:#c9c9e0;margin-bottom:50px;background:#ffffff08}
+/* S3 url */
+.step{font-size:30px;color:var(--b);letter-spacing:6px;text-transform:uppercase;margin-bottom:40px}
+.input{width:1300px;height:140px;border-radius:32px;background:#13131d;border:2px solid #ffffff18;display:flex;align-items:center;padding:0 40px;gap:30px;font-size:44px;box-shadow:0 40px 120px #0008}
+.input .url{flex:1;color:#ddd;white-space:nowrap;overflow:hidden}
+.caret{display:inline-block;width:4px;height:50px;background:var(--b);vertical-align:middle;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{padding:28px 46px;border-radius:22px;background:linear-gradient(90deg,var(--a),var(--b));font-weight:700;font-size:36px;color:#fff;transition:transform .2s}
+.btn.press{transform:scale(.9)}
+.plats{display:flex;gap:30px;margin-top:60px}
+.plat{padding:18px 34px;border-radius:18px;background:#ffffff0a;border:1px solid #ffffff15;font-size:30px;font-weight:600}
+/* S4 AI */
+.ai{display:flex;align-items:center;gap:120px}
+.wave{display:flex;gap:10px;align-items:center;height:300px}
+.wave i{width:16px;border-radius:9px;background:linear-gradient(var(--a),var(--b));animation:wv 1s ease-in-out infinite alternate}
+@keyframes wv{from{height:30px}to{height:280px}}
+.arrow{font-size:100px;color:var(--mut)}
+.chapters{display:flex;flex-direction:column;gap:22px;width:620px}
+.ch{padding:26px 34px;border-radius:22px;background:#14141f;border:1px solid #ffffff15;font-size:34px;display:flex;gap:24px;align-items:center}
+.ch b{color:var(--b);font-size:28px}
+.status{margin-top:70px;font-size:34px;color:var(--mut)}
+.status span{color:var(--fg)}
+/* S5 book */
+.book{position:relative;width:520px;height:700px;perspective:1800px}
+.cover{position:absolute;inset:0;border-radius:12px 30px 30px 12px;background:linear-gradient(150deg,#7c5cff,#3b2bb3 55%,#0e7490);box-shadow:-20px 50px 120px #7c5cff70,inset 14px 0 0 #00000030;padding:60px 50px;display:flex;flex-direction:column;justify-content:space-between;transform:rotateY(-70deg) scale(.6);opacity:0;transition:all 1.3s cubic-bezier(.2,.9,.2,1)}
+.on .cover{transform:rotateY(-18deg) rotateX(6deg);opacity:1}
+.cover h3{font-size:64px;line-height:1.05;letter-spacing:-2px}
+.cover small{font-size:26px;opacity:.8}
+.badge{position:absolute;right:-120px;top:80px;padding:20px 32px;border-radius:20px;background:#fff;color:#111;font-size:32px;font-weight:700;box-shadow:0 20px 60px #0007}
+.badge2{right:auto;left:-180px;top:auto;bottom:120px;background:#22c55e;color:#fff}
+.pop{transform:scale(0);transition:transform .6s cubic-bezier(.3,1.7,.5,1)}
+.on .pop{transform:scale(1)}
+.row{display:flex;align-items:center;gap:200px}
+.side h2{font-size:100px;letter-spacing:-4px;line-height:1;font-weight:800}
+.side p{font-size:36px;color:var(--mut);margin-top:30px}
+/* S6 cta */
+.cta{margin-top:70px;padding:40px 80px;font-size:52px;border-radius:30px;box-shadow:0 30px 100px #7c5cff90}
+.sub{font-size:40px;color:var(--mut);margin-top:30px}
+#bar{position:absolute;left:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--a),var(--b))}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="grid"></div>
+
+  <section class="scene" id="s1">
+    <div class="logo"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 5h11a5 5 0 0 1 5 5v9H9a5 5 0 0 1-5-5z"/><path d="M9 10h6M9 14h4"/></svg></div><span class="r d2">Contrak</span></div>
+    <div class="tag r d4">AI-Powered Ebook Generator</div>
+  </section>
+
+  <section class="scene" id="s2">
+    <div class="pill r">✦ No writing required</div>
+    <h1><span class="r d1" style="display:block">Turn videos</span><span class="r d2 grad" style="display:block">into ebooks</span><span class="r d3" style="display:block">in seconds.</span></h1>
+  </section>
+
+  <section class="scene" id="s3">
+    <div class="step r">01 — Paste a video URL</div>
+    <div class="input r d1"><span style="font-size:50px">🔗</span><div class="url"><span id="typed"></span><span class="caret"></span></div><div class="btn" id="go">Generate</div></div>
+    <div class="plats"><div class="plat r d2">▶ YouTube</div><div class="plat r d3">♪ TikTok</div><div class="plat r d4">◎ Instagram</div></div>
+  </section>
+
+  <section class="scene" id="s4">
+    <div class="step r">02 — AI processes it</div>
+    <div class="ai">
+      <div class="wave r d1" id="wave"></div>
+      <div class="arrow r d2">→</div>
+      <div class="chapters" id="chs"></div>
+    </div>
+    <div class="status r d3">Transcribing &amp; structuring… <span id="pct">0%</span></div>
+  </section>
+
+  <section class="scene" id="s5">
+    <div class="row">
+      <div class="book"><div class="cover"><small>CHAPTER 1–5</small><h3>The Creator's Growth Playbook</h3><small>by You</small></div>
+        <div class="badge pop" style="transition-delay:.9s">📄 PDF ready</div>
+        <div class="badge badge2 pop" style="transition-delay:1.3s">💳 $29 · Sell it</div></div>
+      <div class="side"><div class="step r">03 — Download &amp; sell</div><h2 class="r d1">Your ebook.<br><span class="grad">Done.</span></h2><p class="r d2">Export to PDF. Sell with Stripe.<br>Keep 100% of your revenue.</p></div>
+    </div>
+  </section>
+
+  <section class="scene" id="s6">
+    <div class="logo" style="font-size:90px"><div class="mark" style="width:100px;height:100px;border-radius:26px"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" style="width:55px"><path d="M4 5h11a5 5 0 0 1 5 5v9H9a5 5 0 0 1-5-5z"/><path d="M9 10h6M9 14h4"/></svg></div><span class="r d1">Contrak</span></div>
+    <h1 class="r d2" style="font-size:110px;margin-top:50px">Start creating <span class="grad">today.</span></h1>
+    <div class="btn cta r d3">Create your first ebook free →</div>
+    <div class="sub r d4">contrak.io</div>
+  </section>
+  <div id="bar"></div>
+</div>
+<script>
+const stage=document.getElementById('stage');
+const fit=()=>{const s=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(-50%,-50%) scale(${s})`};fit();onresize=fit;
+const wave=document.getElementById('wave');
+for(let i=0;i<22;i++){const b=document.createElement('i');b.style.animationDelay=(-Math.random()).toFixed(2)+'s';b.style.animationDuration=(.5+Math.random()*.7).toFixed(2)+'s';wave.appendChild(b)}
+const chaps=['Introduction','Finding your niche','Content that converts','Growing your audience','Monetization'];
+const T=[['s1',3000],['s2',3200],['s3',4200],['s4',4600],['s5',4200],['s6',4000]];
+const total=T.reduce((a,b)=>a+b[1],0);
+const timers=[];const later=(f,t)=>timers.push(setTimeout(f,t));
+function enter(id){
+  if(id==='s3'){const el=document.getElementById('typed');el.textContent='';const u='youtube.com/watch?v=growth-masterclass';[...u].forEach((c,i)=>later(()=>el.textContent+=c,700+i*55));later(()=>{const g=document.getElementById('go');g.classList.add('press');later(()=>g.classList.remove('press'),180)},3500)}
+  if(id==='s4'){const box=document.getElementById('chs');box.innerHTML='';chaps.forEach((c,i)=>later(()=>{const d=document.createElement('div');d.className='ch r';d.innerHTML=`<b>0${i+1}</b>${c}`;box.appendChild(d);requestAnimationFrame(()=>requestAnimationFrame(()=>{d.style.opacity=1;d.style.transform='none';d.style.filter='none'}))},900+i*650));const p=document.getElementById('pct');const t0=performance.now();const tick=()=>{const k=Math.min(1,(performance.now()-t0)/4000);p.textContent=Math.round(k*100)+'%';if(k<1)requestAnimationFrame(tick)};tick()}
+}
+function play(){
+  timers.forEach(clearTimeout);timers.length=0;let t=0;const start=performance.now();
+  T.forEach(([id,d])=>{later(()=>{document.querySelectorAll('.scene').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');enter(id)},t);t+=d});
+  later(play,total);
+  const bar=document.getElementById('bar');const b=()=>{const k=(performance.now()-start)/total;bar.style.width=Math.min(100,k*100)+'%';if(k<1)requestAnimationFrame(b)};b();
+}
+play();
+</script>
+</body>
+</html>

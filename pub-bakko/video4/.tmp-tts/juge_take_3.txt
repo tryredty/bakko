@@ -1,0 +1,46 @@
+{
+ "transcription": "Même shawarma, deux téléphones… mais un seul te rembourse ! À gauche : deux mille cinq cents francs, je paie… et rien. À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent ! Et c'est mon premier achat : mes cinq cents francs de bienvenue se débloquent ! Le barbier ? Plus deux cents. Le jus ? Plus soixante ! Fin de journée : zéro… contre neuf cent dix francs. De quoi payer mon forfait internet ! L'appli arrive bientôt : inscris-toi sur bakko point win, les cinq cents premiers ont cinq cents francs offerts ! Alors, team gauche ou team droite ? Dis-le en commentaire !",
+ "problemes": [],
+ "lignes": [
+  {
+   "ligne": "Même shawarma, deux téléphones… mais un seul te rembourse !",
+   "avis": "Accroche piquante et dynamique, l'accentuation sur « un seul » capte immédiatement l'attention."
+  },
+  {
+   "ligne": "À gauche : deux mille cinq cents francs, je paie… et rien.",
+   "avis": "Contraste parfait, le ton est désabusé et le « et rien » tombe à plat comme demandé."
+  },
+  {
+   "ligne": "À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent !",
+   "avis": "Excellente montée d'énergie, le « et hop ! » explose de satisfaction."
+  },
+  {
+   "ligne": "Et c'est mon premier achat : mes cinq cents francs de bienvenue se débloquent !",
+   "avis": "Sourire ultra présent dans la voix, l'enthousiasme fait très naturel et non surjoué."
+  },
+  {
+   "ligne": "Le barbier ? Plus deux cents. Le jus ? Plus soixante !",
+   "avis": "Débit vif, percutant et triomphant, parfaitement calibré pour l'esprit TikTok."
+  },
+  {
+   "ligne": "Fin de journée : zéro… contre neuf cent dix francs. De quoi payer mon forfait internet !",
+   "avis": "Bonne respiration avant le montant, fierté communicative et conclusion légère."
+  },
+  {
+   "ligne": "L'appli arrive bientôt : inscris-toi sur bakko point win, les cinq cents premiers ont cinq cents francs offerts !",
+   "avis": "Très clair et incitatif, la prononciation de « bakko point win » et des chiffres est impeccable."
+  },
+  {
+   "ligne": "Alors, team gauche ou team droite ? Dis-le en commentaire !",
+   "avis": "Ton joueur, engageant et chaleureux, clôture la vidéo sur une note très complice."
+  }
+ ],
+ "notes": {
+  "energie": 9.5,
+  "emotion": 9,
+  "clarte": 10,
+  "naturel": 9.5,
+  "envie_de_s_inscrire": 9.5
+ },
+ "verdict": "Excellente prise, prête à être diffusée. Le ton est vivant, spontané, sans accent forcé et parfaitement adapté aux codes de TikTok."
+}

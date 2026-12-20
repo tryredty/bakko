@@ -1,0 +1,80 @@
+[
+  {
+    "id": "w0",
+    "text": "Bonne",
+    "start": 0,
+    "end": 0.56
+  },
+  {
+    "id": "w1",
+    "text": "question.",
+    "start": 0.56,
+    "end": 1.12
+  },
+  {
+    "id": "w2",
+    "text": "Le",
+    "start": 1.12,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "vrai",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "id": "w4",
+    "text": "piège",
+    "start": 1.52,
+    "end": 1.92
+  },
+  {
+    "id": "w5",
+    "text": "?",
+    "start": 1.92,
+    "end": 2
+  },
+  {
+    "id": "w6",
+    "text": "Je",
+    "start": 2.08,
+    "end": 2.24
+  },
+  {
+    "id": "w7",
+    "text": "te",
+    "start": 2.24,
+    "end": 2.4
+  },
+  {
+    "id": "w8",
+    "text": "le",
+    "start": 2.4,
+    "end": 2.48
+  },
+  {
+    "id": "w9",
+    "text": "montre",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "id": "w10",
+    "text": "à",
+    "start": 2.72,
+    "end": 2.8
+  },
+  {
+    "id": "w11",
+    "text": "la",
+    "start": 2.8,
+    "end": 2.88
+  },
+  {
+    "id": "w12",
+    "text": "fin.",
+    "start": 2.88,
+    "end": 3.2
+  }
+]

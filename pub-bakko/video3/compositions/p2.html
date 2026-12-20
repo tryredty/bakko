@@ -1,0 +1,86 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:transparent; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .sticker { position:absolute; font-weight:900; letter-spacing:-.04em; line-height:1; white-space:nowrap; padding:14px 34px 22px;
+              border-radius:28px; box-shadow:0 18px 30px rgba(15,23,42,.22); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:30px 32px 40px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:38px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:27px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:16px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:34px; line-height:1.5; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:38px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="p2" data-width="1080" data-height="1920">
+<div id="p2-stage" class="stage" data-layout-allow-overflow>
+
+  <div id="p2-rec" class="receipt" data-layout-ignore style="left:130px;top:300px;width:560px;transform:rotate(-2deg)">
+    <div class="hd">TA JOURNÉE</div><div class="sub">exemple · Lomé</div>
+    <div class="rule"></div>
+    <div id="p2-r0" class="row"><span>Zém</span><span>500 F</span></div><div id="p2-r1" class="row"><span>Shawarma</span><span>1 500 F</span></div><div id="p2-r2" class="row"><span>Crédit</span><span>500 F</span></div>
+    <div class="rule"></div>
+    <div id="p2-tot" class="tot"><span>PAR JOUR</span><span>2 500 F</span></div>
+  </div>
+  <div id="p2-x" class="t" style="top:780px;font-size:130px">×&nbsp;365</div>
+  <div id="p2-xl" class="k" style="left:520px;top:840px;font-size:48px;color:#64748B">jours</div>
+  <div id="p2-cash" class="abs" data-layout-ignore style="left:590px;top:660px;width:300px;height:200px">
+    <img id="p2-c0" class="abs" data-layout-ignore src="assets/img/billets/billet-10000.png" alt="Billet de 10000 F CFA" style="left:20px;top:-150px;width:120px;height:239px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="p2-c1" class="abs" data-layout-ignore src="assets/img/billets/billet-5000.png" alt="Billet de 5000 F CFA" style="left:150px;top:-160px;width:120px;height:239px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="p2-c2" class="abs" data-layout-ignore src="assets/img/billets/billet-1000.png" alt="Billet de 1000 F CFA" style="left:0px;top:60px;width:280px;height:144px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))">
+  </div>
+  <div id="p2-n" class="t" style="top:320px;font-size:150px;color:#DC2626;letter-spacing:-.05em">2 500&nbsp;F</div>
+  <div id="p2-nl" class="k" style="top:480px;font-size:50px">partis en un an.</div>
+  <div id="p2-r" class="k" style="top:600px;font-size:60px">Récupéré :</div>
+  <div id="p2-z" class="t" style="left:160px;top:680px;font-size:210px;color:#DC2626;letter-spacing:-.06em">0&nbsp;F</div>
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#p2-tot", "#p2-x", "#p2-xl", "#p2-cash", "#p2-n", "#p2-nl", "#p2-r", "#p2-z", "#p2-r0", "#p2-r1", "#p2-r2"], { opacity: 0 });
+  gsap.set("#p2-rec", { clipPath: "inset(0% 0% 100% 0%)" });
+  tl.to("#p2-rec", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.3, ease: "steps(10)" }, 0.0);
+  tl.fromTo("#p2-r0", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.14, ease: "power2.out" }, 0.100);
+  tl.fromTo("#p2-r1", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.14, ease: "power2.out" }, 0.469);
+  tl.fromTo("#p2-r2", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.14, ease: "power2.out" }, 1.356);
+  tl.fromTo("#p2-tot", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out" }, 1.954);
+  tl.to("#p2-rec", { scale: 1.04, duration: 0.09, yoyo: true, repeat: 1 }, 1.994);
+  tl.fromTo("#p2-x", { opacity: 0, scale: 2.0, rotation: 0 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.12, ease: "power4.in" }, 3.067);
+  tl.fromTo("#p2-xl", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 3.351);
+  tl.to(["#p2-rec", "#p2-x", "#p2-xl"], { opacity: 0, scale: 0.6, x: -200, y: -260, duration: 0.18, ease: "power3.in" }, 4.404);
+  tl.fromTo("#p2-n", { opacity: 0, scale: 1.9, rotation: 0 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.12, ease: "power4.in" }, 4.444);
+  const c_p2_n = { v: 2500 };
+  tl.to(c_p2_n, { v: 912500, duration: 0.500, ease: "power2.out", onUpdate: () => {
+    const o = c_p2_n.v, n = o >= 912500 - 0.5 ? 912500 : Math.round(o / 500) * 500;
+    document.querySelector("#p2-n").textContent = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + "\u00a0F";
+  } }, 4.444);
+  tl.to("#p2-stage", { keyframes: [{ x: 16.0, y: 6.4, duration: 0.050, ease: "sine.inOut" }, { x: -12.8, y: 6.4, duration: 0.050, ease: "sine.inOut" }, { x: 8.8, y: 3.5, duration: 0.050, ease: "sine.inOut" }, { x: -5.6, y: 2.8, duration: 0.050, ease: "sine.inOut" }, { x: 2.4, y: 1.0, duration: 0.050, ease: "sine.inOut" }, { x: 0.0, y: 0.0, duration: 0.050, ease: "sine.inOut" }] }, 4.564);
+  tl.to("#p2-stage", { scale: 1.06, transformOrigin: "300px 600px", duration: 0.07, ease: "power2.out" }, 4.564);
+  tl.to("#p2-stage", { scale: 1.0, duration: 0.25, ease: "power2.inOut" }, 4.634);
+  tl.fromTo("#p2-nl", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 4.924);
+  tl.set("#p2-cash", { opacity: 1 }, 4.624);
+  tl.fromTo("#p2-cash", { y: -500, rotation: -20 }, { y: 0, rotation: 0, duration: 0.4, ease: "bounce.out" }, 4.624);
+  tl.fromTo("#p2-r", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.28, ease: "expo.out" }, 6.516);
+  tl.fromTo("#p2-z", { opacity: 0, scale: 2.6, rotation: -3 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.13, ease: "power4.in" }, 7.531);
+  tl.to("#p2-stage", { keyframes: [{ x: 22.0, y: 8.8, duration: 0.060, ease: "sine.inOut" }, { x: -17.6, y: 8.8, duration: 0.060, ease: "sine.inOut" }, { x: 12.1, y: 4.8, duration: 0.060, ease: "sine.inOut" }, { x: -7.7, y: 3.8, duration: 0.060, ease: "sine.inOut" }, { x: 3.3, y: 1.3, duration: 0.060, ease: "sine.inOut" }, { x: 0.0, y: 0.0, duration: 0.060, ease: "sine.inOut" }] }, 7.661);
+  tl.to("#p2-stage", { scale: 1.06, transformOrigin: "300px 600px", duration: 0.07, ease: "power2.out" }, 7.661);
+  tl.to("#p2-stage", { scale: 1.0, duration: 0.25, ease: "power2.inOut" }, 7.731);
+  tl.to("#p2-z", { rotation: 4, scale: 1.06, duration: 0.1, ease: "power2.out" }, 8.211);
+  tl.to("#p2-z", { rotation: -10, scale: 1.1, duration: 0.1, ease: "power2.out" }, 8.598);
+  tl.to("#p2-z", { rotation: 4, scale: 1.1400000000000001, duration: 0.1, ease: "power2.out" }, 8.824);
+  tl.to("#p2-z", { rotation: -3, scale: 1, duration: 0.2, ease: "power2.inOut" }, 9.024);
+  tl.to("#p2-n", { y: -1500, rotation: 6, duration: 0.42, ease: "power3.in" }, 9.450);
+  tl.to("#p2-nl", { y: -1500, rotation: -9, duration: 0.42, ease: "power3.in" }, 9.480);
+  tl.to("#p2-cash", { y: -1500, rotation: 12, duration: 0.42, ease: "power3.in" }, 9.510);
+  tl.to("#p2-r", { y: -1500, rotation: -15, duration: 0.42, ease: "power3.in" }, 9.540);
+  tl.to("#p2-z", { y: -1500, rotation: 18, duration: 0.42, ease: "power3.in" }, 9.570);
+
+  window.__timelines["p2"] = tl;
+</script>
+</template>

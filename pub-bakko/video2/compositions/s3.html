@@ -1,0 +1,67 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:#00D26A; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .hl { background:#00D26A; padding:0 .12em; border-radius:.12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:34px 34px 46px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:34px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:24px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:18px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:28px; line-height:1.55; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:34px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+<div id="s3-stage" class="stage">
+
+  <div id="s3-c1" class="t" style="top:300px;font-size:150px">Tu paies</div>
+  <div id="s3-c2" class="t" style="top:316px;font-size:92px">comme d'habitude,</div>
+  <div id="s3-c3" class="t" style="top:300px;font-size:96px">même<br>en espèces.</div>
+  <div id="s3-rec" class="receipt" data-layout-ignore style="left:130px;top:540px;width:470px">
+    <div class="hd">SHAWARMA</div><div class="sub">Lomé · comptoir</div>
+    <div class="rule"></div>
+    <div class="row"><span>1 x Shawarma</span><span>1 500</span></div>
+    <div class="row"><span>1 x Sucrerie</span><span>300</span></div>
+    <div class="rule"></div>
+    <div class="tot"><span>TOTAL</span><span>1 800 F</span></div>
+    <div class="sub" style="margin-top:14px">Prix normal</div>
+  </div>
+  <div id="s3-cash" class="abs" data-layout-ignore style="left:628px;top:760px;width:320px;height:160px;filter:drop-shadow(0 22px 30px rgba(15,23,42,.3))">
+      <img src="assets/img/billets/billet-10000.png" alt="" style="position:absolute;left:19px;top:-176px;height:272px;transform:rotate(-12deg)">
+      <img src="assets/img/billets/billet-5000.png" alt="" style="position:absolute;left:150px;top:-186px;height:272px;transform:rotate(9deg)">
+      <img src="assets/img/billets/billet-1000.png" alt="Billets en francs CFA" style="position:absolute;left:0;top:0;width:320px;transform:rotate(-3deg)">
+    </div>
+  <div id="s3-chips" class="abs" style="left:130px;top:1110px;display:flex;gap:14px">
+    <div id="s3-k1" class="chip" style="position:relative">Espèces</div>
+    <div id="s3-k2" class="chip" style="position:relative">Mixx by Yas</div>
+    <div id="s3-k3" class="chip" style="position:relative">Flooz</div>
+  </div>
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#s3-c2", "#s3-c3", "#s3-cash", "#s3-k1", "#s3-k2", "#s3-k3"], { opacity: 0 });
+  gsap.set("#s3-rec", { clipPath: "inset(0% 0% 100% 0%)" });
+  tl.to("#s3-rec", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "steps(12)" }, 0.02);
+  tl.set("#s3-c1", { opacity: 1 }, 0);
+  tl.to("#s3-c1", { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power2.in" }, 0.410);
+  tl.fromTo("#s3-c2", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 0.480);
+  tl.to("#s3-c2", { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power2.in" }, 1.130);
+  tl.fromTo("#s3-c3", { opacity: 0, x: -34, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 1.200);
+  tl.fromTo("#s3-k1", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 0.530);
+  tl.fromTo("#s3-k2", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 0.630);
+  tl.fromTo("#s3-k3", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 0.730);
+  tl.fromTo("#s3-cash", { opacity: 0, y: 260, rotation: -14 }, { opacity: 1, y: 0, rotation: 0, duration: 0.32, ease: "back.out(1.6)" }, 1.400);
+  tl.to("#s3-k1", { scale: 1.14, duration: 0.1, yoyo: true, repeat: 1, ease: "power1.out" }, 1.600);
+
+  window.__timelines["s3"] = tl;
+</script>
+</template>

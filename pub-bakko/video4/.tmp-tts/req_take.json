@@ -1,0 +1,16 @@
+{
+ "provider": "gemini",
+ "tts_model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "lang": "fr",
+ "style": "A young woman showing her followers a cool new app on TikTok, talking straight to camera. She speaks natural, everyday standard French with NO imitated or regional accent: her own neutral, clear voice. MAXIMUM pep: bubbly, beaming, fast and bouncy, a huge smile you can hear, genuinely thrilled, like telling her best friends a crazy good plan; tiny breaths only, no dead air, never robotic, never like a radio advert, never shouting. The LEFT phone lines must sound boring and sad, the RIGHT phone lines must sound exciting, so the contrast is big. Line by line: « Même shawarma, deux téléphones… mais un seul te rembourse ! » is a teasing, punchy hook, stress « un seul ». « À gauche : deux mille cinq cents francs, je paie… et rien. Même pas merci. » turns flat, bored and deflated, lower and slower, a comic sigh before a dry « et rien », then a sulky, mocking « Même pas merci ». « À droite : je paie pareil, je scanne… » snaps back to bright and fast, building suspense, then « et hop ! Cent cinquante francs qui reviennent direct ! » explodes with joy, almost laughing. « Le barbier ? Plus deux cents ! Le jus ? Plus soixante ! » is a fast, rhythmic, triumphant rapid-fire. « Et à gauche ? Toujours zéro… la tristesse. » drops to a fake-pitying, deadpan, comically sad tone, slow, a little sigh on « la tristesse ». « Fin de journée : zéro… contre quatre cent dix francs ! » is a proud, gleeful reveal with a beat before « quatre cent dix francs », then « De quoi payer mon forfait internet ! » is happy and light. « Et merci à vous : les cinq cents places fondateurs sont parties en moins de trois jours ! » is warm, grateful and amazed, stress « moins de trois jours ». « Les inscriptions continuent sur bakko point win, et il y aura des lots à gagner pour les inscrits ! » is thrilling and clear, slow just enough on « bakko point win » and « des lots à gagner ». « Alors, team gauche ou team droite ? Dis-le en commentaire ! » is a playful, smiling challenge to the viewer.",
+ "bgm": {
+  "mode": "none"
+ },
+ "lines": [
+  {
+   "id": "take",
+   "text": "Même shawarma, deux téléphones… mais un seul te rembourse ! À gauche : deux mille cinq cents francs, je paie… et rien. Même pas merci. À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent direct ! Le barbier ? Plus deux cents ! Le jus ? Plus soixante ! Et à gauche ? Toujours zéro… la tristesse. Fin de journée : zéro… contre quatre cent dix francs ! De quoi payer mon forfait internet ! Et merci à vous : les cinq cents places fondateurs sont parties en moins de trois jours ! Les inscriptions continuent sur bakko point win, et il y aura des lots à gagner pour les inscrits ! Alors, team gauche ou team droite ? Dis-le en commentaire !"
+  }
+ ]
+}

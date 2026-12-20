@@ -1,0 +1,73 @@
+<template>
+<style>
+  #root { position:absolute; inset:0; overflow:hidden; font-family: Outfit, sans-serif; color:#0F172A; background:transparent; }
+  .stage { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+  .abs { position:absolute; }
+  .t { position:absolute; left:130px; font-weight:900; letter-spacing:-.045em; line-height:.92; white-space:nowrap; }
+  .k { position:absolute; left:130px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .card { position:absolute; background:#fff; border-radius:40px; box-shadow:0 24px 40px rgba(15,23,42,.18); }
+  .sticker { position:absolute; font-weight:900; letter-spacing:-.04em; line-height:1; white-space:nowrap; padding:14px 34px 22px;
+              border-radius:28px; box-shadow:0 18px 30px rgba(15,23,42,.22); }
+  .receipt { position:absolute; background:linear-gradient(180deg,#FFFFFF 0%,#F4F4EF 100%); color:#1F2937;
+              font-family:'JetBrains Mono', monospace; padding:30px 32px 40px; box-shadow:0 24px 40px rgba(15,23,42,.24); }
+  .receipt .hd { text-align:center; font-weight:800; font-size:38px; letter-spacing:.06em; }
+  .receipt .sub { text-align:center; font-size:27px; color:#6B7280; margin-top:4px; }
+  .receipt .rule { border-top:3px dashed #CBD5E1; margin:16px 0; }
+  .receipt .row { display:flex; justify-content:space-between; font-size:34px; line-height:1.5; }
+  .receipt .tot { display:flex; justify-content:space-between; font-size:38px; font-weight:800; }
+  .chip { position:absolute; background:#fff; color:#0F172A; border-radius:18px; padding:10px 22px; font-size:36px; font-weight:800;
+           letter-spacing:-.02em; white-space:nowrap; box-shadow:0 10px 22px rgba(15,23,42,.14); }
+  .coin { position:absolute; width:96px; height:96px; filter:drop-shadow(0 10px 14px rgba(15,23,42,.3)); }
+</style>
+<div id="root" data-composition-id="p4" data-width="1080" data-height="1920">
+<div id="p4-stage" class="stage" data-layout-allow-overflow>
+
+  <div id="p4-burst" class="abs" data-layout-ignore style="left:0;top:0;width:1080px;height:1920px"><img id="p4-b0" class="abs" data-layout-ignore src="assets/img/billets/billet-10000.png" alt="Billet de 10000 F CFA" style="left:220px;top:430px;width:140px;height:279px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="p4-b1" class="abs" data-layout-ignore src="assets/img/billets/billet-5000.png" alt="Billet de 5000 F CFA" style="left:380px;top:410px;width:140px;height:279px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="p4-b2" class="abs" data-layout-ignore src="assets/img/billets/billet-10000.png" alt="Billet de 10000 F CFA" style="left:540px;top:430px;width:140px;height:279px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="p4-b3" class="abs" data-layout-ignore src="assets/img/billets/billet-1000.png" alt="Billet de 1000 F CFA" style="left:210px;top:690px;width:320px;height:165px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"><img id="p4-b4" class="abs" data-layout-ignore src="assets/img/billets/billet-1000.png" alt="Billet de 1000 F CFA" style="left:470px;top:670px;width:320px;height:165px;filter:drop-shadow(0 16px 22px rgba(15,23,42,.28))"></div>
+  <div id="p4-logo" class="abs" style="left:130px;top:300px;width:150px;height:150px;border-radius:40px;background:#fff;box-shadow:0 20px 40px rgba(15,23,42,.2);"><img src="assets/img/logo.svg" alt="Logo Bakko" style="position:absolute;left:21px;top:21px;width:108px;height:108px"></div>
+  <div id="p4-wm" class="t" style="left:304px;top:318px;font-size:124px">bakko</div>
+  <div id="p4-chips" class="abs" style="left:130px;top:490px;display:flex;gap:14px">
+    <div id="p4-k1" class="chip" style="position:relative">Espèces</div>
+    <div id="p4-k2" class="chip" style="position:relative">Mixx by Yas</div>
+    <div id="p4-k3" class="chip" style="position:relative">Flooz</div>
+  </div>
+  <div id="p4-lb" class="k" style="top:578px;font-size:34px;color:#064E2B;font-weight:700">chez les commerçants partenaires Bakko</div>
+  <div id="p4-notif" class="card" style="left:120px;top:650px;width:660px;height:220px;border-radius:44px">
+    <div style="position:absolute;left:34px;top:30px;display:flex;align-items:center;gap:16px;font-size:30px;font-weight:700;color:#64748B">
+      <img src="assets/img/logo.svg" alt="" style="width:54px;height:54px">bakko · maintenant</div>
+    <div style="position:absolute;left:34px;top:106px;font-size:50px;font-weight:900;letter-spacing:-.03em">Cashback reçu</div>
+    <div id="p4-amt" style="position:absolute;right:34px;top:92px;font-size:76px;font-weight:900;letter-spacing:-.04em;background:#00D26A;border-radius:20px;padding:0 18px">+75 F</div>
+    <div style="position:absolute;left:34px;top:170px;font-size:28px;font-weight:600;color:#64748B">montant d'exemple</div>
+  </div>
+  <img id="p4-p0" class="coin" data-layout-ignore src="assets/img/billets/piece-500.png" alt="Pièce de 500 F CFA" style="left:560px;top:470px;width:110px;height:110px"><img id="p4-p1" class="coin" data-layout-ignore src="assets/img/billets/piece-500.png" alt="Pièce de 500 F CFA" style="left:650px;top:420px;width:96px;height:96px">
+
+</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set(["#p4-k1", "#p4-k2", "#p4-k3", "#p4-lb", "#p4-notif", "#p4-amt", "#p4-p0", "#p4-p1"], { opacity: 0 });
+  tl.fromTo("#p4-b0", { x: 0, y: 0, rotation: -14, opacity: 1 }, { x: -1083, y: 491, rotation: 206, duration: 0.7, ease: "power2.out" }, 0);
+  tl.fromTo("#p4-b1", { x: 0, y: 0, rotation: 6, opacity: 1 }, { x: -843, y: -407, rotation: -214, duration: 0.7, ease: "power2.out" }, 0);
+  tl.fromTo("#p4-b2", { x: 0, y: 0, rotation: 18, opacity: 1 }, { x: 0, y: -800, rotation: 238, duration: 0.7, ease: "power2.out" }, 0);
+  tl.fromTo("#p4-b3", { x: 0, y: 0, rotation: -8, opacity: 1 }, { x: 843, y: -407, rotation: -228, duration: 0.7, ease: "power2.out" }, 0);
+  tl.fromTo("#p4-b4", { x: 0, y: 0, rotation: 9, opacity: 1 }, { x: 1083, y: 491, rotation: 229, duration: 0.7, ease: "power2.out" }, 0);
+  tl.fromTo("#p4-logo", { opacity: 0, scale: 2.0, rotation: 0 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.12, ease: "power4.in" }, 0.000);
+  tl.fromTo("#p4-wm", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.22, ease: "power3.out" }, 0.12);
+  tl.to("#p4-stage", { keyframes: [{ x: 20.0, y: 8.0, duration: 0.057, ease: "sine.inOut" }, { x: -16.0, y: 8.0, duration: 0.057, ease: "sine.inOut" }, { x: 11.0, y: 4.4, duration: 0.057, ease: "sine.inOut" }, { x: -7.0, y: 3.5, duration: 0.057, ease: "sine.inOut" }, { x: 3.0, y: 1.2, duration: 0.057, ease: "sine.inOut" }, { x: 0.0, y: 0.0, duration: 0.057, ease: "sine.inOut" }] }, 0.000);
+  tl.to("#p4-stage", { scale: 1.06, transformOrigin: "300px 600px", duration: 0.07, ease: "power2.out" }, 0.000);
+  tl.to("#p4-stage", { scale: 1.0, duration: 0.25, ease: "power2.inOut" }, 0.070);
+  tl.fromTo("#p4-k1", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 0.964);
+  tl.fromTo("#p4-k2", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 1.064);
+  tl.fromTo("#p4-k3", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 1.164);
+  tl.to("#p4-k1", { scale: 1.18, duration: 0.1, yoyo: true, repeat: 1, ease: "power1.out" }, 2.467);
+  tl.fromTo("#p4-lb", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 1.566);
+  tl.fromTo("#p4-notif", { opacity: 0, y: -50 }, { opacity: 1, y: 0, duration: 0.32, ease: "expo.out" }, 2.727);
+  tl.set("#p4-p0", { opacity: 1 }, 2.947);
+  tl.fromTo("#p4-p0", { y: -700, rotation: 0 }, { keyframes: [{ y: 280, rotation: 300, duration: 0.4, ease: "power2.in" }, { opacity: 0, scale: 0.6, duration: 0.08 }] }, 2.947);
+  tl.set("#p4-p1", { opacity: 1 }, 3.067);
+  tl.fromTo("#p4-p1", { y: -700, rotation: 0 }, { keyframes: [{ y: 260, rotation: 360, duration: 0.4, ease: "power2.in" }, { opacity: 0, scale: 0.6, duration: 0.08 }] }, 3.067);
+  tl.fromTo("#p4-amt", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.4)" }, 3.687);
+  tl.to("#p4-notif", { scale: 1.05, duration: 0.246, yoyo: true, repeat: 3, ease: "sine.inOut" }, 3.787);
+
+  window.__timelines["p4"] = tl;
+</script>
+</template>

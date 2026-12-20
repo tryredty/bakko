@@ -1,0 +1,86 @@
+[
+  {
+    "id": "w0",
+    "text": "Fin",
+    "start": 0.16,
+    "end": 0.4
+  },
+  {
+    "id": "w1",
+    "text": "de",
+    "start": 0.64,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "journée,",
+    "start": 0.72,
+    "end": 1.44
+  },
+  {
+    "id": "w3",
+    "text": "zéro",
+    "start": 1.44,
+    "end": 2
+  },
+  {
+    "id": "w4",
+    "text": "contre",
+    "start": 2.16,
+    "end": 2.64
+  },
+  {
+    "id": "w5",
+    "text": "410",
+    "start": 2.64,
+    "end": 3.44
+  },
+  {
+    "id": "w6",
+    "text": "francs.",
+    "start": 3.44,
+    "end": 3.92
+  },
+  {
+    "id": "w7",
+    "text": "De",
+    "start": 3.92,
+    "end": 4.08
+  },
+  {
+    "id": "w8",
+    "text": "quoi",
+    "start": 4.08,
+    "end": 4.32
+  },
+  {
+    "id": "w9",
+    "text": "payer",
+    "start": 4.32,
+    "end": 4.56
+  },
+  {
+    "id": "w10",
+    "text": "mon",
+    "start": 4.56,
+    "end": 4.72
+  },
+  {
+    "id": "w11",
+    "text": "forfait",
+    "start": 4.72,
+    "end": 5.2
+  },
+  {
+    "id": "w12",
+    "text": "Internet",
+    "start": 5.2,
+    "end": 5.6
+  },
+  {
+    "id": "w13",
+    "text": "?",
+    "start": 5.6,
+    "end": 5.84
+  }
+]

@@ -1,0 +1,560 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p3.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-10000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/billet-1000.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/logo.svg\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/img/billets/piece-500.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#p6-cm\" for y between 5.63s and 5.81s.",
+        "selector": "#p6-cm",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\DG\\Downloads\\site_bakko\\pub-bakko\\video3\\compositions\\p6.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 7,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 37.427,
+        "selector": "#p6-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -4.17,
+          "top": -18.48,
+          "right": 1108.01,
+          "bottom": 1958.74,
+          "width": 1112.18,
+          "height": 1977.22
+        },
+        "containerSelector": "#p6 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 4.17,
+          "right": 28.01,
+          "top": 18.48,
+          "bottom": 38.74
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/p6.html",
+        "bbox": {
+          "x": -4.17,
+          "y": -18.48,
+          "width": 1112.18,
+          "height": 1977.22
+        },
+        "firstSeen": 35.379,
+        "lastSeen": 37.427,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.379,
+          37.427
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.081,
+        "selector": "#p1-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1.29,
+          "top": -5.7,
+          "right": 1088.65,
+          "bottom": 1931.96,
+          "width": 1089.94,
+          "height": 1937.66
+        },
+        "containerSelector": "#p1 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 8.65,
+          "top": 5.7,
+          "bottom": 11.96
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/p1.html",
+        "bbox": {
+          "x": -1.29,
+          "y": -5.7,
+          "width": 1089.94,
+          "height": 1937.66
+        },
+        "firstSeen": 2.081,
+        "lastSeen": 6.243,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.081,
+          6.243
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 14.568,
+        "selector": "#p2-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -2.9,
+          "top": -12.83,
+          "right": 1099.46,
+          "bottom": 1946.91,
+          "width": 1102.36,
+          "height": 1959.74
+        },
+        "containerSelector": "#p2 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 2.9,
+          "right": 19.46,
+          "top": 12.83,
+          "bottom": 26.91
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/p2.html",
+        "bbox": {
+          "x": -2.9,
+          "y": -12.83,
+          "width": 1102.36,
+          "height": 1959.74
+        },
+        "firstSeen": 14.568,
+        "lastSeen": 14.568,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.568
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.16,
+        "selector": "#p2-r",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 129.47,
+          "top": 534.87,
+          "right": 417.37,
+          "bottom": 614.82,
+          "width": 287.9,
+          "height": 79.95
+        },
+        "containerSelector": "#p2-z",
+        "text": "Récupéré :",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/p2.html",
+        "bbox": {
+          "x": 129.47,
+          "y": 534.87,
+          "width": 287.9,
+          "height": 79.95
+        },
+        "firstSeen": 17.16,
+        "lastSeen": 17.16,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.16
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 18.73,
+        "selector": "#p3-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1.08,
+          "top": -4.77,
+          "right": 1087.24,
+          "bottom": 1930.01,
+          "width": 1088.32,
+          "height": 1934.78
+        },
+        "containerSelector": "#p3 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 7.24,
+          "top": 4.77,
+          "bottom": 10.01
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/p3.html",
+        "bbox": {
+          "x": -1.08,
+          "y": -4.77,
+          "width": 1088.32,
+          "height": 1934.78
+        },
+        "firstSeen": 18.73,
+        "lastSeen": 18.73,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.73
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 22.892,
+        "selector": "#p4-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -2.46,
+          "top": -10.91,
+          "right": 1096.54,
+          "bottom": 1942.88,
+          "width": 1099.01,
+          "height": 1953.79
+        },
+        "containerSelector": "#p4 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 2.46,
+          "right": 16.54,
+          "top": 10.91,
+          "bottom": 22.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/p4.html",
+        "bbox": {
+          "x": -2.46,
+          "y": -10.91,
+          "width": 1099.01,
+          "height": 1953.79
+        },
+        "firstSeen": 22.892,
+        "lastSeen": 22.892,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.892
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 27.054,
+        "selector": "#p5-d",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 129.84,
+          "top": 298.85,
+          "right": 632.6,
+          "bottom": 490.93,
+          "width": 502.77,
+          "height": 192.08
+        },
+        "containerSelector": "#p5-j",
+        "text": "Dépôt ?",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.67,
+        "dataAttributes": {},
+        "sourceFile": "compositions/p5.html",
+        "bbox": {
+          "x": 129.84,
+          "y": 298.85,
+          "width": 502.77,
+          "height": 192.08
+        },
+        "firstSeen": 27.054,
+        "lastSeen": 27.054,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.054
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 27.054,
+        "selector": "#p5-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -2.28,
+          "top": -10.11,
+          "right": 1095.32,
+          "bottom": 1941.19,
+          "width": 1097.6,
+          "height": 1951.3
+        },
+        "containerSelector": "#p5 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 2.28,
+          "right": 15.32,
+          "top": 10.11,
+          "bottom": 21.19
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/p5.html",
+        "bbox": {
+          "x": -2.28,
+          "y": -10.11,
+          "width": 1097.6,
+          "height": 1951.3
+        },
+        "firstSeen": 27.054,
+        "lastSeen": 27.054,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.054
+        ]
+      }
+    ],
+    "duration": 37.46,
+    "samples": [
+      2.081,
+      6.243,
+      10.406,
+      14.568,
+      18.73,
+      22.892,
+      27.054,
+      31.217,
+      35.379,
+      37.427
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.081,
+      10.406,
+      18.73,
+      27.054,
+      35.379
+    ],
+    "checked": 17,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 300
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

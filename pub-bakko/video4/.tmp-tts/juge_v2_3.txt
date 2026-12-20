@@ -1,0 +1,53 @@
+{
+ "transcription": "Même shawarma, deux téléphones, mais un seul te rembourse. À gauche, deux mille cinq cents francs, je paie, et rien. Même pas merci. À droite, je paie pareil, je scanne, et hop, cent cinquante francs qui reviennent direct ! Le barbier ? Plus deux cents ! Le jus ? Plus soixante ! Et à gauche ? Toujours zéro... la tristesse. Fin de journée : zéro contre quatre cent dix francs ! De quoi payer mon forfait internet ! Et merci à vous : les cinq cents places fondateurs sont parties en moins de trois jours ! Les inscriptions continuent sur bakko point win, et il y aura des lots à gagner pour les inscrits ! Alors, team gauche ou team droite ? Dis-le en commentaire !",
+ "problemes": [
+  "Aucun mot oublié ou déformé par rapport au texte fourni : les chiffres ('deux mille cinq cents', 'cent cinquante', 'deux cents', 'quatre cent dix') et le nom de domaine ('bakko point win') sont parfaitement articulés.",
+  "Accentuation et intonation très métropolitaines/lisses : il manque les codes et les intonations de la jeunesse urbaine de Lomé pour une pub TikTok locale."
+ ],
+ "lignes": [
+  {
+   "ligne": "Même shawarma, deux téléphones… mais un seul te rembourse !",
+   "avis": "Accroche claire et rythmée, bonne mise en place du concept."
+  },
+  {
+   "ligne": "À gauche : deux mille cinq cents francs, je paie… et rien. Même pas merci.",
+   "avis": "Le ton blasé et déçu fonctionne bien, le petit soupir sur 'Même pas merci' est efficace."
+  },
+  {
+   "ligne": "À droite : je paie pareil, je scanne… et hop ! Cent cinquante francs qui reviennent direct !",
+   "avis": "Bonne rupture, voix souriante et dynamique, même si ça pourrait être encore un cran plus explosif."
+  },
+  {
+   "ligne": "Le barbier ? Plus deux cents ! Le jus ? Plus soixante !",
+   "avis": "Pétillant et bien rythmé, les chiffres ressortent clairement."
+  },
+  {
+   "ligne": "Et à gauche ? Toujours zéro… la tristesse.",
+   "avis": "Bon contraste 'dégouté/morose', la rupture d'énergie est bien marquée."
+  },
+  {
+   "ligne": "Fin de journée : zéro… contre quatre cent dix francs ! De quoi payer mon forfait internet !",
+   "avis": "L'enthousiasme est communicatif, l'argument forfait passe très bien."
+  },
+  {
+   "ligne": "Et merci à vous : les cinq cents places fondateurs sont parties en moins de trois jours !",
+   "avis": "Ton sincère et dynamique, l'effet de rareté (FOMO) est bien posé."
+  },
+  {
+   "ligne": "Les inscriptions continuent sur bakko point win, et il y aura des lots à gagner pour les inscrits !",
+   "avis": "Excellente clarté sur 'bakko point win', l'annonce des lots relance bien l'intérêt."
+  },
+  {
+   "ligne": "Alors, team gauche ou team droite ? Dis-le en commentaire !",
+   "avis": "Call-to-action vif et engageant, bon format TikTok."
+  }
+ ],
+ "notes": {
+  "energie": 8.5,
+  "emotion": 8.0,
+  "clarte": 9.5,
+  "naturel": 7.5,
+  "envie_de_s_inscrire": 8.0
+ },
+ "verdict": "Prise techniquement impeccable avec un respect parfait du texte et un jeu de contraste gauche/droite très réussi. Pour une diffusion à Lomé, la voix sonne cependant très studio/européenne ; une interprétation avec un zeste d'intonations locales ou un flow plus street-Togo rendrait le spot encore plus percutant auprès de la cible jeune."
+}
