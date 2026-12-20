@@ -11,9 +11,9 @@
   const PAGE_LOADED_AT = Date.now();
 
   const STORAGE_KEYS = {
-    USER: 'bakko_vip_member_v3',
+    USER: 'bakko_vip_member_v2', // inchangée : les inscrits existants retrouvent leur Pass
     STATS: 'bakko_waitlist_stats_v3',
-    MERCHANT: 'bakko_merchant_lead_v3'
+    MERCHANT: 'bakko_merchant_lead_v2'
   };
 
   // Aucune valeur fictive : tant que le serveur n'a pas répondu, on n'affiche aucun chiffre.
