@@ -1,0 +1,56 @@
+[
+  {
+    "id": "w0",
+    "text": "Baco,",
+    "start": 0,
+    "end": 0.64
+  },
+  {
+    "id": "w1",
+    "text": "ton",
+    "start": 0.72,
+    "end": 0.8
+  },
+  {
+    "id": "w2",
+    "text": "argent",
+    "start": 0.96,
+    "end": 1.2
+  },
+  {
+    "id": "w3",
+    "text": "revient.",
+    "start": 1.2,
+    "end": 1.84
+  },
+  {
+    "id": "w4",
+    "text": "Réserve",
+    "start": 1.84,
+    "end": 2.32
+  },
+  {
+    "id": "w5",
+    "text": "ta",
+    "start": 2.32,
+    "end": 2.48
+  },
+  {
+    "id": "w6",
+    "text": "place",
+    "start": 2.48,
+    "end": 2.64
+  },
+  {
+    "id": "w7",
+    "text": "sur",
+    "start": 2.64,
+    "end": 2.8
+  },
+  {
+    "id": "w8",
+    "text": "Baco.win",
+    "start": 2.8,
+    "end": 3.6
+  }
+]

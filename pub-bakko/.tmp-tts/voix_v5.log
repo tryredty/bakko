@@ -1,0 +1,45 @@
+gemini-3.8-flash-tts : quota atteint
+gemini-3.1-flash-tts : échec
+âœ— audio engine â†’ C:\Users\DG\Downloads\site_bakko\pub-bakko\.tmp-tts\take_meta.json
+  tts: gemini  Â·  heygen credential: yes  Â·  ran: tts
+  voices: 0 of 1  Â·  bgm: none  Â·  sfx: 0
+  total voice duration: 0s
+
+anomalies:
+  - line take: TTS failed â€” omitted (Unsupported Gemini TTS model: gemini-3.1-flash-tts)
+Â· tts: gemini Â· voice Laomedeia Â· 1 line(s)
+âš  line take: TTS failed â€” omitted (Unsupported Gemini TTS model: gemini-3.1-flash-tts)
+âœ— audio engine: no voice line was made: all 1 failed with gemini (reasons above). Fix the cause and run again.
+
+gemini-2.5-pro-preview-tts : quota atteint
+gemini-3.8-flash-lite-tts : OK
+prise : 48.71 s -> 46.70 s après nettoyage des pauses
+  L01   0.00-  2.14  reconnus 6/6
+  L02   2.14-  5.02  reconnus 9/9
+  L03   5.02-  7.36  reconnus 5/6
+  L04   7.20-  8.48  reconnus 1/3
+  L05   8.68-  9.80  reconnus 2/2
+  L06   9.88- 13.52  reconnus 7/9
+  L07  13.52- 17.20  reconnus 12/14
+  L08  17.12- 21.32  reconnus 10/12
+  L09  21.32- 26.80  reconnus 16/18
+  L10  26.60- 30.48  reconnus 9/13
+  L11  30.20- 32.88  reconnus 6/8
+  L12  32.92- 36.76  reconnus 14/15
+  L13  36.76- 43.00  reconnus 22/23
+  L14  43.04- 46.64  reconnus 9/11
+l01   0.00-  2.14  (2.14 s, 18.7 car/s)  À Lomé, chaque jour, tu dépenses.
+l02   2.14-  4.95  (2.81 s, 22.1 car/s)  Un shawarma. Une coupe chez le barbier. Des baskets.
+l03   4.95-  7.30  (2.35 s, 14.9 car/s)  Et tout cet argent… il part.
+l04   7.30-  8.54  (1.24 s, 16.1 car/s)  Et s'il revenait ?
+l05   8.54-  9.84  (1.30 s, 13.1 car/s)  Voici Bakko !
+l06   9.84- 13.46  (3.62 s, 15.5 car/s)  Tu paies comme d'habitude : en espèces, Mixx ou Flooz.
+l07  13.46- 17.16  (3.70 s, 18.1 car/s)  Tu scannes le QR Bakko à la caisse, le vendeur valide en deu
+l08  17.16- 21.32  (4.16 s, 16.3 car/s)  Et boum ! Une partie de ton argent revient direct sur ton té
+l09  21.32- 26.57  (5.25 s, 18.8 car/s)  Ton solde grimpe à chaque achat. Dès deux cents francs, tu l
+l10  26.57- 30.17  (3.59 s, 17.3 car/s)  Et dès dix mille francs, tu retires ton argent sur Mixx ou F
+l11  30.17- 32.90  (2.73 s, 16.5 car/s)  C'est gratuit, et ça marche même en espèces !
+l12  32.90- 36.73  (3.84 s, 19.0 car/s)  L'appli arrive bientôt à Lomé, mais il n'y a que cinq cents 
+l13  36.73- 43.02  (6.29 s, 19.7 car/s)  Inscris-toi vite sur la liste d'attente, et tu reçois cinq c
+l14  43.02- 46.70  (3.68 s, 19.6 car/s)  Bakko. Ton argent revient ! Réserve ta place sur bakko point
+OK : audio_meta.json écrit, 14 lignes

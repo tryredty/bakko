@@ -1,0 +1,3 @@
+{ "provider": "gemini", "tts_model": "gemini-3.8-flash-tts", "voice": "Kore", "lang": "fr",
+  "style": "Voix off publicitaire française, chaleureuse, naturelle, sourire dans la voix.",
+  "lines": [ { "id": "gtest", "text": "Bakko. Ton argent revient." } ], "bgm": { "mode": "none" } }

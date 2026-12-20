@@ -281,7 +281,7 @@ function handleVip(ss, payload) {
   var nowStr = Utilities.formatDate(new Date(), 'Africa/Lome', 'yyyy-MM-dd HH:mm:ss');
 
   var vipSheet = ss.getSheetByName('Inscriptions_VIP');
-  var newRow = [nowStr, '#' + pad4(memberNumber), formattedName, "'" + vPhone.formatted, neighborhood, refCode, referredBy, isFounder ? 500 : 0, isFounder ? 'Inscrit (à activer)' : 'Inscrit (sans bonus)'];
+  var newRow = [nowStr, '#' + pad4(memberNumber), formattedName, vPhone.formatted, neighborhood, refCode, referredBy, isFounder ? 500 : 0, isFounder ? 'Inscrit (à activer)' : 'Inscrit (sans bonus)'];
   vipSheet.appendRow(newRow);
   SpreadsheetApp.flush();
   rows.push(newRow);

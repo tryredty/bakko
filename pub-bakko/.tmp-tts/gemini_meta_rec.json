@@ -1,0 +1,54 @@
+{
+  "tts_provider": "recording",
+  "voice_id": null,
+  "voice_credit": "Voice: your own recording",
+  "bgm": null,
+  "bgm_pending": false,
+  "bgm_provider": null,
+  "bgm_pid": null,
+  "bgm_log": null,
+  "bgm_mode": null,
+  "bgm_target_duration_s": null,
+  "bgm_seed_duration_s": null,
+  "bgm_loop_count": null,
+  "bgm_replaces": null,
+  "voices": [
+    {
+      "id": "t01",
+      "path": "assets/voice/t01.wav",
+      "duration_s": 1.98,
+      "words": [],
+      "source": "recording"
+    },
+    {
+      "id": "t02",
+      "path": "assets/voice/t02.wav",
+      "duration_s": 3.61,
+      "words": [],
+      "source": "recording"
+    },
+    {
+      "id": "t03",
+      "path": "assets/voice/t03.wav",
+      "duration_s": 2.84,
+      "words": [],
+      "source": "recording"
+    },
+    {
+      "id": "t04",
+      "path": "assets/voice/t04.wav",
+      "duration_s": 1.29,
+      "words": [],
+      "source": "recording"
+    },
+    {
+      "id": "t05",
+      "path": "assets/voice/t05.wav",
+      "duration_s": 1.53,
+      "words": [],
+      "source": "recording"
+    }
+  ],
+  "sfx": [],
+  "total_duration_s": 11.25
+}

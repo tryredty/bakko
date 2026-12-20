@@ -1,0 +1,77 @@
+gemini-3.8-flash-tts : quota atteint
+gemini-3.1-flash-tts : échec
+âœ— audio engine â†’ C:\Users\DG\Downloads\site_bakko\pub-bakko\.tmp-tts\take_meta.json
+  tts: gemini  Â·  heygen credential: yes  Â·  ran: tts
+  voices: 0 of 1  Â·  bgm: none  Â·  sfx: 0
+  total voice duration: 0s
+
+anomalies:
+  - line take: TTS failed â€” omitted (Unsupported Gemini TTS model: gemini-3.1-flash-tts)
+Â· tts: gemini Â· voice Laomedeia Â· 1 line(s)
+âš  line take: TTS failed â€” omitted (Unsupported Gemini TTS model: gemini-3.1-flash-tts)
+âœ— audio engine: no voice line was made: all 1 failed with gemini (reasons above). Fix the cause and run again.
+
+gemini-2.5-pro-preview-tts : quota atteint
+gemini-3.8-flash-lite-tts : OK
+prise : 47.98 s -> 46.52 s après nettoyage des pauses
+  [ 0.00- 0.49] L1 À Lomé,
+  [ 0.62- 1.68] L1 chaque jour tu dépenses.
+  [ 2.08- 2.91] L2 Un chawarma,
+  [ 3.18- 5.40] L2 une coupe chez le barbier, des baskets.
+  [ 5.68- 5.81] L3 Et
+  [ 5.91- 6.67] L3 tout cet argent
+  [ 6.98- 7.06] L3 part.
+  [ 7.14- 7.36] L4 Et s'il revenait ?
+  [ 7.67- 8.57] L5 Voici
+  [ 8.89- 9.03] L5 Bako.
+  [ 9.20- 9.96] L6 Tu payes
+  [10.05-10.16] L6 comme d'habitude,
+  [10.50-11.03] L6 en es-
+  [11.19-11.91] L6 pèces,
+  [12.15-12.42] L6 Mix
+  [12.50-12.84] L6 ou Flouz.
+  [13.02-13.43] L7 Tu scannes le QR Bako à la caisse,
+  [13.63-14.07] L7 le vendeur valide en deux secondes
+  [14.28-16.18] L8 et boum,
+  [16.47-18.06] L8 une partie de
+  [18.21-18.59] L8 ton argent revient direct sur ton téléphone.
+  [18.95-19.48] L9 Ton solde grimpe
+  [19.59-21.70] L9 à chaque achat.
+  [21.88-22.11] L9 Dès deux cents francs,
+  [22.19-22.94] L9 tu le convertis en forfait internet ou appels.
+  [23.05-23.77] L10 Et dès deux mille francs,
+  [24.18-25.23] L10 tu retires ton argent sur Mix ou Flouz.
+  [25.51-27.24] L11 C'est gratuit
+  [27.77-28.51] L11 et ça marche même en es-
+  [28.84-30.47] L11 pèces.
+  [30.85-31.53] L12 L'appli arrive bientôt à Lomé,
+  [31.88-32.82] L12 mais il n'y a
+  [32.89-33.11] L12 que cinq cents
+  [33.45-35.13] L12 places au lancement.
+  [35.35-35.72] L13 Inscris-toi vite sur la liste d'attente.
+  [35.82-36.49] L13 Cinq cents francs de bonus de départ
+  [36.57-37.23] L13 débloqués dès ton premier achat.
+  [37.50-37.64] L13 Ba-
+  [37.74-39.17] L13 ko,
+  [39.40-39.52] L14 ton argent revient.
+  [39.60-41.09] L14 Réserve ta place sur bako.win
+  [41.33-42.74] L? 
+  [43.05-43.19] L? 
+  [43.28-43.40] L? 
+  [43.75-44.44] L? 
+  [44.80-46.52] L? 
+l01   0.00-  1.88  (1.88 s, 21.3 car/s)  À Lomé, chaque jour, tu dépenses.
+l02   1.88-  5.54  (3.66 s, 16.9 car/s)  Un shawarma. Une coupe chez le barbier. Des baskets.
+l03   5.54-  7.10  (1.56 s, 22.4 car/s)  Et tout cet argent… il part.
+l04   7.10-  7.51  (0.42 s, 48.1 car/s)  Et s'il revenait ?
+l05   7.51-  9.12  (1.60 s, 10.6 car/s)  Voici Bakko !
+l06   9.12- 12.93  (3.82 s, 14.7 car/s)  Tu paies comme d'habitude : en espèces, Mixx ou Flooz.
+l07  12.93- 14.18  (1.24 s, 53.9 car/s)  Tu scannes le QR Bakko à la caisse, le vendeur valide en deu
+l08  14.18- 18.77  (4.59 s, 14.8 car/s)  Et boum ! Une partie de ton argent revient direct sur ton té
+l09  18.77- 23.00  (4.23 s, 23.4 car/s)  Ton solde grimpe à chaque achat. Dès deux cents francs, tu l
+l10  23.00- 25.37  (2.37 s, 26.6 car/s)  Et dès deux mille francs, tu retires ton argent sur Mixx ou 
+l11  25.37- 30.66  (5.30 s,  8.5 car/s)  C'est gratuit, et ça marche même en espèces !
+l12  30.66- 35.24  (4.58 s, 15.9 car/s)  L'appli arrive bientôt à Lomé, mais il n'y a que cinq cents 
+l13  35.24- 39.28  (4.04 s, 25.7 car/s)  Inscris-toi vite sur la liste d'attente : cinq cents francs 
+l14  39.28- 46.52  (7.23 s, 10.0 car/s)  Bakko. Ton argent revient ! Réserve ta place sur bakko point
+OK : audio_meta.json écrit, 14 lignes
