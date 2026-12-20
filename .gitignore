@@ -1,1 +1,16 @@
+# Dépendances et build
+node_modules/
+dist/
 .vercel
+
+# Données personnelles des inscrits (ne jamais versionner)
+data/
+inscriptions_bakko.xlsx
+inscriptions_bakko.csv
+*.tmp.*
+
+# Environnement et OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
