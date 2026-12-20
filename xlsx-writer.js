@@ -255,7 +255,7 @@ function generateBakkoWorkbookBuffer({ stats, vip, merchants }) {
     ['Places prises de base', { v: 0, s: 4 }, 'Aucune base fictive : uniquement les vraies inscriptions'],
     ['Nouvelles inscriptions (temps réel)', { v: realCount, f: 'COUNTA(Inscriptions_VIP!A2:A1000)', s: 4 }, 'Calculé automatiquement depuis Inscriptions_VIP'],
     [{ v: 'Total places prises', s: 3 }, { v: totalClaimed, f: 'MIN(B3,B4+B5)', s: 5 }, { v: 'Actualisé automatiquement', s: 3 }],
-    [{ v: 'Places restantes', s: 3 }, { v: remaining, f: 'MAX(0,B3-B6)', s: 5 }, { v: 'Avant clôture des 500 places', s: 3 }],
+    [{ v: 'Places restantes', s: 3 }, { v: remaining, f: 'MAX(0,B3-B6)', s: 5 }, { v: 'Avant clôture des places Fondateur', s: 3 }],
     ['Taux de remplissage', { v: fillRatio, f: 'B6/B3', s: 7 }, 'Pourcentage'],
     ['Demandes Commerçants', { v: merchants.length, f: 'COUNTA(Commercants!A2:A1000)', s: 4 }, 'Onglet Commercants'],
     [],
@@ -283,11 +283,11 @@ function generateBakkoWorkbookBuffer({ stats, vip, merchants }) {
     ],
     [
       { v: 'TOTAL', s: 3 },
-      { v: 224, f: 'SUM(B12:B17)', s: 5 },
+      { v: 0, f: 'SUM(B12:B17)', s: 5 },
       { v: realCount, f: 'SUM(C12:C17)', s: 5 },
-      { v: 224 + realCount, f: 'SUM(D12:D17)', s: 5 },
-      { v: 500, s: 5 },
-      { v: (224 + realCount) / 500, f: 'D18/E18', s: 7 }
+      { v: realCount, f: 'SUM(D12:D17)', s: 5 },
+      { v: stats.totalSpots, s: 5 },
+      { v: realCount / stats.totalSpots, f: 'D18/E18', s: 7 }
     ]
   ];
 

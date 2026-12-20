@@ -13,7 +13,7 @@
  */
 
 var SPREADSHEET_ID = '1gnp2dTapBaByb2w_o6w5u5OrQEDTaxZezjDdvaji0cM';
-var TOTAL_SPOTS = 500;
+var TOTAL_SPOTS = 1000;
 
 // Délai minimum entre l'affichage du formulaire et l'envoi (un humain met plus de 3 s).
 var MIN_FILL_MS = 3000;
@@ -266,7 +266,7 @@ function handleVip(ss, payload) {
   }
 
   if (rows.length >= TOTAL_SPOTS) {
-    return jsonResponse({ ok: false, full: true, error: 'Les 500 places Membre Fondateur sont complètes.', stats: computeStats(ss, rows) });
+    return jsonResponse({ ok: false, full: true, error: 'Les 1 000 places Membre Fondateur sont complètes.', stats: computeStats(ss, rows) });
   }
 
   // Un code parrain inconnu est ignoré (pas d'erreur bloquante pour l'utilisateur).

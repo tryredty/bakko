@@ -184,7 +184,7 @@
     const bar = document.getElementById('hero-progress-bar');
     if (bar) bar.style.width = pct + '%';
 
-    // Désactiver proprement le formulaire si les 500 places sont atteintes
+    // Désactiver proprement le formulaire si toutes les places sont atteintes
     const submitBtn = document.getElementById('submit-vip-btn');
     const submitLabel = document.getElementById('submit-vip-label');
     if (submitBtn && submitLabel) {
@@ -362,7 +362,7 @@
     const waMessage =
       'Salut ! Je viens de bloquer mon Pass VIP Membre Fondateur ' + numStr +
       ' sur BAKKO, la nouvelle appli a Lome qui te rembourse une partie de tes achats (convertible en forfaits internet et appel des 200 F, ou retrait Mixx/Flooz des 10 000 F).\n\n' +
-      'Inscris-toi en 15 sec avec mon lien pour recevoir +500 FCFA offerts au lancement avant la cloture des 500 places :\n' +
+      'Inscris-toi en 15 sec avec mon lien pour recevoir +500 FCFA offerts au lancement avant la cloture des places Fondateur :\n' +
       personalLink;
     document.getElementById('whatsapp-share-btn').href = 'https://wa.me/?text=' + encodeURIComponent(waMessage);
 
