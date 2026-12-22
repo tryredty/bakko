@@ -921,10 +921,13 @@
               Espace Commerçants &amp; Gérants
             </span>
             <h2 class="font-display font-black text-2xl sm:text-3xl mt-3 leading-tight">
-              Vous avez un fast-food, barbershop, maquis moderne ou boutique à Lomé ?
+              Vous tenez un commerce ouvert à Lomé ? Recevez des clients Bakko.
             </h2>
             <p class="text-slate-300 text-sm sm:text-base mt-2 font-medium leading-relaxed">
-              Rejoignez les <strong class="text-white">25 premiers partenaires pilotes</strong> : <strong class="text-bakko-gold">5 000 FCFA de budget fidélité offerts</strong> et mise en avant dans nos vidéos TikTok à Lomé. Zéro abonnement fixe.
+              Pas d'abonnement : vous proposez votre pourcentage et vous le versez seulement quand un client Bakko achète chez vous, sur place ou en commandant dans l'appli. Pour le lancement, nous choisissons <strong class="text-white">25 commerces</strong>. Ils reçoivent <strong class="text-bakko-gold">5 000 FCFA de budget cashback</strong>, un QR code imprimé pour la vente sur place et un passage dans nos vidéos TikTok.
+            </p>
+            <p class="text-slate-300 text-sm mt-3 font-medium leading-relaxed">
+              Réservé aux propriétaires et aux gérants qui peuvent décider.
             </p>
           </div>
           <button
@@ -932,7 +935,7 @@
             onclick="openModal('merchant-modal')"
             class="shrink-0 w-full lg:w-auto min-h-[54px] bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base px-6 py-3.5 rounded-2xl shadow-emerald-glow transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
           >
-            <span>Devenir Commerce Partenaire</span>
+            <span>Voir si mon commerce peut entrer</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
               <line x1="5" y1="12" x2="19" y2="12"/>
               <polyline points="12 5 19 12 12 19"/>
@@ -1153,6 +1156,7 @@
           <li><strong>Numéro WhatsApp (+228) :</strong> pour vous transmettre le lien d'accès au lancement et rattacher votre bonus.</li>
           <li><strong>Quartier à Lomé :</strong> pour prioriser les zones de déploiement de nos commerçants partenaires.</li>
           <li><strong>Code parrain (facultatif) :</strong> pour comptabiliser les invitations dans le concours de pré-lancement.</li>
+          <li><strong>Demande commerçant :</strong> nom et WhatsApp du responsable, nom, catégorie, emplacement, mode de vente, ancienneté, fréquentation, achat moyen, commission proposée et attentes du commerce, pour étudier la demande et organiser une visite.</li>
         </ul>
         <p>Aucune donnée bancaire, aucun code secret Mobile Money et aucune pièce d'identité ne sont demandés sur cette page.</p>
         <h4 class="font-display font-bold text-bakko-dark text-base">3. Base légale &amp; Finalités</h4>
@@ -1258,8 +1262,8 @@
     <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between gap-3 bg-bakko-dark text-white">
         <div>
-          <span class="text-[11px] font-extrabold uppercase tracking-wider text-bakko-green">25 Places Pilotes • Lomé</span>
-          <h3 id="merchant-title" class="font-display font-black text-xl">Devenir Commerce Partenaire</h3>
+          <h3 id="merchant-title" class="font-display font-black text-xl">Devenir commerce partenaire</h3>
+          <p id="merchant-progress" class="text-xs font-semibold text-slate-300 mt-0.5">Étape 1 sur 5</p>
         </div>
         <button type="button" onclick="closeModal('merchant-modal')" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer" aria-label="Fermer">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
@@ -1268,76 +1272,264 @@
         </button>
       </div>
 
-      <div class="p-6 overflow-y-auto">
-        <form id="merchant-form" class="space-y-4 relative" novalidate>
+      <div class="h-1 bg-slate-100 shrink-0"><div id="merchant-bar" class="h-1 bg-bakko-green transition-all duration-300" style="width:20%"></div></div>
+      <div id="merchant-scroll" class="p-5 sm:p-6 overflow-y-auto">
+        <form id="merchant-form" class="relative" novalidate>
           <!-- Champ piège anti-robot : invisible pour les humains, ne pas remplir -->
-                <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
-                  <label for="m-website">Ne pas remplir ce champ</label>
-                  <input type="text" id="m-website" name="website" tabindex="-1" autocomplete="off" />
-                </div>
-          <div class="text-xs sm:text-sm text-slate-700 bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 font-medium flex items-start gap-2.5">
-            <svg class="w-5 h-5 text-bakko-greenDark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-              <rect x="3" y="8" width="18" height="4" rx="1"/>
-              <path d="M12 8v13"/>
-              <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
-              <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
-            </svg>
-            <span><strong class="text-bakko-dark">Offre Lancement :</strong> 5 000 FCFA de budget cashback offerts + chevalet QR imprimé gratuit + passage vidéo TikTok dans votre boutique.</span>
+          <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+            <label for="m-website">Ne pas remplir ce champ</label>
+            <input type="text" id="m-website" name="website" tabindex="-1" autocomplete="off" />
           </div>
 
-          <div id="merchant-error" class="hidden bg-rose-50 border border-rose-200 text-rose-700 rounded-xl px-3.5 py-2.5 text-xs font-semibold"></div>
-
-          <div>
-            <label for="m-name" class="block text-xs font-bold text-bakko-dark mb-1">Nom du commerce / boutique *</label>
-            <input type="text" id="m-name" required placeholder="Ex : Tasty Shawarma UL, King's Barber..." class="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-sm font-semibold" />
+          <!-- ÉTAPE 1 : donner envie et expliquer -->
+          <div data-mstep class="space-y-5">
+            <h4 tabindex="-1" class="font-display font-black text-2xl text-bakko-dark leading-tight outline-none">Faites venir des clients. Payez seulement s'ils achètent.</h4>
+            <ol class="space-y-3 text-sm text-slate-700 font-medium leading-relaxed">
+              <li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-bakko-greenSoft text-bakko-greenDark font-display font-black flex items-center justify-center">1</span><span>Un client Bakko achète chez vous au prix normal : <strong class="text-bakko-dark">sur place</strong>, en scannant votre QR code, ou <strong class="text-bakko-dark">en ligne</strong>, en commandant dans l'appli.</span></li>
+              <li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-bakko-greenSoft text-bakko-greenDark font-display font-black flex items-center justify-center">2</span><span>Vous versez une <strong class="text-bakko-dark">petite commission sur cet achat</strong>. C'est vous qui proposez le pourcentage.</span></li>
+              <li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-bakko-greenSoft text-bakko-greenDark font-display font-black flex items-center justify-center">3</span><span>Le client récupère une partie de cette commission. Il a une bonne raison de revenir chez vous.</span></li>
+            </ol>
+            <div class="rounded-2xl bg-bakko-greenSoft p-4 text-sm">
+              <p class="font-bold text-bakko-dark mb-2">Si votre commerce fait partie des 25 choisis :</p>
+              <ul class="space-y-2 font-medium text-slate-700">
+                <li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>5 000 FCFA de budget cashback offerts</span></li>
+                <li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Un QR code imprimé gratuit, si vous vendez sur place</span></li>
+                <li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Un passage dans nos vidéos TikTok</span></li>
+                <li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 text-bakko-greenDark" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Aucun abonnement</span></li>
+              </ul>
+            </div>
+            <button type="button" onclick="goToClientSignup()" class="text-sm font-bold text-bakko-greenDark underline underline-offset-4 py-2 cursor-pointer">Je n'ai pas de commerce, je veux gagner du cashback</button>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- ÉTAPE 2 : éligibilité -->
+          <div data-mstep class="hidden space-y-5">
+            <h4 tabindex="-1" class="font-display font-black text-xl text-bakko-dark leading-tight outline-none">Commençons par vous</h4>
+          <fieldset>
+            <legend class="block text-sm font-bold text-bakko-dark mb-2">Quel est votre rôle ?</legend>
+            <div class="grid grid-cols-1 gap-2">
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-role" value="Propriétaire" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Je suis le propriétaire</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-role" value="Gérant décideur" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Je suis le gérant et je peux décider</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-role" value="employe" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Je suis employé, je ne décide pas</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-role" value="aucun" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Je n'ai pas de commerce</span>
+              </label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend class="block text-sm font-bold text-bakko-dark mb-2">Où vendez-vous ?</legend>
+            <div class="grid grid-cols-1 gap-2">
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-place" value="Boutique / local" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Dans un local à Lomé<span class="block text-xs font-medium text-slate-500 mt-0.5">Boutique, salon, restaurant, maquis</span></span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-place" value="Stand fixe" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">À un stand toujours au même endroit</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-place" value="En ligne / livraison" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">En ligne ou en livraison, sans boutique</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-place" value="pasouvert" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Mon commerce n'est pas encore ouvert</span>
+              </label>
+            </div>
+          </fieldset>
+          </div>
+
+          <!-- ÉTAPE 3 : le commerçant fixe son pourcentage + vérification -->
+          <div data-mstep class="hidden space-y-5">
             <div>
-              <label for="m-category" class="block text-xs font-bold text-bakko-dark mb-1">Catégorie *</label>
-              <select id="m-category" required class="w-full min-h-[46px] px-3 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-sm font-semibold bg-white">
+              <h4 tabindex="-1" class="font-display font-black text-xl text-bakko-dark leading-tight outline-none">Fixez votre pourcentage</h4>
+              <p class="text-sm text-slate-600 font-medium mt-1">Plus il est haut, plus vos clients récupèrent d'argent.</p>
+            </div>
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <label for="m-rate" class="text-sm font-bold text-bakko-dark">Ma commission</label>
+                <output id="m-rate-out" for="m-rate" class="font-display font-black text-3xl text-bakko-greenDark whitespace-nowrap tabular-nums"></output>
+              </div>
+              <input type="range" id="m-rate" min="6" max="20" step="1" value="10" class="bakko-range w-full h-11 cursor-pointer" />
+            </div>
+            <div class="rounded-2xl bg-bakko-greenSoft p-4 text-sm font-medium text-slate-700">
+              Sur un achat de <strong id="sim-basket" class="text-bakko-dark whitespace-nowrap"></strong>, votre client récupère <strong id="sim-cashback" class="text-bakko-dark whitespace-nowrap"></strong> et vous gardez <strong id="sim-keep" class="text-bakko-dark whitespace-nowrap"></strong>.
+            </div>
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <label for="m-basket" class="text-sm font-bold text-bakko-dark">Achat moyen chez vous</label>
+                <output id="m-basket-out" for="m-basket" class="font-display font-black text-base text-bakko-dark whitespace-nowrap tabular-nums"></output>
+              </div>
+              <input type="range" id="m-basket" min="500" max="20000" step="500" value="2500" class="bakko-range w-full h-11 cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <label for="m-visits" class="text-sm font-bold text-bakko-dark">Achats Bakko imaginés par mois, sur place et en ligne</label>
+                <output id="m-visits-out" for="m-visits" class="font-display font-black text-base text-bakko-dark whitespace-nowrap tabular-nums"></output>
+              </div>
+              <input type="range" id="m-visits" min="5" max="200" step="5" value="40" class="bakko-range w-full h-11 cursor-pointer" />
+            </div>
+            <div class="rounded-2xl border border-slate-200 p-4 text-sm">
+              <dl class="space-y-1.5 font-medium text-slate-600">
+                <div class="flex justify-between gap-3"><dt>Ventes à des clients Bakko</dt><dd id="sim-sales" class="font-bold text-bakko-dark whitespace-nowrap tabular-nums"></dd></div>
+                <div class="flex justify-between gap-3"><dt>Votre commission</dt><dd id="sim-fee" class="font-bold text-bakko-dark whitespace-nowrap tabular-nums"></dd></div>
+                <div class="flex items-baseline justify-between gap-3 pt-2 border-t border-slate-100"><dt class="font-bold text-bakko-dark">Il vous reste</dt><dd id="sim-net" class="font-display font-black text-2xl text-bakko-greenDark whitespace-nowrap tabular-nums"></dd></div>
+              </dl>
+              <p class="text-xs text-slate-500 mt-2">C'est un calcul, pas une promesse de ventes. Le coût de vos produits n'est pas déduit.</p>
+            </div>
+          <fieldset>
+            <legend class="block text-sm font-bold text-bakko-dark mb-2">Pour finir : quand est-ce que vous payez Bakko ?</legend>
+            <div class="grid grid-cols-1 gap-2">
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-quiz" value="mois" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Tous les mois, un abonnement</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-quiz" value="achat" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Seulement quand un client Bakko achète chez moi</span>
+              </label>
+              <label class="relative block cursor-pointer">
+                <input type="radio" name="m-quiz" value="jamais" class="peer sr-only" />
+                <span class="block h-full rounded-xl border-2 border-slate-200 px-3.5 py-3 text-sm font-semibold text-bakko-dark peer-checked:border-bakko-green peer-checked:bg-bakko-greenSoft peer-focus-visible:ring-4 peer-focus-visible:ring-bakko-green/25">Jamais, c'est Bakko qui me paie</span>
+              </label>
+            </div>
+          </fieldset>
+            <p class="text-xs text-slate-500 font-medium">C'est une proposition. Le taux final est confirmé avec vous avant de commencer.</p>
+            <button type="button" id="merchant-no-fee" class="text-sm font-bold text-slate-600 underline underline-offset-4 py-2 cursor-pointer">Je ne veux pas payer de commission</button>
+          </div>
+
+          <!-- ÉTAPE 4 : le commerce -->
+          <div data-mstep class="hidden space-y-4">
+            <h4 tabindex="-1" class="font-display font-black text-xl text-bakko-dark leading-tight outline-none">Parlez-nous de votre commerce</h4>
+            <div>
+              <label for="m-name" class="block text-sm font-bold text-bakko-dark mb-1">Nom du commerce</label>
+              <input type="text" id="m-name" maxlength="80" autocomplete="organization" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="m-category" class="block text-sm font-bold text-bakko-dark mb-1">Catégorie</label>
+              <select id="m-category" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white">
                 <option value="" disabled selected>Choisir...</option>
-                <option value="Fast-Food / Maquis">Fast-Food / Restaurant</option>
+                <option value="Fast-Food / Maquis">Fast-food / Restaurant / Maquis</option>
                 <option value="Barbershop / Beauté">Barbershop / Salon / Onglerie</option>
-                <option value="Mode / Sneakers">Boutique Mode / Sneakers</option>
-                <option value="Tech / Accessoires">Accessoires Tech / Téléphones</option>
-                <option value="Loisirs / Sport">Loisirs / Salle de Jeux / Sport</option>
+                <option value="Mode / Sneakers">Mode / Sneakers</option>
+                <option value="Tech / Accessoires">Téléphones / Accessoires</option>
+                <option value="Loisirs / Sport">Loisirs / Jeux / Sport</option>
                 <option value="Autre">Autre commerce</option>
               </select>
             </div>
             <div>
-              <label for="m-zone" class="block text-xs font-bold text-bakko-dark mb-1">Quartier à Lomé *</label>
-              <select id="m-zone" required class="w-full min-h-[46px] px-3 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-sm font-semibold bg-white">
+              <label for="m-zone" class="block text-sm font-bold text-bakko-dark mb-1">Quartier</label>
+              <select id="m-zone" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white">
                 <option value="" disabled selected>Choisir...</option>
                 <option value="Campus UL">Campus UL</option>
                 <option value="Tokoin">Tokoin</option>
                 <option value="Hédzranawoé">Hédzranawoé</option>
                 <option value="Agoè Assiyéyé / Cacavéli">Agoè Assiyéyé / Cacavéli</option>
                 <option value="Adidogomé">Adidogomé</option>
+                <option value="Avedji">Avedji</option>
+                <option value="Vakpossito">Vakpossito</option>
                 <option value="Bè / Dékon">Bè / Dékon</option>
                 <option value="Baguida / Avépozo">Baguida / Avépozo</option>
-                <option value="Autre quartier de Lomé">Autre quartier</option>
+                <option value="Nyékonakpoè / Kodjoviakopé">Nyékonakpoè / Kodjoviakopé</option>
+                <option value="Autre quartier de Lomé">Autre quartier de Lomé</option>
               </select>
             </div>
-          </div>
-
-          <div>
-            <label for="m-phone" class="block text-xs font-bold text-bakko-dark mb-1">Numéro WhatsApp du gérant (+228) *</label>
-            <div class="flex items-stretch rounded-xl border-2 border-slate-200 focus-within:border-bakko-green overflow-hidden">
-              <span class="px-3 bg-slate-100 border-r border-slate-200 flex items-center text-xs font-bold text-bakko-dark">+228</span>
-              <input type="tel" id="m-phone" required inputmode="numeric" maxlength="11" placeholder="90 00 00 00" class="w-full min-h-[46px] px-3 py-2.5 outline-none text-sm font-bold" />
+            </div>
+            <div>
+              <label for="m-channel" class="block text-sm font-bold text-bakko-dark mb-1">Comment voulez-vous vendre avec Bakko ?</label>
+              <select id="m-channel" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white">
+                <option value="" disabled selected>Choisir...</option>
+                <option value="Sur place et en ligne">Les deux : sur place et dans l'appli</option>
+                <option value="Sur place">Sur place, avec le QR code</option>
+                <option value="En ligne">En ligne, avec les commandes dans l'appli</option>
+              </select>
+            </div>
+            <div>
+              <label for="m-landmark" class="block text-sm font-bold text-bakko-dark mb-1">Comment vous trouver ?</label>
+              <input type="text" id="m-landmark" maxlength="120" placeholder="Ex : en face de la pharmacie, à côté du carrefour" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white" />
+              <p class="text-xs text-slate-500 font-medium mt-1">Vous vendez en ligne ? Indiquez d'où partent vos commandes. Notre équipe rencontre chaque commerçant avant de l'accepter.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="m-age" class="block text-sm font-bold text-bakko-dark mb-1">Ouvert depuis</label>
+              <select id="m-age" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white">
+                <option value="" disabled selected>Choisir...</option>
+                <option value="Moins de 6 mois">Moins de 6 mois</option>
+                <option value="6 mois à 2 ans">6 mois à 2 ans</option>
+                <option value="Plus de 2 ans">Plus de 2 ans</option>
+              </select>
+            </div>
+            <div>
+              <label for="m-clients" class="block text-sm font-bold text-bakko-dark mb-1">Clients par jour</label>
+              <select id="m-clients" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white">
+                <option value="" disabled selected>Choisir...</option>
+                <option value="Moins de 10">Moins de 10</option>
+                <option value="10 à 30">10 à 30</option>
+                <option value="30 à 100">30 à 100</option>
+                <option value="Plus de 100">Plus de 100</option>
+              </select>
+            </div>
             </div>
           </div>
 
-          <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
-            <input type="checkbox" id="m-consent" required class="mt-0.5 w-4 h-4 accent-[#00D26A] shrink-0" />
-            <span>J'accepte d'être recontacté par l'équipe Bakko sur WhatsApp pour activer mon espace commerçant.</span>
-          </label>
+          <!-- ÉTAPE 5 : contact + engagement -->
+          <div data-mstep class="hidden space-y-4">
+            <h4 tabindex="-1" class="font-display font-black text-xl text-bakko-dark leading-tight outline-none">Dernière étape : comment vous joindre ?</h4>
+            <div>
+              <label for="m-owner" class="block text-sm font-bold text-bakko-dark mb-1">Votre nom et prénom</label>
+              <input type="text" id="m-owner" maxlength="60" autocomplete="name" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white" />
+            </div>
+            <div>
+              <label for="m-phone" class="block text-sm font-bold text-bakko-dark mb-1">Votre numéro WhatsApp</label>
+              <div class="flex items-stretch rounded-xl border-2 border-slate-200 focus-within:border-bakko-green overflow-hidden">
+                <span class="px-3 bg-slate-100 border-r border-slate-200 flex items-center text-sm font-bold text-bakko-dark">+228</span>
+                <input type="tel" id="m-phone" inputmode="numeric" maxlength="11" autocomplete="tel-national" placeholder="90 00 00 00" class="w-full min-h-[48px] px-3 py-2.5 outline-none text-base font-bold" />
+              </div>
+            </div>
+            <div>
+              <label for="m-goal" class="block text-sm font-bold text-bakko-dark mb-1">Ce que vous attendez de Bakko</label>
+              <select id="m-goal" class="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-bakko-green outline-none text-base font-semibold bg-white">
+                <option value="" disabled selected>Choisir...</option>
+                <option value="Avoir de nouveaux clients">Avoir de nouveaux clients</option>
+                <option value="Faire revenir mes clients">Faire revenir mes clients</option>
+                <option value="Me faire connaître">Me faire connaître</option>
+              </select>
+            </div>
+            <label class="flex items-start gap-3 text-sm text-slate-700 font-medium cursor-pointer py-1">
+              <input type="checkbox" id="m-visit" class="mt-0.5 w-5 h-5 accent-[#00D26A] shrink-0" />
+              <span>J'accepte de rencontrer l'équipe Bakko, dans mon commerce ou là où je prépare mes commandes.</span>
+            </label>
+            <label class="flex items-start gap-3 text-sm text-slate-700 font-medium cursor-pointer py-1">
+              <input type="checkbox" id="m-consent" class="mt-0.5 w-5 h-5 accent-[#00D26A] shrink-0" />
+              <span>J'accepte d'être contacté sur WhatsApp et que Bakko garde ces informations pour étudier ma demande.</span>
+            </label>
+          </div>
 
-          <button type="submit" id="submit-merchant-btn" class="w-full min-h-[50px] bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base rounded-2xl shadow-emerald-glow transition-all cursor-pointer">
-            Demander mon pack partenaire gratuit
-          </button>
+          <div id="merchant-error" role="alert" class="hidden mt-4 bg-rose-50 border border-rose-200 text-rose-700 rounded-xl px-3.5 py-2.5 text-sm font-semibold"></div>
+
+          <div class="flex gap-3 mt-5">
+            <button type="button" id="merchant-back" class="hidden shrink-0 min-h-[50px] px-5 border-2 border-slate-200 hover:bg-slate-50 text-bakko-dark font-bold text-base rounded-2xl cursor-pointer">Retour</button>
+            <button type="submit" id="submit-merchant-btn" class="w-full min-h-[50px] px-4 bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base rounded-2xl transition-colors cursor-pointer">Je veux des clients Bakko</button>
+          </div>
         </form>
+
+        <!-- Profil non éligible : on explique pourquoi, rien n'est envoyé -->
+        <div id="merchant-stop" class="hidden py-2 space-y-4">
+          <h4 id="merchant-stop-title" tabindex="-1" class="font-display font-black text-xl text-bakko-dark leading-tight outline-none"></h4>
+          <p id="merchant-stop-text" class="text-sm text-slate-600 font-medium leading-relaxed"></p>
+          <button type="button" onclick="goToClientSignup()" class="w-full min-h-[50px] px-4 bg-bakko-green hover:bg-bakko-greenDark text-bakko-dark font-display font-black text-base rounded-2xl transition-colors cursor-pointer">M'inscrire comme client</button>
+          <button type="button" id="merchant-stop-back" class="w-full min-h-[48px] px-4 border-2 border-slate-200 hover:bg-slate-50 text-bakko-dark font-bold text-sm rounded-2xl cursor-pointer">Modifier mes réponses</button>
+        </div>
 
         <div id="merchant-success" class="hidden text-center py-6 space-y-3">
           <div class="w-16 h-16 rounded-full bg-bakko-greenSoft text-bakko-greenDark flex items-center justify-center mx-auto">
@@ -1345,9 +1537,9 @@
               <polyline points="20 6 9 17 4 12"/>
             </svg>
           </div>
-          <h4 class="font-display font-black text-xl text-bakko-dark">Demande enregistrée</h4>
+          <h4 class="font-display font-black text-xl text-bakko-dark">Demande reçue</h4>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Merci. L'équipe terrain Bakko va contacter <strong id="m-success-biz" class="text-bakko-dark"></strong> sur WhatsApp sous 24h pour planifier la pose de votre chevalet QR gratuit et activer vos <strong>5 000 FCFA</strong> de budget offert.
+            Merci. Nous étudions la demande de <strong id="m-success-biz" class="text-bakko-dark"></strong>. Pour le lancement, nous choisissons 25 commerces. Si le vôtre est retenu, notre équipe vous écrit sur WhatsApp pour fixer une visite et confirmer votre commission de <strong id="m-success-rate" class="text-bakko-dark"></strong>.
           </p>
           <button type="button" onclick="closeModal('merchant-modal')" class="mt-2 bg-bakko-dark text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-slate-800 cursor-pointer">
             Retour à la page

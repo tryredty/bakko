@@ -852,70 +852,205 @@
   /* -------------------------------------------------------------------
    * 10. FORMULAIRE DE PRÉ-INSCRIPTION COMMERÇANTS
    * ------------------------------------------------------------------- */
-  document.getElementById('merchant-form').addEventListener('submit', async function (e) {
-    e.preventDefault();
+  const merchantForm = document.getElementById('merchant-form');
+  const merchantSteps = Array.from(merchantForm.querySelectorAll('[data-mstep]'));
+  const merchantSubmitBtn = document.getElementById('submit-merchant-btn');
+  let merchantStep = 0;
+  let merchantSending = false;
+
+  // Réponses qui arrêtent le parcours : on explique pourquoi et rien n'est envoyé.
+  const MERCHANT_STOPS = {
+    'm-role': {
+      employe: ['Parlez-en d\'abord à votre patron', 'Devenir partenaire engage le commerce à verser une commission. C\'est donc au propriétaire ou au gérant de faire la demande. Envoyez-lui le lien du site.'],
+      aucun: ['Cette partie est réservée aux commerçants', 'Pour gagner du cashback sur vos achats, inscrivez-vous comme client. C\'est gratuit.']
+    },
+    'm-place': {
+      pasouvert: ['Revenez dès votre ouverture', 'Pour le lancement, nous choisissons des commerces qui reçoivent déjà des clients. Votre demande sera la bienvenue une fois le commerce ouvert.']
+    },
+    'm-fee': {
+      non: ['Bakko ne va pas vous convenir pour l\'instant', 'C\'est la commission qui paie le cashback de vos clients. Sans elle, le partenariat ne peut pas fonctionner. Vous pouvez revenir et choisir un pourcentage plus bas.']
+    }
+  };
+
+  function merchantValue(id) {
+    const el = document.getElementById(id);
+    if (el) return el.value.trim();
+    const checked = merchantForm.querySelector('input[name="' + id + '"]:checked');
+    return checked ? checked.value : '';
+  }
+
+  // Part gardée par Bakko, en points : à 10 % de commission, le client récupère 6 %.
+  const BAKKO_MARGIN = 4;
+
+  function renderMerchantSim() {
+    const rate = Number(merchantValue('m-rate'));
+    const basket = Number(merchantValue('m-basket'));
+    const visits = Number(merchantValue('m-visits'));
+    const money = function (n) { return Math.round(n).toLocaleString('fr-FR') + ' F'; };
+    const set = function (id, text) { document.getElementById(id).textContent = text; };
+    const sales = basket * visits;
+    const fee = sales * rate / 100;
+    set('m-rate-out', rate + ' %');
+    set('m-basket-out', money(basket));
+    set('m-visits-out', String(visits));
+    set('sim-basket', money(basket));
+    set('sim-cashback', money(basket * (rate - BAKKO_MARGIN) / 100));
+    set('sim-keep', money(basket * (100 - rate) / 100));
+    set('sim-sales', money(sales));
+    set('sim-fee', money(fee));
+    set('sim-net', money(sales - fee));
+    if (merchantStep === 2) merchantSubmitBtn.textContent = 'Je propose ' + rate + ' %';
+  }
+
+  function showMerchantError(msg, focusId) {
     const err = document.getElementById('merchant-error');
-    err.classList.add('hidden');
+    err.textContent = msg;
+    err.classList.remove('hidden');
+    err.scrollIntoView({ block: 'nearest' });
+    const el = focusId && document.getElementById(focusId);
+    if (el) el.focus();
+  }
 
-    const bizName = document.getElementById('m-name').value.trim();
-    const category = document.getElementById('m-category').value;
-    const zone = document.getElementById('m-zone').value;
-    const phone = document.getElementById('m-phone').value.replace(/\D/g, '');
-    const consent = document.getElementById('m-consent').checked;
+  function showMerchantStep(index) {
+    // Sans boutique, la vente passe forcément par l'appli : on le remplit d'avance.
+    if (index === 3 && merchantValue('m-place') === 'En ligne / livraison' && !merchantValue('m-channel')) {
+      document.getElementById('m-channel').value = 'En ligne';
+    }
+    merchantStep = index;
+    merchantSteps.forEach(function (el, i) { el.classList.toggle('hidden', i !== index); });
+    merchantForm.classList.remove('hidden');
+    document.getElementById('merchant-stop').classList.add('hidden');
+    document.getElementById('merchant-error').classList.add('hidden');
+    document.getElementById('merchant-back').classList.toggle('hidden', index === 0);
+    document.getElementById('merchant-progress').textContent = 'Étape ' + (index + 1) + ' sur ' + merchantSteps.length;
+    document.getElementById('merchant-bar').style.width = ((index + 1) / merchantSteps.length * 100) + '%';
+    merchantSubmitBtn.textContent = index === 0 ? 'Je veux des clients Bakko'
+      : (index === merchantSteps.length - 1 ? 'Envoyer ma demande' : 'Continuer');
+    renderMerchantSim();
+    document.getElementById('merchant-scroll').scrollTop = 0;
+    merchantSteps[index].querySelector('h4').focus({ preventScroll: true });
+  }
 
-    if (bizName.length < 2 || !category || !zone) {
-      err.textContent = 'Merci de renseigner le nom, la catégorie et le quartier de votre commerce.';
-      err.classList.remove('hidden');
+  function showMerchantStop(stop) {
+    merchantForm.classList.add('hidden');
+    document.getElementById('merchant-stop').classList.remove('hidden');
+    document.getElementById('merchant-stop-title').textContent = stop[0];
+    document.getElementById('merchant-stop-text').textContent = stop[1];
+    document.getElementById('merchant-scroll').scrollTop = 0;
+    document.getElementById('merchant-stop-title').focus({ preventScroll: true });
+  }
+
+  // Vérifie l'étape affichée. Renvoie true si on peut avancer.
+  function checkMerchantStep() {
+    const groups = [[], ['m-role', 'm-place'], ['m-quiz'], [], []][merchantStep];
+    for (const name of groups) {
+      const stop = (MERCHANT_STOPS[name] || {})[merchantValue(name)];
+      if (stop) { showMerchantStop(stop); return false; }
+    }
+    if (groups.some(function (name) { return !merchantValue(name); })) {
+      showMerchantError(merchantStep === 2 ? 'Répondez à la question pour continuer.' : 'Répondez aux deux questions pour continuer.');
+      return false;
+    }
+    if (merchantStep === 2 && merchantValue('m-quiz') !== 'achat') {
+      showMerchantError('Pas tout à fait. Bakko ne prend pas d\'abonnement et ne vous paie pas : vous versez une commission seulement quand un client Bakko achète chez vous. Corrigez votre réponse pour continuer.');
+      return false;
+    }
+    if (merchantStep === 3) {
+      const required = [
+        ['m-name', 'Indiquez le nom de votre commerce.', 2],
+        ['m-category', 'Choisissez une catégorie.', 1],
+        ['m-zone', 'Choisissez votre quartier.', 1],
+        ['m-channel', 'Choisissez comment vous voulez vendre avec Bakko.', 1],
+        ['m-landmark', 'Indiquez un repère pour qu\'on puisse vous trouver.', 5],
+        ['m-age', 'Indiquez depuis quand le commerce est ouvert.', 1],
+        ['m-clients', 'Indiquez combien de clients vous recevez par jour.', 1]
+      ];
+      for (const field of required) {
+        if (merchantValue(field[0]).length < field[2]) { showMerchantError(field[1], field[0]); return false; }
+      }
+    }
+    if (merchantStep === 4) {
+      if (merchantValue('m-owner').length < 3) { showMerchantError('Indiquez votre nom et votre prénom.', 'm-owner'); return false; }
+      if (merchantValue('m-phone').replace(/\D/g, '').length !== 8) { showMerchantError('Indiquez un numéro WhatsApp togolais à 8 chiffres.', 'm-phone'); return false; }
+      if (!merchantValue('m-goal')) { showMerchantError('Choisissez ce que vous attendez de Bakko.', 'm-goal'); return false; }
+      if (!document.getElementById('m-visit').checked) { showMerchantError('Nous rencontrons chaque commerçant avant de l\'accepter. Cochez la case pour la rencontre.', 'm-visit'); return false; }
+      if (!document.getElementById('m-consent').checked) { showMerchantError('Cochez la case pour qu\'on puisse vous contacter.', 'm-consent'); return false; }
+    }
+    return true;
+  }
+
+  window.goToClientSignup = function () {
+    closeModal('merchant-modal');
+    showMerchantStep(0);
+    document.getElementById('pass-vip-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  document.getElementById('merchant-back').addEventListener('click', function () {
+    if (merchantStep > 0 && !merchantSending) showMerchantStep(merchantStep - 1);
+  });
+  document.getElementById('merchant-no-fee').addEventListener('click', function () {
+    showMerchantStop(MERCHANT_STOPS['m-fee'].non);
+  });
+  ['m-rate', 'm-basket', 'm-visits'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', renderMerchantSim);
+  });
+  renderMerchantSim();
+  document.getElementById('merchant-stop-back').addEventListener('click', function () {
+    showMerchantStep(merchantStep);
+  });
+
+  merchantForm.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    if (merchantSending) return;
+    document.getElementById('merchant-error').classList.add('hidden');
+    if (!checkMerchantStep()) return;
+    if (merchantStep < merchantSteps.length - 1) {
+      showMerchantStep(merchantStep + 1);
       return;
     }
-    if (phone.length !== 8) {
-      err.textContent = 'Merci d\'indiquer un numéro WhatsApp togolais valide à 8 chiffres.';
-      err.classList.remove('hidden');
-      return;
-    }
-    if (!consent) {
-      err.textContent = 'Merci de confirmer votre accord pour être recontacté sur WhatsApp.';
-      err.classList.remove('hidden');
-      return;
-    }
 
-    const submitBtn = document.getElementById('submit-merchant-btn');
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Enregistrement...';
+    const bizName = merchantValue('m-name');
+    const lead = {
+      formVersion: 4,
+      bizName: bizName,
+      category: merchantValue('m-category'),
+      zone: merchantValue('m-zone'),
+      phone: '+228 ' + merchantValue('m-phone'),
+      ownerName: merchantValue('m-owner'),
+      role: merchantValue('m-role'),
+      place: merchantValue('m-place'),
+      commissionRate: Number(merchantValue('m-rate')),
+      averageBasket: Number(merchantValue('m-basket')),
+      channel: merchantValue('m-channel'),
+      landmark: merchantValue('m-landmark'),
+      openSince: merchantValue('m-age'),
+      clientsPerDay: merchantValue('m-clients'),
+      goal: merchantValue('m-goal'),
+      visitOk: true
+    };
 
+    merchantSending = true;
+    merchantSubmitBtn.disabled = true;
+    merchantSubmitBtn.textContent = 'Envoi...';
     try {
-      const res = await postToBackend('merchant', {
-        bizName: bizName,
-        category: category,
-        zone: zone,
-        phone: '+228 ' + phone.replace(/(\d{2})(?=\d)/g, '$1 ').trim(),
-        ...antiBotFields('m-website')
-      }, '/api/merchant');
-
+      const res = await postToBackend('merchant', { ...lead, ...antiBotFields('m-website') }, '/api/merchant');
       if (!res || !res.ok) {
-        err.textContent = (res && res.error) || 'Erreur lors de l\'enregistrement.';
-        err.classList.remove('hidden');
+        showMerchantError((res && res.error) || 'Votre demande n\'a pas pu être enregistrée. Réessayez.');
         return;
       }
-
-      safeSetItem(STORAGE_KEYS.MERCHANT, JSON.stringify({
-        bizName: bizName,
-        category: category,
-        zone: zone,
-        phone: '+228 ' + phone,
-        createdAt: new Date().toISOString()
-      }));
-
+      safeSetItem(STORAGE_KEYS.MERCHANT, JSON.stringify({ ...lead, createdAt: new Date().toISOString() }));
       document.getElementById('m-success-biz').textContent = bizName;
-      document.getElementById('merchant-form').classList.add('hidden');
+      document.getElementById('m-success-rate').textContent = lead.commissionRate + ' %';
+      document.getElementById('merchant-progress').textContent = 'Demande envoyée';
+      triggerConfetti();
+      merchantForm.classList.add('hidden');
       document.getElementById('merchant-success').classList.remove('hidden');
-      showActionToast('Demande commerce partenaire enregistrée.');
     } catch (ex) {
-      err.textContent = 'Votre demande n\'a pas pu être enregistrée. Vérifiez votre connexion et réessayez.';
-      err.classList.remove('hidden');
+      showMerchantError('Votre demande n\'a pas pu être enregistrée. Vérifiez votre connexion et réessayez.');
     } finally {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Demander mon pack partenaire gratuit';
+      merchantSending = false;
+      merchantSubmitBtn.disabled = false;
+      merchantSubmitBtn.textContent = 'Envoyer ma demande';
     }
   });
 

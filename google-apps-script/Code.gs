@@ -155,10 +155,11 @@ function computeStats(ss, vipRows) {
     });
 
   var merchantsCount = 0;
-  if (merchSheet && merchSheet.getLastRow() > 1) {
-    var merchRows = merchSheet.getRange(2, 1, merchSheet.getLastRow() - 1, 1).getValues();
-    merchantsCount = merchRows.filter(function (r) { return String(r[0] || '').trim() !== ''; }).length;
-  }
+  [merchSheet, ss.getSheetByName(QUALIFIED_SHEET)].forEach(function (sheet) {
+    if (!sheet || sheet.getLastRow() < 2) return;
+    merchantsCount += sheet.getRange(2, 1, sheet.getLastRow() - 1, 1).getValues()
+      .filter(function (r) { return String(r[0] || '').trim() !== ''; }).length;
+  });
 
   return {
     totalSpots: TOTAL_SPOTS,
@@ -176,16 +177,75 @@ function doGet(e) {
     var stats = computeStats(getSpreadsheet());
     stats.ok = true;
     stats.source = 'google_sheets';
+    stats.merchantForm = 4; // version du formulaire commerçant que ce script accepte
     return jsonResponse(stats);
   } catch (err) {
     return jsonResponse({ ok: false, error: err.message });
   }
 }
 
+// Onglet créé tout seul à la première demande qualifiée. L'ancien onglet « Commercants » n'est pas modifié.
+var QUALIFIED_SHEET = 'Commercants_Qualifies';
+var QUALIFIED_HEADERS = ['Date', 'Priorité', 'Note /10', 'Commerce', 'Catégorie', 'Quartier', 'Repère', 'Responsable', 'Rôle', 'WhatsApp',
+  'Commission proposée (%)', 'Achat moyen (F)', 'Clients / jour', 'Ouvert depuis', 'Emplacement', 'Vente avec Bakko', 'Objectif', 'Statut'];
+var QUALIFIED_PHONE_COL = 10;
+
+// Seules ces réponses sont acceptées (les autres profils sont arrêtés sur le site, et refusés ici aussi).
+// Le nombre est la note donnée à la réponse, total sur 10.
+var LEAD_POINTS = {
+  role: { 'Propriétaire': 2, 'Gérant décideur': 1 },
+  place: { 'Boutique / local': 0, 'Stand fixe': 0, 'En ligne / livraison': 0 },
+  channel: { 'Sur place et en ligne': 0, 'Sur place': 0, 'En ligne': 0 },
+  clientsPerDay: { 'Moins de 10': 0, '10 à 30': 1, '30 à 100': 2, 'Plus de 100': 3 },
+  openSince: { 'Moins de 6 mois': 0, '6 mois à 2 ans': 1, 'Plus de 2 ans': 2 }
+};
+
+/** Texte libre : longueur limitée, et jamais lu comme une formule par Google Sheets. */
+function cleanText(value, max) {
+  return String(value || '').replace(/\s+/g, ' ').trim().replace(/^[=+\-@]+\s*/, '').slice(0, max);
+}
+
+/** Écrit le numéro en texte : sinon « +228 90 … » est lu comme un calcul et affiche #ERROR!. */
+function writePhoneText(sheet, row, col, formatted) {
+  var cell = sheet.getRange(row, col);
+  cell.setNumberFormat('@').setValue(formatted);
+  SpreadsheetApp.flush();
+  if (/^#/.test(cell.getDisplayValue())) cell.setFormula('="' + formatted + '"');
+}
+
+function getQualifiedSheet(ss) {
+  var sheet = ss.getSheetByName(QUALIFIED_SHEET);
+  if (!sheet) {
+    sheet = ss.insertSheet(QUALIFIED_SHEET);
+    sheet.appendRow(QUALIFIED_HEADERS);
+    sheet.setFrozenRows(1);
+    sheet.getRange(1, 1, 1, QUALIFIED_HEADERS.length).setFontWeight('bold');
+  }
+  return sheet;
+}
+
+// Pourcentage que le commerçant peut proposer (mêmes bornes que le curseur du site).
+var MIN_RATE = 6;
+var MAX_RATE = 20;
+
+/** Note sur 10, ou -1 si une réponse ne correspond pas à un commerce éligible. */
+function scoreLead(payload) {
+  var total = 0;
+  for (var key in LEAD_POINTS) {
+    var points = LEAD_POINTS[key][String(payload[key] || '')];
+    if (typeof points !== 'number') return -1;
+    total += points;
+  }
+  var rate = payload.commissionRate;
+  if (typeof rate !== 'number' || rate % 1 !== 0 || rate < MIN_RATE || rate > MAX_RATE) return -1;
+  total += rate >= 10 ? 3 : (rate >= 8 ? 2 : 1);
+  return payload.visitOk === true ? total : -1;
+}
+
 function handleMerchant(ss, payload) {
-  var bizName = String(payload.bizName || '').trim().slice(0, 80);
-  var category = String(payload.category || '').trim().slice(0, 60);
-  var zone = String(payload.zone || '').trim().slice(0, 60);
+  var bizName = cleanText(payload.bizName, 80);
+  var category = cleanText(payload.category, 60);
+  var zone = cleanText(payload.zone, 60);
   var mPhone = normalizePhone(payload.phone);
 
   if (bizName.length < 2 || !category || !zone) {
@@ -198,16 +258,43 @@ function handleMerchant(ss, payload) {
     return jsonResponse({ ok: false, error: GENERIC_ERROR });
   }
 
-  var merchSheet = ss.getSheetByName('Commercants');
   var mNow = Utilities.formatDate(new Date(), 'Africa/Lome', 'yyyy-MM-dd HH:mm:ss');
-  merchSheet.appendRow([mNow, bizName, category, zone, "'" + mPhone.formatted, 'En attente']);
-  SpreadsheetApp.flush();
+  var merchant = { bizName: bizName, category: category, zone: zone, phone: mPhone.formatted, createdAt: mNow };
 
-  return jsonResponse({
-    ok: true,
-    source: 'google_sheets',
-    merchant: { bizName: bizName, category: category, zone: zone, phone: mPhone.formatted, createdAt: mNow }
-  });
+  // Page pas encore rechargée (ancien formulaire court) : on garde la demande dans l'ancien onglet.
+  if (Number(payload.formVersion) !== 4) {
+    var oldSheet = ss.getSheetByName('Commercants');
+    oldSheet.appendRow([mNow, bizName, category, zone, '', 'En attente']);
+    writePhoneText(oldSheet, oldSheet.getLastRow(), 5, mPhone.formatted);
+    return jsonResponse({ ok: true, source: 'google_sheets', merchant: merchant });
+  }
+
+  var ownerName = cleanText(payload.ownerName, 60);
+  var landmark = cleanText(payload.landmark, 120);
+  var goal = cleanText(payload.goal, 60);
+  var basket = Math.min(1000000, Math.max(0, Math.round(Number(payload.averageBasket) || 0)));
+  var score = scoreLead(payload);
+  if (score < 0 || ownerName.length < 3 || landmark.length < 5 || !goal) {
+    return jsonResponse({ ok: false, error: 'Il manque une réponse. Vérifiez le formulaire et réessayez.' });
+  }
+
+  var sheet = getQualifiedSheet(ss);
+  if (sheet.getLastRow() > 1) {
+    var phones = sheet.getRange(2, QUALIFIED_PHONE_COL, sheet.getLastRow() - 1, 1).getDisplayValues();
+    for (var i = 0; i < phones.length; i++) {
+      var known = normalizePhone(phones[i][0]);
+      if (known && known.digits === mPhone.digits) {
+        return jsonResponse({ ok: true, source: 'google_sheets', alreadyRegistered: true });
+      }
+    }
+  }
+
+  var priority = score >= 8 ? 'A' : (score >= 5 ? 'B' : 'C');
+  sheet.appendRow([mNow, priority, score, bizName, category, zone, landmark, ownerName, payload.role, '',
+    payload.commissionRate, basket, payload.clientsPerDay, payload.openSince, payload.place, payload.channel, goal, 'À contacter']);
+  writePhoneText(sheet, sheet.getLastRow(), QUALIFIED_PHONE_COL, mPhone.formatted);
+
+  return jsonResponse({ ok: true, source: 'google_sheets', merchant: merchant });
 }
 
 function rowToMember(row, fallbackNumber) {
@@ -283,7 +370,7 @@ function handleVip(ss, payload) {
   var vipSheet = ss.getSheetByName('Inscriptions_VIP');
   var newRow = [nowStr, '#' + pad4(memberNumber), formattedName, vPhone.formatted, neighborhood, refCode, referredBy, isFounder ? 500 : 0, isFounder ? 'Inscrit (à activer)' : 'Inscrit (sans bonus)'];
   vipSheet.appendRow(newRow);
-  SpreadsheetApp.flush();
+  writePhoneText(vipSheet, vipSheet.getLastRow(), 4, vPhone.formatted);
   rows.push(newRow);
 
   return jsonResponse({
