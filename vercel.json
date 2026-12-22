@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','commercant.html','commercant.js','app.js','config.js','qrcode.min.js','styles.css','favicon.svg','og-image.png'])if(fs.existsSync(f))fs.copyFileSync(f,'dist/'+f);\"",
+  "buildCommand": "mkdir -p dist && cp index.html commercant.html commercant.js app.js config.js qrcode.min.js styles.css favicon.svg dist/ && (cp og-image.png dist/ 2>/dev/null || true)",
   "outputDirectory": "dist",
   "cleanUrls": true,
   "redirects": [
