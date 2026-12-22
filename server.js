@@ -451,7 +451,7 @@ const server = http.createServer(async (req, res) => {
     return res.end('Method Not Allowed');
   }
 
-  const relPath = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
+  const relPath = pathname === '/' ? 'index.html' : (pathname === '/commercant' ? 'commercant.html' : pathname.replace(/^\/+/, ''));
   const resolved = path.resolve(ROOT_DIR, relPath);
 
   // Bloquer traversal et accès direct à data/ ou google-apps-script/ ou server.js

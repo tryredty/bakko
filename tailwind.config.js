@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   // app.js génère aussi des classes (classement parrains) : il doit être scanné.
-  content: ['./index.html', './app.js'],
+  content: ['./index.html', './app.js', './commercant.html', './commercant.js'],
   theme: {
     extend: {
       colors: {
